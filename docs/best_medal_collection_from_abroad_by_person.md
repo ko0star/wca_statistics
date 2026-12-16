@@ -1,7 +1,7 @@
 ## Best medal collection from abroad by person
 
 *Note: Only medals got abroad are taken into account.*
-*Updated on 22 November 2026*
+*Updated on 15 December 2026*
 
 | # | Person | Gold | Silver | Bronze | Total |
 | ---: | :--- | :--: | :--: | :--: | :--: |
@@ -54,39 +54,40 @@
 | 47 | [Ian Rhee](https://www.worldcubeassociation.org/persons/2022RHEE02) | **1** | 0 | 0 | 1 |
 | 48 | [Jihoon Ha (하지훈)](https://www.worldcubeassociation.org/persons/2022HAJI01) | **1** | 0 | 0 | 1 |
 | 49 | [Onyu Cho](https://www.worldcubeassociation.org/persons/2023CHOO02) | **1** | 0 | 0 | 1 |
-| 50 | [Yu Da-Hyun (유다현)](https://www.worldcubeassociation.org/persons/2008YUDA01) | **1** | 0 | 0 | 1 |
-| 51 | [Yunho Nam (남윤호)](https://www.worldcubeassociation.org/persons/2014NAMY01) | **1** | 0 | 0 | 1 |
-| 52 | [Jongin Na (나종인)](https://www.worldcubeassociation.org/persons/2017NAJO01) | **0** | 3 | 0 | 3 |
-| 53 | [HyunDong You (유현동)](https://www.worldcubeassociation.org/persons/2011HYEO01) | **0** | 2 | 4 | 6 |
-| 54 | [Sungwon Moon](https://www.worldcubeassociation.org/persons/2024MOON11) | **0** | 2 | 2 | 4 |
-| 55 | [Jiwon Mun (문지원)](https://www.worldcubeassociation.org/persons/2016MUNJ03) | **0** | 2 | 0 | 2 |
-| 56 | [Sungho Hong (홍성호)](https://www.worldcubeassociation.org/persons/2011SUNG01) | **0** | 2 | 0 | 2 |
-| 57 | [Woobin Hwang (황우빈)](https://www.worldcubeassociation.org/persons/2023HWAN05) | **0** | 1 | 4 | 5 |
-| 58 | [Do Hyun Kwon (권도현)](https://www.worldcubeassociation.org/persons/2018KWON01) | **0** | 1 | 1 | 2 |
-| 59 | [Hwamok Cho](https://www.worldcubeassociation.org/persons/2023CHOH01) | **0** | 1 | 1 | 2 |
-| 60 | [Juwhan Jung (정주환)](https://www.worldcubeassociation.org/persons/2017WHAN01) | **0** | 1 | 1 | 2 |
-| 61 | [Chong Min (민총)](https://www.worldcubeassociation.org/persons/2019MINC02) | **0** | 1 | 0 | 1 |
-| 62 | [Eum Paul (음바울)](https://www.worldcubeassociation.org/persons/2015PAUL02) | **0** | 1 | 0 | 1 |
-| 63 | [Hyejun Rowland](https://www.worldcubeassociation.org/persons/2025ROWL01) | **0** | 1 | 0 | 1 |
-| 64 | [Hyeon Kyo Kyoung (경현교)](https://www.worldcubeassociation.org/persons/2013KYOU01) | **0** | 1 | 0 | 1 |
-| 65 | [Jayden Jung](https://www.worldcubeassociation.org/persons/2022JUNG05) | **0** | 1 | 0 | 1 |
-| 66 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) | **0** | 1 | 0 | 1 |
-| 67 | [Kim Ji Yoon (金志润)](https://www.worldcubeassociation.org/persons/2011YOON02) | **0** | 1 | 0 | 1 |
-| 68 | [Lee Jun-Kyo](https://www.worldcubeassociation.org/persons/2005JUNK01) | **0** | 1 | 0 | 1 |
-| 69 | [Minsoo Park](https://www.worldcubeassociation.org/persons/2016PARK12) | **0** | 1 | 0 | 1 |
-| 70 | [Yi Seung-Woo (이승우)](https://www.worldcubeassociation.org/persons/2007SEUN04) | **0** | 1 | 0 | 1 |
-| 71 | [Kim Dong-Young (김동영)](https://www.worldcubeassociation.org/persons/2008DONG02) | **0** | 0 | 2 | 2 |
-| 72 | [Kyumin Shim (심규민)](https://www.worldcubeassociation.org/persons/2023SHIM03) | **0** | 0 | 2 | 2 |
-| 73 | [Minkyu Shin (신민규)](https://www.worldcubeassociation.org/persons/2018SHIN08) | **0** | 0 | 2 | 2 |
-| 74 | [Peter Park](https://www.worldcubeassociation.org/persons/2018PARK12) | **0** | 0 | 2 | 2 |
-| 75 | [Yebum Choi](https://www.worldcubeassociation.org/persons/2023CHOI22) | **0** | 0 | 2 | 2 |
-| 76 | [Chan Hyuk Jeon](https://www.worldcubeassociation.org/persons/2016JEON09) | **0** | 0 | 1 | 1 |
-| 77 | [Han Joong Won (한중원)](https://www.worldcubeassociation.org/persons/2012HANJ01) | **0** | 0 | 1 | 1 |
-| 78 | [Jaejoon Hwang](https://www.worldcubeassociation.org/persons/2016HWAN05) | **0** | 0 | 1 | 1 |
-| 79 | [JiHun Yim (임지훈)](https://www.worldcubeassociation.org/persons/2023YIMJ01) | **0** | 0 | 1 | 1 |
-| 80 | [Minjoon Jeong](https://www.worldcubeassociation.org/persons/2023JEON09) | **0** | 0 | 1 | 1 |
-| 81 | [Sichan Joseph Lee](https://www.worldcubeassociation.org/persons/2024LEES04) | **0** | 0 | 1 | 1 |
-| 82 | [Siwoo Kim](https://www.worldcubeassociation.org/persons/2022KIMS12) | **0** | 0 | 1 | 1 |
-| 83 | [Steve Baek](https://www.worldcubeassociation.org/persons/2012BAEK01) | **0** | 0 | 1 | 1 |
-| 84 | [Woo Joo Lee](https://www.worldcubeassociation.org/persons/2024LEEW03) | **0** | 0 | 1 | 1 |
-| 85 | [Yu Byeong-Seon (유병선)](https://www.worldcubeassociation.org/persons/2008BYEO01) | **0** | 0 | 1 | 1 |
+| 50 | [YoonSung Choi (최윤성)](https://www.worldcubeassociation.org/persons/2024CHOI36) | **1** | 0 | 0 | 1 |
+| 51 | [Yu Da-Hyun (유다현)](https://www.worldcubeassociation.org/persons/2008YUDA01) | **1** | 0 | 0 | 1 |
+| 52 | [Yunho Nam (남윤호)](https://www.worldcubeassociation.org/persons/2014NAMY01) | **1** | 0 | 0 | 1 |
+| 53 | [Jongin Na (나종인)](https://www.worldcubeassociation.org/persons/2017NAJO01) | **0** | 3 | 0 | 3 |
+| 54 | [HyunDong You (유현동)](https://www.worldcubeassociation.org/persons/2011HYEO01) | **0** | 2 | 4 | 6 |
+| 55 | [Sungwon Moon](https://www.worldcubeassociation.org/persons/2024MOON11) | **0** | 2 | 2 | 4 |
+| 56 | [Jiwon Mun (문지원)](https://www.worldcubeassociation.org/persons/2016MUNJ03) | **0** | 2 | 0 | 2 |
+| 57 | [Sungho Hong (홍성호)](https://www.worldcubeassociation.org/persons/2011SUNG01) | **0** | 2 | 0 | 2 |
+| 58 | [Woobin Hwang (황우빈)](https://www.worldcubeassociation.org/persons/2023HWAN05) | **0** | 1 | 4 | 5 |
+| 59 | [Do Hyun Kwon (권도현)](https://www.worldcubeassociation.org/persons/2018KWON01) | **0** | 1 | 1 | 2 |
+| 60 | [Hwamok Cho](https://www.worldcubeassociation.org/persons/2023CHOH01) | **0** | 1 | 1 | 2 |
+| 61 | [Juwhan Jung (정주환)](https://www.worldcubeassociation.org/persons/2017WHAN01) | **0** | 1 | 1 | 2 |
+| 62 | [Chong Min (민총)](https://www.worldcubeassociation.org/persons/2019MINC02) | **0** | 1 | 0 | 1 |
+| 63 | [Eum Paul (음바울)](https://www.worldcubeassociation.org/persons/2015PAUL02) | **0** | 1 | 0 | 1 |
+| 64 | [Hyejun Rowland](https://www.worldcubeassociation.org/persons/2025ROWL01) | **0** | 1 | 0 | 1 |
+| 65 | [Hyeon Kyo Kyoung (경현교)](https://www.worldcubeassociation.org/persons/2013KYOU01) | **0** | 1 | 0 | 1 |
+| 66 | [Jayden Jung](https://www.worldcubeassociation.org/persons/2022JUNG05) | **0** | 1 | 0 | 1 |
+| 67 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) | **0** | 1 | 0 | 1 |
+| 68 | [Kim Ji Yoon (金志润)](https://www.worldcubeassociation.org/persons/2011YOON02) | **0** | 1 | 0 | 1 |
+| 69 | [Lee Jun-Kyo](https://www.worldcubeassociation.org/persons/2005JUNK01) | **0** | 1 | 0 | 1 |
+| 70 | [Minsoo Park](https://www.worldcubeassociation.org/persons/2016PARK12) | **0** | 1 | 0 | 1 |
+| 71 | [Yi Seung-Woo (이승우)](https://www.worldcubeassociation.org/persons/2007SEUN04) | **0** | 1 | 0 | 1 |
+| 72 | [Kim Dong-Young (김동영)](https://www.worldcubeassociation.org/persons/2008DONG02) | **0** | 0 | 2 | 2 |
+| 73 | [Kyumin Shim](https://www.worldcubeassociation.org/persons/2023SHIM03) | **0** | 0 | 2 | 2 |
+| 74 | [Minkyu Shin (신민규)](https://www.worldcubeassociation.org/persons/2018SHIN08) | **0** | 0 | 2 | 2 |
+| 75 | [Peter Park](https://www.worldcubeassociation.org/persons/2018PARK12) | **0** | 0 | 2 | 2 |
+| 76 | [Yebum Choi](https://www.worldcubeassociation.org/persons/2023CHOI22) | **0** | 0 | 2 | 2 |
+| 77 | [Chan Hyuk Jeon](https://www.worldcubeassociation.org/persons/2016JEON09) | **0** | 0 | 1 | 1 |
+| 78 | [Han Joong Won (한중원)](https://www.worldcubeassociation.org/persons/2012HANJ01) | **0** | 0 | 1 | 1 |
+| 79 | [Jaejoon Hwang](https://www.worldcubeassociation.org/persons/2016HWAN05) | **0** | 0 | 1 | 1 |
+| 80 | [JiHun Yim (임지훈)](https://www.worldcubeassociation.org/persons/2023YIMJ01) | **0** | 0 | 1 | 1 |
+| 81 | [Minjoon Jeong](https://www.worldcubeassociation.org/persons/2023JEON09) | **0** | 0 | 1 | 1 |
+| 82 | [Sichan Joseph Lee](https://www.worldcubeassociation.org/persons/2024LEES04) | **0** | 0 | 1 | 1 |
+| 83 | [Siwoo Kim](https://www.worldcubeassociation.org/persons/2022KIMS12) | **0** | 0 | 1 | 1 |
+| 84 | [Steve Baek](https://www.worldcubeassociation.org/persons/2012BAEK01) | **0** | 0 | 1 | 1 |
+| 85 | [Woo Joo Lee](https://www.worldcubeassociation.org/persons/2024LEEW03) | **0** | 0 | 1 | 1 |
+| 86 | [Yu Byeong-Seon (유병선)](https://www.worldcubeassociation.org/persons/2008BYEO01) | **0** | 0 | 1 | 1 |

@@ -1,7 +1,7 @@
 ## Worst result providing a podium
 
 *Note: Only finals are taken into account. Results where the main statistic is DNF are ignored.*
-*Updated on 22 November 2026*
+*Updated on 15 December 2026*
 
 
 ### Rubik's Cube
@@ -200,8 +200,8 @@
 | 15 | [ChoongMyoung Lee (이충명)](https://www.worldcubeassociation.org/persons/2012LEEC01) | 25 | **26.67** | [FMC Asia 2016](https://www.worldcubeassociation.org/competitions/FMCAsia2016/results/podiums#e333fm) | 1 |
 | 16 | [Joon Cha (차준혁)](https://www.worldcubeassociation.org/persons/2012CHAJ01) | 24 | **26.67** | [Southeast FMC Championship 2025](https://www.worldcubeassociation.org/competitions/SoutheastFMCChampionship2025/results/podiums#e333fm) | 3 |
 | 17 | [Minhyun Kim (김민현)](https://www.worldcubeassociation.org/persons/2007MINH01) | 22 | **26.67** | [Vardagscubing I - Uppsala 2022](https://www.worldcubeassociation.org/competitions/VardagscubingIUppsala2022/results/podiums#e333fm) | 2 |
-| 18 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 25 | **26.00** | [Philippine Championship 2024](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2024/results/podiums#e333fm) | 1 |
-| 19 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 25 | **26.00** | [Korean FMC Championship 2023](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2023/results/podiums#e333fm) | 2 |
+| 18 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 25 | **26.00** | [Korean FMC Championship 2023](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2023/results/podiums#e333fm) | 2 |
+| 19 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 25 | **26.00** | [Philippine Championship 2024](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2024/results/podiums#e333fm) | 1 |
 | 20 | [Dohyun Kim (김도현)](https://www.worldcubeassociation.org/persons/2013KIMD01) | 24 | **26.00** | [Please Be Quiet Korea 2019](https://www.worldcubeassociation.org/competitions/PleaseBeQuietKorea2019/results/podiums#e333fm) | 1 |
 
 ### 3x3x3 One-Handed

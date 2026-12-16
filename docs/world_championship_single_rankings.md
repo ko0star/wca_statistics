@@ -1,7 +1,7 @@
 ## World Championship single rankings
 
 *Note: Top 20 Korean competitors by event at World Championships.*
-*Updated on 22 November 2026*
+*Updated on 15 December 2026*
 
 
 ### Rubik's Cube
@@ -36,12 +36,12 @@
 | 1 | 1.12 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
 | 2 | 1.20 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 3 | 1.23 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
-| 4 | 1.25 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017) |
-| 5 | 1.25 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
+| 4 | 1.25 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
+| 5 | 1.25 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017) |
 | 6 | 1.40 | [Jong-Ho Jeong (정종호)](https://www.worldcubeassociation.org/persons/2008JONG03) | Republic of Korea | [World Championship 2015](https://www.worldcubeassociation.org/competitions/WC2015) |
 | 7 | 1.45 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
-| 8 | 1.46 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
-| 9 | 1.46 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
+| 8 | 1.46 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
+| 9 | 1.46 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 10 | 1.49 | [Shin Myeong Park (박신명)](https://www.worldcubeassociation.org/persons/2015MYEO01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 11 | 1.51 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
 | 12 | 1.52 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | Republic of Korea | [WCA World Championship 2019](https://www.worldcubeassociation.org/competitions/WC2019) |
@@ -186,13 +186,13 @@
 | 1 | 20 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 2 | 21 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
 | 3 | 23 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
-| 4 | 25 | [Dohyun Kim (김도현)](https://www.worldcubeassociation.org/persons/2013KIMD01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
-| 5 | 25 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
+| 4 | 25 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
+| 5 | 25 | [Dohyun Kim (김도현)](https://www.worldcubeassociation.org/persons/2013KIMD01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 6 | 28 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
-| 7 | 29 | [Jong-Ho Jeong (정종호)](https://www.worldcubeassociation.org/persons/2008JONG03) | Republic of Korea | [World Championship 2015](https://www.worldcubeassociation.org/competitions/WC2015) |
+| 7 | 29 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 8 | 29 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 9 | 29 | [Joon Cha (차준혁)](https://www.worldcubeassociation.org/persons/2012CHAJ01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
-| 10 | 29 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
+| 10 | 29 | [Jong-Ho Jeong (정종호)](https://www.worldcubeassociation.org/persons/2008JONG03) | Republic of Korea | [World Championship 2015](https://www.worldcubeassociation.org/competitions/WC2015) |
 | 11 | 30 | [Jong-Ho Jeong (정종호)](https://www.worldcubeassociation.org/persons/2008JONG03) | Republic of Korea | [WCA World Championship 2019](https://www.worldcubeassociation.org/competitions/WC2019) |
 | 12 | 32 | [Choi Goho (최고호)](https://www.worldcubeassociation.org/persons/2007GOHO01) | Republic of Korea | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017) |
 | 13 | 35 | [Ilkyoo Choi (최일규)](https://www.worldcubeassociation.org/persons/2008CHOI04) | Republic of Korea | [WCA World Championship 2019](https://www.worldcubeassociation.org/competitions/WC2019) |
@@ -227,7 +227,7 @@
 | 17 | 10.66 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
 | 18 | 10.66 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
 | 19 | 10.77 | [Min-Je Song (송민제)](https://www.worldcubeassociation.org/persons/2016SONG03) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
-| 20 | 11.15 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [WCA World Championship 2019](https://www.worldcubeassociation.org/competitions/WC2019) |
+| 20 | 11.15 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 
 ### Megaminx
 
@@ -288,8 +288,8 @@
 | 3 | 4.04 | [Kim Minjong (김민종)](https://www.worldcubeassociation.org/persons/2022MINJ05) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
 | 4 | 4.48 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 5 | 4.81 | [EunKyeol Seo (서은결)](https://www.worldcubeassociation.org/persons/2022SEOE01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
-| 6 | 5.32 | [On Yu (온유)](https://www.worldcubeassociation.org/persons/2019YUON01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
-| 7 | 5.32 | [Woo Seongmin (우성민)](https://www.worldcubeassociation.org/persons/2022SEON01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
+| 6 | 5.32 | [Woo Seongmin (우성민)](https://www.worldcubeassociation.org/persons/2022SEON01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
+| 7 | 5.32 | [On Yu (온유)](https://www.worldcubeassociation.org/persons/2019YUON01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 8 | 5.87 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 9 | 6.16 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 10 | 6.58 | [Yunsung Nam](https://www.worldcubeassociation.org/persons/2024NAMY01) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
@@ -320,8 +320,8 @@
 | 10 | 2.80 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 11 | 2.86 | [Jong-Ho Jeong (정종호)](https://www.worldcubeassociation.org/persons/2008JONG03) | Republic of Korea | [World Championship 2015](https://www.worldcubeassociation.org/competitions/WC2015) |
 | 12 | 2.89 | [Jusun Choi (최주선)](https://www.worldcubeassociation.org/persons/2011CHOI04) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
-| 13 | 2.90 | [SeongYong Yoo (유성용)](https://www.worldcubeassociation.org/persons/2022YOOS01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
-| 14 | 2.90 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
+| 13 | 2.90 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
+| 14 | 2.90 | [SeongYong Yoo (유성용)](https://www.worldcubeassociation.org/persons/2022YOOS01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 15 | 2.96 | [Park Ji Won (박지원)](https://www.worldcubeassociation.org/persons/2017WONP01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 16 | 3.02 | [Dongheon Ryu (류동헌)](https://www.worldcubeassociation.org/persons/2017RYUD02) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
 | 17 | 3.13 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |

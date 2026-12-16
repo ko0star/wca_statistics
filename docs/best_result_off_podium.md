@@ -1,7 +1,7 @@
 ## Best result not providing a podium
 
 *Note: Only finals are taken into account.*
-*Updated on 22 November 2026*
+*Updated on 15 December 2026*
 
 
 ### Rubik's Cube
@@ -21,13 +21,13 @@
 | 11 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 6.02 | **7.00** | [Okay Okcheon 2026](https://www.worldcubeassociation.org/competitions/OkayOkcheon2026/results/all#e333_f) | 4 |
 | 12 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 6.38 | **7.04** | [Seoul Winter 2024](https://www.worldcubeassociation.org/competitions/SeoulWinter2024/results/all#e333_f) | 5 |
 | 13 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 6.45 | **7.08** | [Secret Hwawon 2026](https://www.worldcubeassociation.org/competitions/SecretHwawon2026/results/all#e333_f) | 4 |
-| 14 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 6.13 | **7.16** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#e333_f) | 6 |
-| 15 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | 6.45 | **7.16** | [Hamchang Open 2023](https://www.worldcubeassociation.org/competitions/HamchangOpen2023/results/all#e333_f) | 4 |
-| 16 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | 6.92 | **7.16** | [Hamchang Open 2023](https://www.worldcubeassociation.org/competitions/HamchangOpen2023/results/all#e333_f) | 5 |
-| 17 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 6.74 | **7.18** | [UCSD Extravaganza 2023](https://www.worldcubeassociation.org/competitions/UCSDExtravaganza2023/results/all#e333_f) | 4 |
-| 18 | [Yeojun Hwang (황여준)](https://www.worldcubeassociation.org/persons/2024HWAN04) | 6.76 | **7.22** | [Secret Hwawon 2026](https://www.worldcubeassociation.org/competitions/SecretHwawon2026/results/all#e333_f) | 5 |
-| 19 | [Hyunmin Roh (노현민)](https://www.worldcubeassociation.org/persons/2022ROHH01) | 5.08 | **7.25** | [Okay Okcheon 2026](https://www.worldcubeassociation.org/competitions/OkayOkcheon2026/results/all#e333_f) | 5 |
-| 20 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 6.82 | **7.26** | [Secret Hwawon 2026](https://www.worldcubeassociation.org/competitions/SecretHwawon2026/results/all#e333_f) | 6 |
+| 14 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 6.64 | **7.11** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#e333_f) | 4 |
+| 15 | [DongGun Kim (김동건)](https://www.worldcubeassociation.org/persons/2025KIMD13) | 6.06 | **7.13** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#e333_f) | 5 |
+| 16 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 6.13 | **7.16** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#e333_f) | 6 |
+| 17 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | 6.45 | **7.16** | [Hamchang Open 2023](https://www.worldcubeassociation.org/competitions/HamchangOpen2023/results/all#e333_f) | 4 |
+| 18 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | 6.92 | **7.16** | [Hamchang Open 2023](https://www.worldcubeassociation.org/competitions/HamchangOpen2023/results/all#e333_f) | 5 |
+| 19 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 6.74 | **7.18** | [UCSD Extravaganza 2023](https://www.worldcubeassociation.org/competitions/UCSDExtravaganza2023/results/all#e333_f) | 4 |
+| 20 | [Yeojun Hwang (황여준)](https://www.worldcubeassociation.org/persons/2024HWAN04) | 6.76 | **7.22** | [Secret Hwawon 2026](https://www.worldcubeassociation.org/competitions/SecretHwawon2026/results/all#e333_f) | 5 |
 
 ### 2x2x2 Cube
 
@@ -46,13 +46,13 @@
 | 11 | [Yeohun Chwa (좌여훈)](https://www.worldcubeassociation.org/persons/2022CHWA01) | 1.54 | **2.05** | [Seoul Winter 2024](https://www.worldcubeassociation.org/competitions/SeoulWinter2024/results/all#e222_f) | 4 |
 | 12 | [Yeojun Hwang (황여준)](https://www.worldcubeassociation.org/persons/2024HWAN04) | 1.49 | **2.06** | [Seoul Summer 2026](https://www.worldcubeassociation.org/competitions/SeoulSummer2026/results/all#e222_f) | 4 |
 | 13 | [Seojun Park](https://www.worldcubeassociation.org/persons/2023PARK56) | 1.80 | **2.07** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#e222_f) | 5 |
-| 14 | [Lee Seong Vin (이성빈)](https://www.worldcubeassociation.org/persons/2023VINL01) | 1.43 | **2.09** | [Seoul Winter 2024](https://www.worldcubeassociation.org/competitions/SeoulWinter2024/results/all#e222_f) | 5 |
-| 15 | [Seo Jin Yang (양서진)](https://www.worldcubeassociation.org/persons/2023YANG73) | 1.44 | **2.09** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#e222_f) | 4 |
-| 16 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 1.71 | **2.09** | [Play Cube X4 2019](https://www.worldcubeassociation.org/competitions/PlayCubeX42019/results/all#e222_f) | 4 |
-| 17 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 1.33 | **2.10** | [Seoul Summer 2026](https://www.worldcubeassociation.org/competitions/SeoulSummer2026/results/all#e222_f) | 5 |
-| 18 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 1.67 | **2.11** | [Okay Okcheon 2026](https://www.worldcubeassociation.org/competitions/OkayOkcheon2026/results/all#e222_f) | 4 |
-| 19 | [Seo Jin Yang (양서진)](https://www.worldcubeassociation.org/persons/2023YANG73) | 1.70 | **2.12** | [Seoul Winter 2024](https://www.worldcubeassociation.org/competitions/SeoulWinter2024/results/all#e222_f) | 6 |
-| 20 | [YoonSung Choi (최윤성)](https://www.worldcubeassociation.org/persons/2024CHOI36) | 0.85 | **2.13** | [Seoul Summer 2026](https://www.worldcubeassociation.org/competitions/SeoulSummer2026/results/all#e222_f) | 6 |
+| 14 | [YoonSung Choi (최윤성)](https://www.worldcubeassociation.org/persons/2024CHOI36) | 1.13 | **2.09** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#e222_f) | 4 |
+| 15 | [Lee Seong Vin (이성빈)](https://www.worldcubeassociation.org/persons/2023VINL01) | 1.43 | **2.09** | [Seoul Winter 2024](https://www.worldcubeassociation.org/competitions/SeoulWinter2024/results/all#e222_f) | 5 |
+| 16 | [Seo Jin Yang (양서진)](https://www.worldcubeassociation.org/persons/2023YANG73) | 1.44 | **2.09** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#e222_f) | 4 |
+| 17 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 1.71 | **2.09** | [Play Cube X4 2019](https://www.worldcubeassociation.org/competitions/PlayCubeX42019/results/all#e222_f) | 4 |
+| 18 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 1.33 | **2.10** | [Seoul Summer 2026](https://www.worldcubeassociation.org/competitions/SeoulSummer2026/results/all#e222_f) | 5 |
+| 19 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 1.67 | **2.11** | [Okay Okcheon 2026](https://www.worldcubeassociation.org/competitions/OkayOkcheon2026/results/all#e222_f) | 4 |
+| 20 | [Seo Jin Yang (양서진)](https://www.worldcubeassociation.org/persons/2023YANG73) | 1.70 | **2.12** | [Seoul Winter 2024](https://www.worldcubeassociation.org/competitions/SeoulWinter2024/results/all#e222_f) | 6 |
 
 ### 4x4x4 Cube
 
@@ -70,14 +70,14 @@
 | 10 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | 26.37 | **26.68** | [Korean Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanChampionship2024/results/all#e444_f) | 4 |
 | 11 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 25.16 | **26.95** | [Seoul Winter 2024](https://www.worldcubeassociation.org/competitions/SeoulWinter2024/results/all#e444_f) | 4 |
 | 12 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 24.74 | **27.00** | [Happy Suseong 2025](https://www.worldcubeassociation.org/competitions/HappySuseong2025/results/all#e444_f) | 4 |
-| 13 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 26.46 | **27.39** | [Happy Suseong 2025](https://www.worldcubeassociation.org/competitions/HappySuseong2025/results/all#e444_f) | 5 |
-| 14 | [Jinseo Hong](https://www.worldcubeassociation.org/persons/2017HONG17) | 21.85 | **27.52** | [New York Championship 2022](https://www.worldcubeassociation.org/competitions/NewYorkChampionship2022/results/all#e444_f) | 4 |
-| 15 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 24.74 | **27.53** | [Hamoye Jinju 2026](https://www.worldcubeassociation.org/competitions/HamoyeJinju2026/results/all#e444_f) | 4 |
-| 16 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 22.58 | **27.73** | [Hamchang Open 2023](https://www.worldcubeassociation.org/competitions/HamchangOpen2023/results/all#e444_f) | 4 |
-| 17 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 23.51 | **27.93** | [Beijing Summer 2025](https://www.worldcubeassociation.org/competitions/BeijingSummer2025/results/all#e444_f) | 8 |
-| 18 | [Jinseo Hong](https://www.worldcubeassociation.org/persons/2017HONG17) | 22.90 | **28.04** | [Princeton Fall 2022](https://www.worldcubeassociation.org/competitions/PrincetonFall2022/results/all#e444_c) | 4 |
-| 19 | [Kim Eden (김이든)](https://www.worldcubeassociation.org/persons/2024EDEN01) | 23.84 | **28.12** | [Hamoye Jinju 2026](https://www.worldcubeassociation.org/competitions/HamoyeJinju2026/results/all#e444_f) | 5 |
-| 20 | [Jinseo Hong](https://www.worldcubeassociation.org/persons/2017HONG17) | 26.62 | **28.33** | [Northeast Championship 2022](https://www.worldcubeassociation.org/competitions/NortheastChampionship2022/results/all#e444_f) | 7 |
+| 13 | [HyunDong You (유현동)](https://www.worldcubeassociation.org/persons/2011HYEO01) | 25.11 | **27.12** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#e444_f) | 4 |
+| 14 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 26.46 | **27.39** | [Happy Suseong 2025](https://www.worldcubeassociation.org/competitions/HappySuseong2025/results/all#e444_f) | 5 |
+| 15 | [Jinseo Hong](https://www.worldcubeassociation.org/persons/2017HONG17) | 21.85 | **27.52** | [New York Championship 2022](https://www.worldcubeassociation.org/competitions/NewYorkChampionship2022/results/all#e444_f) | 4 |
+| 16 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 24.74 | **27.53** | [Hamoye Jinju 2026](https://www.worldcubeassociation.org/competitions/HamoyeJinju2026/results/all#e444_f) | 4 |
+| 17 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 22.58 | **27.73** | [Hamchang Open 2023](https://www.worldcubeassociation.org/competitions/HamchangOpen2023/results/all#e444_f) | 4 |
+| 18 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 23.51 | **27.93** | [Beijing Summer 2025](https://www.worldcubeassociation.org/competitions/BeijingSummer2025/results/all#e444_f) | 8 |
+| 19 | [Jinseo Hong](https://www.worldcubeassociation.org/persons/2017HONG17) | 22.90 | **28.04** | [Princeton Fall 2022](https://www.worldcubeassociation.org/competitions/PrincetonFall2022/results/all#e444_c) | 4 |
+| 20 | [Kim Eden (김이든)](https://www.worldcubeassociation.org/persons/2024EDEN01) | 23.84 | **28.12** | [Hamoye Jinju 2026](https://www.worldcubeassociation.org/competitions/HamoyeJinju2026/results/all#e444_f) | 5 |
 
 ### 5x5x5 Cube
 
@@ -89,20 +89,20 @@
 | 4 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 42.77 | **46.16** | [Taiwan Championship 2023](https://www.worldcubeassociation.org/competitions/TaiwanChampionship2023/results/all#e555_f) | 4 |
 | 5 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 41.61 | **47.94** | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024/results/all#e555_f) | 10 |
 | 6 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 46.51 | **48.64** | [Taiwan Championship 2025](https://www.worldcubeassociation.org/competitions/TaiwanChampionship2025/results/all#e555_f) | 5 |
-| 7 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 46.22 | **50.14** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#e555_f) | 5 |
-| 8 | [Jinseo Hong](https://www.worldcubeassociation.org/persons/2017HONG17) | 48.40 | **50.29** | [Mid-Atlantic Championship 2026](https://www.worldcubeassociation.org/competitions/MidAtlanticChampionship2026/results/all#e555_f) | 6 |
-| 9 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | 47.48 | **50.33** | [Okay Okcheon 2026](https://www.worldcubeassociation.org/competitions/OkayOkcheon2026/results/all#e555_f) | 4 |
-| 10 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 45.26 | **50.54** | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026/results/all#e555_f) | 4 |
-| 11 | [MinGwan Yeo (여민관)](https://www.worldcubeassociation.org/persons/2018MING07) | 49.47 | **50.58** | [XMUM Cube Open 2026](https://www.worldcubeassociation.org/competitions/XMUMCubeOpen2026/results/all#e555_f) | 4 |
-| 12 | [Do Hyun Kwon (권도현)](https://www.worldcubeassociation.org/persons/2018KWON01) | 44.86 | **50.63** | [Korean Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanChampionship2024/results/all#e555_f) | 5 |
-| 13 | [Minkyu Shin (신민규)](https://www.worldcubeassociation.org/persons/2018SHIN08) | 50.20 | **50.90** | [Please Big Cubes Korea 2025](https://www.worldcubeassociation.org/competitions/PleaseBigCubesKorea2025/results/all#e555_f) | 4 |
-| 14 | [MinGwan Yeo (여민관)](https://www.worldcubeassociation.org/persons/2018MING07) | 50.47 | **50.95** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#e555_f) | 6 |
-| 15 | [Park Ji Won (박지원)](https://www.worldcubeassociation.org/persons/2017WONP01) | 47.75 | **51.23** | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026/results/all#e555_f) | 5 |
-| 16 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | 46.14 | **51.44** | [Hamchang Winter 2024](https://www.worldcubeassociation.org/competitions/HamchangWinter2024/results/all#e555_f) | 4 |
-| 17 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 49.11 | **51.44** | [Busan Spring 2024](https://www.worldcubeassociation.org/competitions/BusanSpring2024/results/all#e555_f) | 4 |
-| 18 | [MinGwan Yeo (여민관)](https://www.worldcubeassociation.org/persons/2018MING07) | 45.66 | **51.73** | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026/results/all#e555_f) | 6 |
-| 19 | [Jinseo Hong](https://www.worldcubeassociation.org/persons/2017HONG17) | 48.87 | **52.10** | [Mid-Atlantic Championship 2023](https://www.worldcubeassociation.org/competitions/MidAtlanticChampionship2023/results/all#e555_f) | 4 |
-| 20 | [JeYoung Park (박제영)](https://www.worldcubeassociation.org/persons/2024PARK56) | 50.35 | **52.22** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#e555_f) | 5 |
+| 7 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 45.12 | **49.52** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#e555_f) | 4 |
+| 8 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 46.22 | **50.14** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#e555_f) | 5 |
+| 9 | [Jinseo Hong](https://www.worldcubeassociation.org/persons/2017HONG17) | 48.40 | **50.29** | [Mid-Atlantic Championship 2026](https://www.worldcubeassociation.org/competitions/MidAtlanticChampionship2026/results/all#e555_f) | 6 |
+| 10 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | 47.48 | **50.33** | [Okay Okcheon 2026](https://www.worldcubeassociation.org/competitions/OkayOkcheon2026/results/all#e555_f) | 4 |
+| 11 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 45.26 | **50.54** | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026/results/all#e555_f) | 4 |
+| 12 | [MinGwan Yeo (여민관)](https://www.worldcubeassociation.org/persons/2018MING07) | 49.47 | **50.58** | [XMUM Cube Open 2026](https://www.worldcubeassociation.org/competitions/XMUMCubeOpen2026/results/all#e555_f) | 4 |
+| 13 | [Do Hyun Kwon (권도현)](https://www.worldcubeassociation.org/persons/2018KWON01) | 44.86 | **50.63** | [Korean Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanChampionship2024/results/all#e555_f) | 5 |
+| 14 | [Minkyu Shin (신민규)](https://www.worldcubeassociation.org/persons/2018SHIN08) | 50.20 | **50.90** | [Please Big Cubes Korea 2025](https://www.worldcubeassociation.org/competitions/PleaseBigCubesKorea2025/results/all#e555_f) | 4 |
+| 15 | [MinGwan Yeo (여민관)](https://www.worldcubeassociation.org/persons/2018MING07) | 50.47 | **50.95** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#e555_f) | 6 |
+| 16 | [Park Ji Won (박지원)](https://www.worldcubeassociation.org/persons/2017WONP01) | 47.75 | **51.23** | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026/results/all#e555_f) | 5 |
+| 17 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | 46.14 | **51.44** | [Hamchang Winter 2024](https://www.worldcubeassociation.org/competitions/HamchangWinter2024/results/all#e555_f) | 4 |
+| 18 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 49.11 | **51.44** | [Busan Spring 2024](https://www.worldcubeassociation.org/competitions/BusanSpring2024/results/all#e555_f) | 4 |
+| 19 | [Yi Seung-Woo (이승우)](https://www.worldcubeassociation.org/persons/2007SEUN04) | 49.86 | **51.44** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#e555_f) | 5 |
+| 20 | [JeYoung Park (박제영)](https://www.worldcubeassociation.org/persons/2024PARK56) | 48.24 | **51.62** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#e555_f) | 6 |
 
 ### 6x6x6 Cube
 
@@ -114,20 +114,20 @@
 | 4 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 1:17.11 | **1:27.23** | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023/results/all#e666_f) | 12 |
 | 5 | [Seungyong Han (한승용)](https://www.worldcubeassociation.org/persons/2021HANS08) | 1:20.79 | **1:28.74** | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026/results/all#e666_f) | 4 |
 | 6 | [Do Hyun Kwon (권도현)](https://www.worldcubeassociation.org/persons/2018KWON01) | 1:28.82 | **1:29.53** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#e666_f) | 4 |
-| 7 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 1:24.61 | **1:30.60** | [WCA World Championship 2019](https://www.worldcubeassociation.org/competitions/WC2019/results/all#e666_f) | 4 |
-| 8 | [Seungyong Han (한승용)](https://www.worldcubeassociation.org/persons/2021HANS08) | 1:25.44 | **1:30.85** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#e666_f) | 5 |
-| 9 | [Seungyong Han (한승용)](https://www.worldcubeassociation.org/persons/2021HANS08) | 1:26.76 | **1:31.03** | [Okay Okcheon 2026](https://www.worldcubeassociation.org/competitions/OkayOkcheon2026/results/all#e666_f) | 4 |
-| 10 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | 1:30.26 | **1:33.06** | [Hamchang Winter 2024](https://www.worldcubeassociation.org/competitions/HamchangWinter2024/results/all#e666_f) | 4 |
-| 11 | [Jinseo Hong](https://www.worldcubeassociation.org/persons/2017HONG17) | 1:25.07 | **1:33.31** | [Mid-Atlantic Championship 2026](https://www.worldcubeassociation.org/competitions/MidAtlanticChampionship2026/results/all#e666_c) | 5 |
-| 12 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | 1:31.25 | **1:33.71** | [Korean Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanChampionship2024/results/all#e666_f) | 4 |
-| 13 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 1:28.28 | **1:34.40** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#e666_f) | 5 |
-| 14 | [Minkyu Shin (신민규)](https://www.worldcubeassociation.org/persons/2018SHIN08) | 1:30.64 | **1:35.70** | [Please Big Cubes Korea 2025](https://www.worldcubeassociation.org/competitions/PleaseBigCubesKorea2025/results/all#e666_f) | 4 |
-| 15 | [Do Hyun Kwon (권도현)](https://www.worldcubeassociation.org/persons/2018KWON01) | 1:28.04 | **1:35.93** | [Daegu Cold Winter 2024](https://www.worldcubeassociation.org/competitions/DaeguColdWinter2024/results/all#e666_f) | 4 |
-| 16 | [Seungyong Han (한승용)](https://www.worldcubeassociation.org/persons/2021HANS08) | 1:28.97 | **1:36.28** | [Korean Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanChampionship2024/results/all#e666_f) | 5 |
-| 17 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | 1:30.70 | **1:36.37** | [Daegu Cold Winter 2024](https://www.worldcubeassociation.org/competitions/DaeguColdWinter2024/results/all#e666_f) | 5 |
-| 18 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | 1:35.09 | **1:36.61** | [Korean Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanChampionship2024/results/all#e666_f) | 6 |
-| 19 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 1:34.42 | **1:37.91** | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026/results/all#e666_f) | 5 |
-| 20 | [Jinseo Hong](https://www.worldcubeassociation.org/persons/2017HONG17) | 1:33.43 | **1:37.95** | [Mid-Atlantic Championship 2023](https://www.worldcubeassociation.org/competitions/MidAtlanticChampionship2023/results/all#e666_f) | 6 |
+| 7 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 1:26.02 | **1:30.22** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#e666_f) | 4 |
+| 8 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 1:24.61 | **1:30.60** | [WCA World Championship 2019](https://www.worldcubeassociation.org/competitions/WC2019/results/all#e666_f) | 4 |
+| 9 | [Seungyong Han (한승용)](https://www.worldcubeassociation.org/persons/2021HANS08) | 1:25.44 | **1:30.85** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#e666_f) | 5 |
+| 10 | [Seungyong Han (한승용)](https://www.worldcubeassociation.org/persons/2021HANS08) | 1:26.76 | **1:31.03** | [Okay Okcheon 2026](https://www.worldcubeassociation.org/competitions/OkayOkcheon2026/results/all#e666_f) | 4 |
+| 11 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | 1:30.26 | **1:33.06** | [Hamchang Winter 2024](https://www.worldcubeassociation.org/competitions/HamchangWinter2024/results/all#e666_f) | 4 |
+| 12 | [Jinseo Hong](https://www.worldcubeassociation.org/persons/2017HONG17) | 1:25.07 | **1:33.31** | [Mid-Atlantic Championship 2026](https://www.worldcubeassociation.org/competitions/MidAtlanticChampionship2026/results/all#e666_c) | 5 |
+| 13 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | 1:31.25 | **1:33.71** | [Korean Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanChampionship2024/results/all#e666_f) | 4 |
+| 14 | [Sooho Lee (이수호)](https://www.worldcubeassociation.org/persons/2014LEES01) | 1:28.28 | **1:34.40** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#e666_f) | 5 |
+| 15 | [Minkyu Shin (신민규)](https://www.worldcubeassociation.org/persons/2018SHIN08) | 1:30.64 | **1:35.70** | [Please Big Cubes Korea 2025](https://www.worldcubeassociation.org/competitions/PleaseBigCubesKorea2025/results/all#e666_f) | 4 |
+| 16 | [Do Hyun Kwon (권도현)](https://www.worldcubeassociation.org/persons/2018KWON01) | 1:28.04 | **1:35.93** | [Daegu Cold Winter 2024](https://www.worldcubeassociation.org/competitions/DaeguColdWinter2024/results/all#e666_f) | 4 |
+| 17 | [Seungyong Han (한승용)](https://www.worldcubeassociation.org/persons/2021HANS08) | 1:28.97 | **1:36.28** | [Korean Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanChampionship2024/results/all#e666_f) | 5 |
+| 18 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | 1:30.70 | **1:36.37** | [Daegu Cold Winter 2024](https://www.worldcubeassociation.org/competitions/DaeguColdWinter2024/results/all#e666_f) | 5 |
+| 19 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | 1:35.09 | **1:36.61** | [Korean Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanChampionship2024/results/all#e666_f) | 6 |
+| 20 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 1:34.42 | **1:37.91** | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026/results/all#e666_f) | 5 |
 
 ### 7x7x7 Cube
 
@@ -171,13 +171,13 @@
 | 11 | [Jonghyun Choi (최종현)](https://www.worldcubeassociation.org/persons/2016CHOI13) | **26.51** | DNF | [Uhseo Osong 2025](https://www.worldcubeassociation.org/competitions/UhseoOsong2025/results/all#e333bf_f) | 6 |
 | 12 | [Jonghyun Kim (김종현)](https://www.worldcubeassociation.org/persons/2024KIMJ11) | **26.54** | DNF | [Trick or Blind Seoul 2026](https://www.worldcubeassociation.org/competitions/TrickorBlindSeoul2026/results/all#e333bf_f) | 5 |
 | 13 | [Jonghyun Choi (최종현)](https://www.worldcubeassociation.org/persons/2016CHOI13) | **26.80** | DNF | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024/results/all#e333bf_f) | 10 |
-| 14 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) | **27.32** | DNF | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#e333bf_f) | 6 |
-| 15 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) | **27.93** | DNF | [PBQ Korea Spring 2025](https://www.worldcubeassociation.org/competitions/PBQKoreaSpring2025/results/all#e333bf_f) | 4 |
-| 16 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | **28.42** | DNF | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026/results/all#e333bf_f) | 6 |
-| 17 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | **28.59** | DNF | [Trick or Blind Seoul 2026](https://www.worldcubeassociation.org/competitions/TrickorBlindSeoul2026/results/all#e333bf_f) | 6 |
-| 18 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) | **28.61** | 34.42 | [Taiwan Championship 2025](https://www.worldcubeassociation.org/competitions/TaiwanChampionship2025/results/all#e333bf_f) | 7 |
-| 19 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | **28.79** | DNF | [Western Championship 2023](https://www.worldcubeassociation.org/competitions/CubingUSAWesternChampionship2023/results/all#e333bf_f) | 7 |
-| 20 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) | **28.83** | DNF | [Taipei PBQ Open 2026](https://www.worldcubeassociation.org/competitions/TaipeiPBQOpen2026/results/all#e333bf_f) | 4 |
+| 14 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) | **26.80** | DNF | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#e333bf_f) | 4 |
+| 15 | [Jonghyun Kim (김종현)](https://www.worldcubeassociation.org/persons/2024KIMJ11) | **27.11** | DNF | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#e333bf_f) | 5 |
+| 16 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) | **27.32** | DNF | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#e333bf_f) | 6 |
+| 17 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) | **27.93** | DNF | [PBQ Korea Spring 2025](https://www.worldcubeassociation.org/competitions/PBQKoreaSpring2025/results/all#e333bf_f) | 4 |
+| 18 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | **28.42** | DNF | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026/results/all#e333bf_f) | 6 |
+| 19 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | **28.59** | DNF | [Trick or Blind Seoul 2026](https://www.worldcubeassociation.org/competitions/TrickorBlindSeoul2026/results/all#e333bf_f) | 6 |
+| 20 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) | **28.61** | 34.42 | [Taiwan Championship 2025](https://www.worldcubeassociation.org/competitions/TaiwanChampionship2025/results/all#e333bf_f) | 7 |
 
 ### 3x3x3 Fewest Moves
 
@@ -189,20 +189,20 @@
 | 4 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 23 | **23.33** | [NAC 2024](https://www.worldcubeassociation.org/competitions/NAC2024/results/all#e333fm_f) | 5 |
 | 5 | [Dohyun Kim (김도현)](https://www.worldcubeassociation.org/persons/2013KIMD01) | 23 | **23.67** | [Korean FMC Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2024/results/all#e333fm_f) | 4 |
 | 6 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 21 | **24.00** | [Silent Korea Open 2025](https://www.worldcubeassociation.org/competitions/SilentKoreaOpen2025/results/all#e333fm_f) | 5 |
-| 7 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) | 21 | **24.33** | [FMC Busan 2025](https://www.worldcubeassociation.org/competitions/FMCBusan2025/results/all#e333fm_f) | 4 |
-| 8 | [Jaehyun Jeong (정재현)](https://www.worldcubeassociation.org/persons/2016JEON02) | 21 | **24.33** | [Korean FMC Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2024/results/all#e333fm_f) | 5 |
+| 7 | [Jaehyun Jeong (정재현)](https://www.worldcubeassociation.org/persons/2016JEON02) | 21 | **24.33** | [Korean FMC Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2024/results/all#e333fm_f) | 5 |
+| 8 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) | 21 | **24.33** | [FMC Busan 2025](https://www.worldcubeassociation.org/competitions/FMCBusan2025/results/all#e333fm_f) | 4 |
 | 9 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 23 | **24.67** | [Korean FMC Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2024/results/all#e333fm_f) | 7 |
 | 10 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) | 23 | **25.00** | [Seoul Silent Shhpring 2026](https://www.worldcubeassociation.org/competitions/SeoulSilentShhpring2026/results/all#e333fm_f) | 4 |
-| 11 | [Dohyun Kim (김도현)](https://www.worldcubeassociation.org/persons/2013KIMD01) | 25 | **25.00** | [Silent Korea Open 2026](https://www.worldcubeassociation.org/competitions/SilentKoreaOpen2026/results/all#e333fm_f) | 4 |
-| 12 | [Dohyun Kim (김도현)](https://www.worldcubeassociation.org/persons/2013KIMD01) | 24 | **25.33** | [Korean FMC Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2025/results/all#e333fm_f) | 6 |
-| 13 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 24 | **25.33** | [Korean FMC Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2025/results/all#e333fm_f) | 6 |
-| 14 | [Jihan Lee (이지한)](https://www.worldcubeassociation.org/persons/2025LEEJ41) | 24 | **25.33** | [Korean FMC Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2025/results/all#e333fm_f) | 6 |
-| 15 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) | 23 | **25.67** | [Silent Korea Winter 2024](https://www.worldcubeassociation.org/competitions/SilentKoreaWinter2024/results/all#e333fm_f) | 4 |
-| 16 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 24 | **25.67** | [FMC Anglo America 2023](https://www.worldcubeassociation.org/competitions/FMCAngloAmerica2023/results/all#e333fm_f) | 4 |
-| 17 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) | 22 | **26.00** | [Korean FMC Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2024/results/all#e333fm_f) | 8 |
-| 18 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) | 23 | **26.00** | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024/results/all#e333fm_f) | 8 |
-| 19 | [Dohyun Kim (김도현)](https://www.worldcubeassociation.org/persons/2013KIMD01) | 25 | **26.00** | [Silent Korea Winter 2024](https://www.worldcubeassociation.org/competitions/SilentKoreaWinter2024/results/all#e333fm_f) | 5 |
-| 20 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 23 | **26.33** | [FMC Asia 2025](https://www.worldcubeassociation.org/competitions/FMCAsia2025/results/all#e333fm_f) | 21 |
+| 11 | [Dohyun Kim (김도현)](https://www.worldcubeassociation.org/persons/2013KIMD01) | 24 | **25.00** | [Korean Quiet Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanQuietChampionship2026/results/all#e333fm_f) | 4 |
+| 12 | [Dohyun Kim (김도현)](https://www.worldcubeassociation.org/persons/2013KIMD01) | 25 | **25.00** | [Silent Korea Open 2026](https://www.worldcubeassociation.org/competitions/SilentKoreaOpen2026/results/all#e333fm_f) | 4 |
+| 13 | [Dohyun Kim (김도현)](https://www.worldcubeassociation.org/persons/2013KIMD01) | 24 | **25.33** | [Korean FMC Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2025/results/all#e333fm_f) | 6 |
+| 14 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 24 | **25.33** | [Korean FMC Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2025/results/all#e333fm_f) | 6 |
+| 15 | [Jihan Lee (이지한)](https://www.worldcubeassociation.org/persons/2025LEEJ41) | 24 | **25.33** | [Korean FMC Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2025/results/all#e333fm_f) | 6 |
+| 16 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) | 23 | **25.67** | [Silent Korea Winter 2024](https://www.worldcubeassociation.org/competitions/SilentKoreaWinter2024/results/all#e333fm_f) | 4 |
+| 17 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 24 | **25.67** | [FMC Anglo America 2023](https://www.worldcubeassociation.org/competitions/FMCAngloAmerica2023/results/all#e333fm_f) | 4 |
+| 18 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) | 22 | **26.00** | [Korean FMC Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanFMCChampionship2024/results/all#e333fm_f) | 8 |
+| 19 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) | 23 | **26.00** | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024/results/all#e333fm_f) | 8 |
+| 20 | [Dohyun Kim (김도현)](https://www.worldcubeassociation.org/persons/2013KIMD01) | 25 | **26.00** | [Silent Korea Winter 2024](https://www.worldcubeassociation.org/competitions/SilentKoreaWinter2024/results/all#e333fm_f) | 5 |
 
 ### 3x3x3 One-Handed
 
@@ -211,23 +211,23 @@
 | 1 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 8.71 | **9.94** | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025/results/all#e333oh_f) | 8 |
 | 2 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 7.57 | **11.05** | [Guangzhou Grand Open 2026](https://www.worldcubeassociation.org/competitions/GuangzhouGrandOpen2026/results/all#e333oh_f) | 5 |
 | 3 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 10.40 | **11.25** | [Anyang Haseyo 2026](https://www.worldcubeassociation.org/competitions/AnyangHaseyo2026/results/all#e333oh_f) | 5 |
-| 4 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 10.66 | **11.34** | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024/results/all#e333oh_f) | 8 |
-| 5 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 11.57 | **11.72** | [Hamchang Winter 2024](https://www.worldcubeassociation.org/competitions/HamchangWinter2024/results/all#e333oh_f) | 4 |
-| 6 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 9.18 | **11.74** | [Paradise Park NxNxN 2024](https://www.worldcubeassociation.org/competitions/ParadiseParkNxNxN2024/results/all#e333oh_f) | 4 |
-| 7 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 9.28 | **11.74** | [Taiwan Championship 2024](https://www.worldcubeassociation.org/competitions/TaiwanChampionship2024/results/all#e333oh_f) | 4 |
-| 8 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 10.03 | **11.79** | [Philippine Championship 2024](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2024/results/all#e333oh_f) | 4 |
-| 9 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | 9.19 | **11.81** | [Korean Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanChampionship2024/results/all#e333oh_f) | 4 |
-| 10 | [Hyo-Min Seo (서효민)](https://www.worldcubeassociation.org/persons/2013SEOH01) | 11.19 | **12.05** | [Anyang Haseyo 2025](https://www.worldcubeassociation.org/competitions/AnyangHaseyo2025/results/all#e333oh_f) | 4 |
-| 11 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 10.45 | **12.11** | [Uhseo Osong 2025](https://www.worldcubeassociation.org/competitions/UhseoOsong2025/results/all#e333oh_f) | 4 |
-| 12 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 10.98 | **12.15** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#e333oh_f) | 4 |
-| 13 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 9.00 | **12.19** | [Philippine Championship 2024](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2024/results/all#e333oh_f) | 7 |
-| 14 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 11.76 | **12.23** | [NAC 2024](https://www.worldcubeassociation.org/competitions/NAC2024/results/all#e333oh_f) | 12 |
-| 15 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 10.86 | **12.25** | [Taiwan Championship 2025](https://www.worldcubeassociation.org/competitions/TaiwanChampionship2025/results/all#e333oh_f) | 7 |
-| 16 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 11.06 | **12.34** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#e333oh_f) | 4 |
-| 17 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 10.38 | **12.52** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#e333oh_f) | 5 |
-| 18 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 10.90 | **12.54** | [Ansan Autumn 2026](https://www.worldcubeassociation.org/competitions/AnsanAutumn2026/results/all#e333oh_f) | 4 |
-| 19 | [Hyunseung Ko (고현승)](https://www.worldcubeassociation.org/persons/2025KOHY02) | 11.41 | **12.57** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#e333oh_f) | 4 |
-| 20 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | 10.26 | **12.62** | [Philippine Championship 2025](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2025/results/all#e333oh_f) | 6 |
+| 4 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | 9.01 | **11.30** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#e333oh_f) | 4 |
+| 5 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 10.66 | **11.34** | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024/results/all#e333oh_f) | 8 |
+| 6 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | 10.71 | **11.38** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#e333oh_f) | 5 |
+| 7 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 11.57 | **11.72** | [Hamchang Winter 2024](https://www.worldcubeassociation.org/competitions/HamchangWinter2024/results/all#e333oh_f) | 4 |
+| 8 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 9.18 | **11.74** | [Paradise Park NxNxN 2024](https://www.worldcubeassociation.org/competitions/ParadiseParkNxNxN2024/results/all#e333oh_f) | 4 |
+| 9 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 9.28 | **11.74** | [Taiwan Championship 2024](https://www.worldcubeassociation.org/competitions/TaiwanChampionship2024/results/all#e333oh_f) | 4 |
+| 10 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 10.03 | **11.79** | [Philippine Championship 2024](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2024/results/all#e333oh_f) | 4 |
+| 11 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | 9.19 | **11.81** | [Korean Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanChampionship2024/results/all#e333oh_f) | 4 |
+| 12 | [Hyo-Min Seo (서효민)](https://www.worldcubeassociation.org/persons/2013SEOH01) | 11.19 | **12.05** | [Anyang Haseyo 2025](https://www.worldcubeassociation.org/competitions/AnyangHaseyo2025/results/all#e333oh_f) | 4 |
+| 13 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 10.45 | **12.11** | [Uhseo Osong 2025](https://www.worldcubeassociation.org/competitions/UhseoOsong2025/results/all#e333oh_f) | 4 |
+| 14 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 10.98 | **12.15** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#e333oh_f) | 4 |
+| 15 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 9.00 | **12.19** | [Philippine Championship 2024](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2024/results/all#e333oh_f) | 7 |
+| 16 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 11.76 | **12.23** | [NAC 2024](https://www.worldcubeassociation.org/competitions/NAC2024/results/all#e333oh_f) | 12 |
+| 17 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 10.86 | **12.25** | [Taiwan Championship 2025](https://www.worldcubeassociation.org/competitions/TaiwanChampionship2025/results/all#e333oh_f) | 7 |
+| 18 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 11.06 | **12.34** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#e333oh_f) | 4 |
+| 19 | [Yongjun Dan (단용준)](https://www.worldcubeassociation.org/persons/2014DANY02) | 11.15 | **12.39** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#e333oh_f) | 6 |
+| 20 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 10.38 | **12.52** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#e333oh_f) | 5 |
 
 ### Megaminx
 
@@ -285,49 +285,49 @@
 | ---: | :--- | ---: | ---: | :--- | :--: |
 | 1 | [E-chan Jeon (전이찬)](https://www.worldcubeassociation.org/persons/2019JEON05) | 3.58 | **3.94** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#eclock_f) | 4 |
 | 2 | [Noh HyunJin (노현진)](https://www.worldcubeassociation.org/persons/2024HYUN05) | 3.78 | **4.08** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#eclock_f) | 5 |
-| 3 | [Seo Jin Yang (양서진)](https://www.worldcubeassociation.org/persons/2023YANG73) | 3.26 | **4.28** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#eclock_f) | 4 |
-| 4 | [Jongwon Kook (국종원)](https://www.worldcubeassociation.org/persons/2023KOOK01) | 3.88 | **4.33** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026/results/all#eclock_f) | 7 |
-| 5 | [Noh HyunJin (노현진)](https://www.worldcubeassociation.org/persons/2024HYUN05) | 3.22 | **4.45** | [Okcheon Autumn Breeze 2025](https://www.worldcubeassociation.org/competitions/OkcheonAutumnBreeze2025/results/all#eclock_f) | 4 |
-| 6 | [Sungmin Lee (이성민)](https://www.worldcubeassociation.org/persons/2024LEES03) | 4.18 | **4.61** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#eclock_f) | 4 |
-| 7 | [Jongwon Kook (국종원)](https://www.worldcubeassociation.org/persons/2023KOOK01) | 3.80 | **4.65** | [Żory Open 2026](https://www.worldcubeassociation.org/competitions/ZoryOpen2026/results/all#eclock_f) | 7 |
-| 8 | [Woo Seongmin (우성민)](https://www.worldcubeassociation.org/persons/2022SEON01) | 4.27 | **4.65** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#eclock_f) | 6 |
-| 9 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | 4.40 | **4.75** | [Philippine Championship 2025](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2025/results/all#eclock_f) | 5 |
-| 10 | [YoungJin Noh (노영진)](https://www.worldcubeassociation.org/persons/2023NOHY01) | 3.19 | **4.93** | [Okcheon Autumn Breeze 2025](https://www.worldcubeassociation.org/competitions/OkcheonAutumnBreeze2025/results/all#eclock_f) | 5 |
-| 11 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 4.58 | **5.04** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#eclock_f) | 7 |
-| 12 | [Jongwon Kook (국종원)](https://www.worldcubeassociation.org/persons/2023KOOK01) | 3.78 | **5.05** | [Beskidy Cubing Days 2026](https://www.worldcubeassociation.org/competitions/BeskidyCubingDays2026/results/all#eclock_f) | 8 |
-| 13 | [Noh HyunJin (노현진)](https://www.worldcubeassociation.org/persons/2024HYUN05) | 2.81 | **5.10** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#eclock_f) | 5 |
-| 14 | [Jongwon Kook (국종원)](https://www.worldcubeassociation.org/persons/2023KOOK01) | 3.20 | **5.20** | [Silesia Cubing Days 2026](https://www.worldcubeassociation.org/competitions/SilesiaCubingDays2026/results/all#eclock_f) | 6 |
-| 15 | [Kim Minjong (김민종)](https://www.worldcubeassociation.org/persons/2022MINJ05) | 3.20 | **5.34** | [Ansan Favorites 2026](https://www.worldcubeassociation.org/competitions/AnsanFavorites2026/results/all#eclock_c) | 4 |
-| 16 | [Yoon Beom Kim (김윤범)](https://www.worldcubeassociation.org/persons/2024BEOM01) | 4.64 | **5.43** | [Seoul Spring 2026](https://www.worldcubeassociation.org/competitions/SeoulSpring2026/results/all#eclock_c) | 4 |
-| 17 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | 3.48 | **5.46** | [Ansan Favorites 2026](https://www.worldcubeassociation.org/competitions/AnsanFavorites2026/results/all#eclock_c) | 5 |
-| 18 | [Kim Minjong (김민종)](https://www.worldcubeassociation.org/persons/2022MINJ05) | 3.58 | **5.51** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#eclock_f) | 6 |
-| 19 | [Jongwon Kook (국종원)](https://www.worldcubeassociation.org/persons/2023KOOK01) | 4.32 | **5.63** | [Gniezno Open 2026](https://www.worldcubeassociation.org/competitions/GnieznoOpen2026/results/all#eclock_c) | 5 |
-| 20 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 4.64 | **5.64** | [Anyang Haseyo 2025](https://www.worldcubeassociation.org/competitions/AnyangHaseyo2025/results/all#eclock_f) | 4 |
+| 3 | [E-chan Jeon (전이찬)](https://www.worldcubeassociation.org/persons/2019JEON05) | 3.72 | **4.19** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#eclock_f) | 4 |
+| 4 | [Seo Jin Yang (양서진)](https://www.worldcubeassociation.org/persons/2023YANG73) | 3.26 | **4.28** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#eclock_f) | 4 |
+| 5 | [Jongwon Kook (국종원)](https://www.worldcubeassociation.org/persons/2023KOOK01) | 3.88 | **4.33** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026/results/all#eclock_f) | 7 |
+| 6 | [Noh HyunJin (노현진)](https://www.worldcubeassociation.org/persons/2024HYUN05) | 3.22 | **4.45** | [Okcheon Autumn Breeze 2025](https://www.worldcubeassociation.org/competitions/OkcheonAutumnBreeze2025/results/all#eclock_f) | 4 |
+| 7 | [Sungmin Lee (이성민)](https://www.worldcubeassociation.org/persons/2024LEES03) | 4.18 | **4.61** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#eclock_f) | 4 |
+| 8 | [Jongwon Kook (국종원)](https://www.worldcubeassociation.org/persons/2023KOOK01) | 3.80 | **4.65** | [Żory Open 2026](https://www.worldcubeassociation.org/competitions/ZoryOpen2026/results/all#eclock_f) | 7 |
+| 9 | [Woo Seongmin (우성민)](https://www.worldcubeassociation.org/persons/2022SEON01) | 4.27 | **4.65** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#eclock_f) | 6 |
+| 10 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | 4.40 | **4.75** | [Philippine Championship 2025](https://www.worldcubeassociation.org/competitions/PhilippineChampionship2025/results/all#eclock_f) | 5 |
+| 11 | [YoungJin Noh (노영진)](https://www.worldcubeassociation.org/persons/2023NOHY01) | 3.19 | **4.93** | [Okcheon Autumn Breeze 2025](https://www.worldcubeassociation.org/competitions/OkcheonAutumnBreeze2025/results/all#eclock_f) | 5 |
+| 12 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 4.58 | **5.04** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#eclock_f) | 7 |
+| 13 | [Jongwon Kook (국종원)](https://www.worldcubeassociation.org/persons/2023KOOK01) | 3.78 | **5.05** | [Beskidy Cubing Days 2026](https://www.worldcubeassociation.org/competitions/BeskidyCubingDays2026/results/all#eclock_f) | 8 |
+| 14 | [Noh HyunJin (노현진)](https://www.worldcubeassociation.org/persons/2024HYUN05) | 2.81 | **5.10** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#eclock_f) | 5 |
+| 15 | [Jongwon Kook (국종원)](https://www.worldcubeassociation.org/persons/2023KOOK01) | 3.20 | **5.20** | [Silesia Cubing Days 2026](https://www.worldcubeassociation.org/competitions/SilesiaCubingDays2026/results/all#eclock_f) | 6 |
+| 16 | [Kim Minjong (김민종)](https://www.worldcubeassociation.org/persons/2022MINJ05) | 3.20 | **5.34** | [Ansan Favorites 2026](https://www.worldcubeassociation.org/competitions/AnsanFavorites2026/results/all#eclock_c) | 4 |
+| 17 | [Yoon Beom Kim (김윤범)](https://www.worldcubeassociation.org/persons/2024BEOM01) | 4.64 | **5.43** | [Seoul Spring 2026](https://www.worldcubeassociation.org/competitions/SeoulSpring2026/results/all#eclock_c) | 4 |
+| 18 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | 3.48 | **5.46** | [Ansan Favorites 2026](https://www.worldcubeassociation.org/competitions/AnsanFavorites2026/results/all#eclock_c) | 5 |
+| 19 | [Kim Minjong (김민종)](https://www.worldcubeassociation.org/persons/2022MINJ05) | 3.58 | **5.51** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#eclock_f) | 6 |
+| 20 | [Kim Minjong (김민종)](https://www.worldcubeassociation.org/persons/2022MINJ05) | 4.65 | **5.60** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#eclock_f) | 5 |
 
 ### Skewb
 
 | # | Person | Single | Average | Competition | Place |
 | ---: | :--- | ---: | ---: | :--- | :--: |
 | 1 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | 2.80 | **3.08** | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023/results/all#eskewb_f) | 8 |
-| 2 | [Jusun Choi (최주선)](https://www.worldcubeassociation.org/persons/2011CHOI04) | 2.80 | **3.47** | [Western Championship 2023](https://www.worldcubeassociation.org/competitions/CubingUSAWesternChampionship2023/results/all#eskewb_f) | 5 |
-| 3 | [Park Ji Won (박지원)](https://www.worldcubeassociation.org/persons/2017WONP01) | 2.64 | **3.50** | [Ansan Favorites 2026](https://www.worldcubeassociation.org/competitions/AnsanFavorites2026/results/all#eskewb_c) | 4 |
-| 4 | [Jusun Choi (최주선)](https://www.worldcubeassociation.org/persons/2011CHOI04) | 2.32 | **3.65** | [Western Championship 2026](https://www.worldcubeassociation.org/competitions/WesternChampionship2026/results/all#eskewb_f) | 5 |
-| 5 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 2.87 | **3.70** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#eskewb_f) | 4 |
-| 6 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | 1.83 | **3.74** | [Ansan Spring 2023](https://www.worldcubeassociation.org/competitions/AnsanSpring2023/results/all#eskewb_f) | 4 |
-| 7 | [Jungwoo Kim (김정우)](https://www.worldcubeassociation.org/persons/2014KIMJ02) | 2.97 | **3.76** | [CubingUSA Nationals 2017](https://www.worldcubeassociation.org/competitions/CubingUSANationals2017/results/all#eskewb_f) | 5 |
-| 8 | [Eunho Hwang (황은호)](https://www.worldcubeassociation.org/persons/2024HWAN17) | 3.57 | **3.83** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#eskewb_f) | 5 |
-| 9 | [Minjun Kim (김민준)](https://www.worldcubeassociation.org/persons/2017MINJ03) | 2.67 | **3.89** | [Ansan Favorites 2026](https://www.worldcubeassociation.org/competitions/AnsanFavorites2026/results/all#eskewb_c) | 5 |
-| 10 | [Jusun Choi (최주선)](https://www.worldcubeassociation.org/persons/2011CHOI04) | 3.32 | **3.90** | [Davis Big Summer 2026](https://www.worldcubeassociation.org/competitions/DavisBigSummer2026/results/all#eskewb_f) | 5 |
-| 11 | [Jongwon Kook (국종원)](https://www.worldcubeassociation.org/persons/2023KOOK01) | 2.83 | **3.93** | [All Rounders Katowice III 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceIII2026/results/all#eskewb_f) | 6 |
-| 12 | [Seongjun Kang](https://www.worldcubeassociation.org/persons/2019KANG11) | 2.93 | **3.94** | [Western Championship 2023](https://www.worldcubeassociation.org/competitions/CubingUSAWesternChampionship2023/results/all#eskewb_f) | 8 |
-| 13 | [Dongheon Ryu (류동헌)](https://www.worldcubeassociation.org/persons/2017RYUD02) | 3.68 | **3.94** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#eskewb_f) | 4 |
-| 14 | [Jungwoo Kim (김정우)](https://www.worldcubeassociation.org/persons/2014KIMJ02) | 3.35 | **3.99** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#eskewb_f) | 4 |
-| 15 | [Huisu Yu (유희수)](https://www.worldcubeassociation.org/persons/2022YUHU01) | 3.56 | **4.04** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#eskewb_f) | 5 |
-| 16 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 2.53 | **4.06** | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024/results/all#eskewb_f) | 17 |
-| 17 | [Jungwoo Ha (하정우)](https://www.worldcubeassociation.org/persons/2017HAJU01) | 2.59 | **4.07** | [Ansan Favorites 2026](https://www.worldcubeassociation.org/competitions/AnsanFavorites2026/results/all#eskewb_c) | 6 |
-| 18 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 3.02 | **4.07** | [Anyang Haseyo 2025](https://www.worldcubeassociation.org/competitions/AnyangHaseyo2025/results/all#eskewb_f) | 4 |
-| 19 | [Minjun Kim (김민준)](https://www.worldcubeassociation.org/persons/2017MINJ03) | 3.42 | **4.08** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#eskewb_f) | 6 |
-| 20 | [Dongheon Ryu (류동헌)](https://www.worldcubeassociation.org/persons/2017RYUD02) | 3.78 | **4.09** | [Ansan Autumn 2026](https://www.worldcubeassociation.org/competitions/AnsanAutumn2026/results/all#eskewb_f) | 4 |
+| 2 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 2.55 | **3.36** | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026/results/all#eskewb_f) | 4 |
+| 3 | [Jusun Choi (최주선)](https://www.worldcubeassociation.org/persons/2011CHOI04) | 2.80 | **3.47** | [Western Championship 2023](https://www.worldcubeassociation.org/competitions/CubingUSAWesternChampionship2023/results/all#eskewb_f) | 5 |
+| 4 | [Park Ji Won (박지원)](https://www.worldcubeassociation.org/persons/2017WONP01) | 2.64 | **3.50** | [Ansan Favorites 2026](https://www.worldcubeassociation.org/competitions/AnsanFavorites2026/results/all#eskewb_c) | 4 |
+| 5 | [Jusun Choi (최주선)](https://www.worldcubeassociation.org/persons/2011CHOI04) | 2.32 | **3.65** | [Western Championship 2026](https://www.worldcubeassociation.org/competitions/WesternChampionship2026/results/all#eskewb_f) | 5 |
+| 6 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 2.87 | **3.70** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#eskewb_f) | 4 |
+| 7 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | 1.83 | **3.74** | [Ansan Spring 2023](https://www.worldcubeassociation.org/competitions/AnsanSpring2023/results/all#eskewb_f) | 4 |
+| 8 | [Jungwoo Kim (김정우)](https://www.worldcubeassociation.org/persons/2014KIMJ02) | 2.97 | **3.76** | [CubingUSA Nationals 2017](https://www.worldcubeassociation.org/competitions/CubingUSANationals2017/results/all#eskewb_f) | 5 |
+| 9 | [Eunho Hwang (황은호)](https://www.worldcubeassociation.org/persons/2024HWAN17) | 3.57 | **3.83** | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026/results/all#eskewb_f) | 5 |
+| 10 | [Minjun Kim (김민준)](https://www.worldcubeassociation.org/persons/2017MINJ03) | 2.67 | **3.89** | [Ansan Favorites 2026](https://www.worldcubeassociation.org/competitions/AnsanFavorites2026/results/all#eskewb_c) | 5 |
+| 11 | [Jusun Choi (최주선)](https://www.worldcubeassociation.org/persons/2011CHOI04) | 3.32 | **3.90** | [Davis Big Summer 2026](https://www.worldcubeassociation.org/competitions/DavisBigSummer2026/results/all#eskewb_f) | 5 |
+| 12 | [Jongwon Kook (국종원)](https://www.worldcubeassociation.org/persons/2023KOOK01) | 2.83 | **3.93** | [All Rounders Katowice III 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceIII2026/results/all#eskewb_f) | 6 |
+| 13 | [Seongjun Kang](https://www.worldcubeassociation.org/persons/2019KANG11) | 2.93 | **3.94** | [Western Championship 2023](https://www.worldcubeassociation.org/competitions/CubingUSAWesternChampionship2023/results/all#eskewb_f) | 8 |
+| 14 | [Dongheon Ryu (류동헌)](https://www.worldcubeassociation.org/persons/2017RYUD02) | 3.68 | **3.94** | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025/results/all#eskewb_f) | 4 |
+| 15 | [Jungwoo Kim (김정우)](https://www.worldcubeassociation.org/persons/2014KIMJ02) | 3.35 | **3.99** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#eskewb_f) | 4 |
+| 16 | [Huisu Yu (유희수)](https://www.worldcubeassociation.org/persons/2022YUHU01) | 3.56 | **4.04** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#eskewb_f) | 5 |
+| 17 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 2.53 | **4.06** | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024/results/all#eskewb_f) | 17 |
+| 18 | [Jungwoo Ha (하정우)](https://www.worldcubeassociation.org/persons/2017HAJU01) | 2.59 | **4.07** | [Ansan Favorites 2026](https://www.worldcubeassociation.org/competitions/AnsanFavorites2026/results/all#eskewb_c) | 6 |
+| 19 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 3.02 | **4.07** | [Anyang Haseyo 2025](https://www.worldcubeassociation.org/competitions/AnyangHaseyo2025/results/all#eskewb_f) | 4 |
+| 20 | [Minjun Kim (김민준)](https://www.worldcubeassociation.org/persons/2017MINJ03) | 3.42 | **4.08** | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025/results/all#eskewb_f) | 6 |
 
 ### Square-1
 

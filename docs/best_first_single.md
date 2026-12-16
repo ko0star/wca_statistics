@@ -1,7 +1,7 @@
 ## Best first single
 
 *Note: In other words, it's the best first time done when participating for the first time in the given event.*
-*Updated on 22 November 2026*
+*Updated on 15 December 2026*
 
 
 ### Rubik's Cube
@@ -20,8 +20,8 @@
 | 10 | 9.49 | [Minsoo Seo (서민수)](https://www.worldcubeassociation.org/persons/2025SEOM01) |
 | 11 | 9.56 | [Joonwoo Choi (최준우)](https://www.worldcubeassociation.org/persons/2025CHOI03) |
 | 12 | 9.68 | [Choi JiWon (최지원)](https://www.worldcubeassociation.org/persons/2023JIWO01) |
-| 13 | 9.75 | [Kim Se-Hwan (김세환)](https://www.worldcubeassociation.org/persons/2022KIMS06) |
-| 14 | 9.75 | [Minseo Lee (이민서)](https://www.worldcubeassociation.org/persons/2022LEEM04) |
+| 13 | 9.75 | [Minseo Lee (이민서)](https://www.worldcubeassociation.org/persons/2022LEEM04) |
+| 14 | 9.75 | [Kim Se-Hwan (김세환)](https://www.worldcubeassociation.org/persons/2022KIMS06) |
 | 15 | 9.89 | [SiChan Ryu (류시찬)](https://www.worldcubeassociation.org/persons/2022RYUS01) |
 | 16 | 9.90 | [Theo Yoon](https://www.worldcubeassociation.org/persons/2026YOON07) |
 | 17 | 10.02 | [Woo Jin Kim (김우진)](https://www.worldcubeassociation.org/persons/2013KIMW01) |
@@ -184,8 +184,8 @@
 | # | First single | Person |
 | ---: | ---: | :--- |
 | 1 | 23 | [Jihan Lee (이지한)](https://www.worldcubeassociation.org/persons/2025LEEJ41) |
-| 2 | 25 | [Joon Cha (차준혁)](https://www.worldcubeassociation.org/persons/2012CHAJ01) |
-| 3 | 25 | [Inha Woo (우인하)](https://www.worldcubeassociation.org/persons/2010INHA01) |
+| 2 | 25 | [Inha Woo (우인하)](https://www.worldcubeassociation.org/persons/2010INHA01) |
+| 3 | 25 | [Joon Cha (차준혁)](https://www.worldcubeassociation.org/persons/2012CHAJ01) |
 | 4 | 26 | [Jihun Yang (양지훈)](https://www.worldcubeassociation.org/persons/2021YANG27) |
 | 5 | 30 | [ChoongMyoung Lee (이충명)](https://www.worldcubeassociation.org/persons/2012LEEC01) |
 | 6 | 30 | [Jaehyun Jeong (정재현)](https://www.worldcubeassociation.org/persons/2016JEON02) |
@@ -193,16 +193,16 @@
 | 8 | 32 | [Kyuwon Kyung (경규원)](https://www.worldcubeassociation.org/persons/2019KYUN01) |
 | 9 | 32 | [DongKeon Lee (이동건)](https://www.worldcubeassociation.org/persons/2023LEED08) |
 | 10 | 33 | [Hyo-Min Seo (서효민)](https://www.worldcubeassociation.org/persons/2013SEOH01) |
-| 11 | 34 | [Anonymous](https://www.worldcubeassociation.org/persons/2015ANON13) |
-| 12 | 34 | [Jonghyun Choi (최종현)](https://www.worldcubeassociation.org/persons/2016CHOI13) |
-| 13 | 35 | [GyeongTae Park (박경태)](https://www.worldcubeassociation.org/persons/2011KUNG01) |
-| 14 | 35 | [Dongjoon Ji (지동준)](https://www.worldcubeassociation.org/persons/2014JIDO01) |
-| 15 | 36 | [Yunsu Nam (남윤수)](https://www.worldcubeassociation.org/persons/2008YUNS02) |
-| 16 | 36 | [On Yu (온유)](https://www.worldcubeassociation.org/persons/2019YUON01) |
-| 17 | 36 | [Jong-Ho Jeong (정종호)](https://www.worldcubeassociation.org/persons/2008JONG03) |
-| 18 | 36 | [Bae Chan Heyung (배찬형)](https://www.worldcubeassociation.org/persons/2017HEYU03) |
-| 19 | 36 | [Kyoungmin Kwon (권경민)](https://www.worldcubeassociation.org/persons/2026KWON02) |
-| 20 | 36 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) |
+| 11 | 34 | [Jonghyun Choi (최종현)](https://www.worldcubeassociation.org/persons/2016CHOI13) |
+| 12 | 34 | [Anonymous](https://www.worldcubeassociation.org/persons/2015ANON13) |
+| 13 | 35 | [Dongjoon Ji (지동준)](https://www.worldcubeassociation.org/persons/2014JIDO01) |
+| 14 | 35 | [GyeongTae Park (박경태)](https://www.worldcubeassociation.org/persons/2011KUNG01) |
+| 15 | 36 | [Bae Chan Heyung (배찬형)](https://www.worldcubeassociation.org/persons/2017HEYU03) |
+| 16 | 36 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) |
+| 17 | 36 | [On Yu (온유)](https://www.worldcubeassociation.org/persons/2019YUON01) |
+| 18 | 36 | [YuSung An](https://www.worldcubeassociation.org/persons/2017ANYU01) |
+| 19 | 36 | [Yunsu Nam (남윤수)](https://www.worldcubeassociation.org/persons/2008YUNS02) |
+| 20 | 36 | [Kyoungmin Kwon (권경민)](https://www.worldcubeassociation.org/persons/2026KWON02) |
 
 ### 3x3x3 One-Handed
 
@@ -272,8 +272,8 @@
 | 12 | 4.57 | [JaeWoo Jang](https://www.worldcubeassociation.org/persons/2019JANG05) |
 | 13 | 4.62 | [Jinseo Hong](https://www.worldcubeassociation.org/persons/2017HONG17) |
 | 14 | 4.82 | [E-chan Jeon (전이찬)](https://www.worldcubeassociation.org/persons/2019JEON05) |
-| 15 | 4.84 | [Noah Lee](https://www.worldcubeassociation.org/persons/2022LEEN05) |
-| 16 | 4.84 | [Minsoo Park](https://www.worldcubeassociation.org/persons/2016PARK12) |
+| 15 | 4.84 | [Minsoo Park](https://www.worldcubeassociation.org/persons/2016PARK12) |
+| 16 | 4.84 | [Noah Lee](https://www.worldcubeassociation.org/persons/2022LEEN05) |
 | 17 | 4.87 | [Yeojun Hwang (황여준)](https://www.worldcubeassociation.org/persons/2024HWAN04) |
 | 18 | 4.89 | [Chun Seung Jae (천승재)](https://www.worldcubeassociation.org/persons/2022JAEC01) |
 | 19 | 4.98 | [Gyojin Kim (김교진)](https://www.worldcubeassociation.org/persons/2026KIMG06) |
@@ -302,7 +302,7 @@
 | 17 | 7.99 | [Noh HyunJin (노현진)](https://www.worldcubeassociation.org/persons/2024HYUN05) |
 | 18 | 8.12 | [Seung Hyeon Sung (성승현)](https://www.worldcubeassociation.org/persons/2023SUNG02) |
 | 19 | 8.16 | [Dayu Hyun (현다유)](https://www.worldcubeassociation.org/persons/2024HYUN04) |
-| 20 | 8.19 | [Seungyun Ha (하승윤)](https://www.worldcubeassociation.org/persons/2022HASE01) |
+| 20 | 8.19 | [Hwanhui Choi (최환희)](https://www.worldcubeassociation.org/persons/2023CHOI34) |
 
 ### Skewb
 
@@ -448,8 +448,8 @@
 | 6 | 1.40 | [Kim Weon Bin (김원빈)](https://www.worldcubeassociation.org/persons/2012BINK01) |
 | 7 | 1.50 | [Ui-Min Park (박의민)](https://www.worldcubeassociation.org/persons/2011PARK07) |
 | 8 | 1.58 | [Kim Seung Han (김승한)](https://www.worldcubeassociation.org/persons/2012HANK01) |
-| 9 | 1.61 | [Jun Hyun Song (송준현)](https://www.worldcubeassociation.org/persons/2011SONG03) |
-| 10 | 1.61 | [Im Chan Gue (임찬규)](https://www.worldcubeassociation.org/persons/2012GUEI01) |
+| 9 | 1.61 | [Im Chan Gue (임찬규)](https://www.worldcubeassociation.org/persons/2012GUEI01) |
+| 10 | 1.61 | [Jun Hyun Song (송준현)](https://www.worldcubeassociation.org/persons/2011SONG03) |
 | 11 | 1.69 | [Jinseong Kim (김진성)](https://www.worldcubeassociation.org/persons/2011JINS01) |
 | 12 | 1.80 | [Kang Jun Lee (이광준)](https://www.worldcubeassociation.org/persons/2010JUNL01) |
 | 13 | 1.81 | [Jae Woo Lee (이재우)](https://www.worldcubeassociation.org/persons/2012LEEJ01) |

@@ -1,7 +1,7 @@
 ## World Championship average rankings
 
 *Note: Top 20 Korean competitors by event at World Championships.*
-*Updated on 22 November 2026*
+*Updated on 15 December 2026*
 
 
 ### Rubik's Cube
@@ -25,8 +25,8 @@
 | 15 | 7.06 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 16 | 7.18 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017) |
 | 17 | 7.25 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
-| 18 | 7.28 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
-| 19 | 7.28 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
+| 18 | 7.28 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025) |
+| 19 | 7.28 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 20 | 7.32 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 
 ### 2x2x2 Cube
@@ -171,8 +171,8 @@
 | 2 | 28.00 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 3 | 31.33 | [Joon Cha (차준혁)](https://www.worldcubeassociation.org/persons/2012CHAJ01) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
 | 4 | 32.67 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
-| 5 | 34.00 | [Jong-Ho Jeong (정종호)](https://www.worldcubeassociation.org/persons/2008JONG03) | Republic of Korea | [World Championship 2015](https://www.worldcubeassociation.org/competitions/WC2015) |
-| 6 | 34.00 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
+| 5 | 34.00 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | Republic of Korea | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) |
+| 6 | 34.00 | [Jong-Ho Jeong (정종호)](https://www.worldcubeassociation.org/persons/2008JONG03) | Republic of Korea | [World Championship 2015](https://www.worldcubeassociation.org/competitions/WC2015) |
 | 7 | 36.00 | [Jong-Ho Jeong (정종호)](https://www.worldcubeassociation.org/persons/2008JONG03) | Republic of Korea | [WCA World Championship 2019](https://www.worldcubeassociation.org/competitions/WC2019) |
 | 8 | 39.00 | [Ilkyoo Choi (최일규)](https://www.worldcubeassociation.org/persons/2008CHOI04) | Republic of Korea | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017) |
 | 9 | 39.67 | [Choi Goho (최고호)](https://www.worldcubeassociation.org/persons/2007GOHO01) | Republic of Korea | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017) |

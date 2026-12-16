@@ -1,6 +1,6 @@
 ## National records count by person
 
-*Updated on 22 November 2026*
+*Updated on 15 December 2026*
 
 | # | NRs | Person |
 | ---: | ---: | :--- |
@@ -95,7 +95,8 @@
 | 89 | 1 | [Lee Kyeong-Sub (이경섭)](https://www.worldcubeassociation.org/persons/2010KYEO01) |
 | 90 | 1 | [Lim Jung-Hyoun](https://www.worldcubeassociation.org/persons/2006JUNG01) |
 | 91 | 1 | [Minjun Kim (김민준)](https://www.worldcubeassociation.org/persons/2017MINJ03) |
-| 92 | 1 | [Nam Yun-Sang (남윤상)](https://www.worldcubeassociation.org/persons/2008YUNS01) |
-| 93 | 1 | [SeungWook Eun (은승욱)](https://www.worldcubeassociation.org/persons/2011EUNS01) |
-| 94 | 1 | [Tae-Yeong Baek (백태영)](https://www.worldcubeassociation.org/persons/2006TAEY01) |
-| 95 | 1 | [Yeom Seok-Hoon](https://www.worldcubeassociation.org/persons/2007SEOK01) |
+| 92 | 1 | [Nahyun Jung (정나현)](https://www.worldcubeassociation.org/persons/2023JUNG04) |
+| 93 | 1 | [Nam Yun-Sang (남윤상)](https://www.worldcubeassociation.org/persons/2008YUNS01) |
+| 94 | 1 | [SeungWook Eun (은승욱)](https://www.worldcubeassociation.org/persons/2011EUNS01) |
+| 95 | 1 | [Tae-Yeong Baek (백태영)](https://www.worldcubeassociation.org/persons/2006TAEY01) |
+| 96 | 1 | [Yeom Seok-Hoon](https://www.worldcubeassociation.org/persons/2007SEOK01) |

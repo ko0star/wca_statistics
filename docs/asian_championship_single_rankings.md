@@ -1,7 +1,7 @@
 ## Asian Championship single rankings
 
 *Note: Top 20 Korean competitors by event at Asian Championships.*
-*Updated on 22 November 2026*
+*Updated on 15 December 2026*
 
 
 ### Rubik's Cube
@@ -13,8 +13,8 @@
 | 3 | 5.75 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024) |
 | 4 | 5.80 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024) |
 | 5 | 6.11 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [Asian Championship 2016](https://www.worldcubeassociation.org/competitions/AsianChampionship2016) |
-| 6 | 6.15 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [Asian Championship 2014](https://www.worldcubeassociation.org/competitions/AsianChampionship2014) |
-| 7 | 6.15 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | Republic of Korea | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024) |
+| 6 | 6.15 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | Republic of Korea | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024) |
+| 7 | 6.15 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [Asian Championship 2014](https://www.worldcubeassociation.org/competitions/AsianChampionship2014) |
 | 8 | 6.20 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [Asian Championship 2016](https://www.worldcubeassociation.org/competitions/AsianChampionship2016) |
 | 9 | 6.43 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024) |
 | 10 | 6.46 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | Republic of Korea | [WCA Asian Championship 2018](https://www.worldcubeassociation.org/competitions/AsianChampionship2018) |
@@ -191,10 +191,10 @@
 | 9 | 35 | [Chan-Min Lee (이찬민)](https://www.worldcubeassociation.org/persons/2015LEEC01) | Republic of Korea | [WCA Asian Championship 2018](https://www.worldcubeassociation.org/competitions/AsianChampionship2018) |
 | 10 | 35 | [Jang SeokWon (장석원)](https://www.worldcubeassociation.org/persons/2015SUCK01) | Republic of Korea | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024) |
 | 11 | 36 | [Ko Youngjin (고영진)](https://www.worldcubeassociation.org/persons/2007YOUN04) | Republic of Korea | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024) |
-| 12 | 37 | [Choi Goho (최고호)](https://www.worldcubeassociation.org/persons/2007GOHO01) | Republic of Korea | [Asian Championship 2014](https://www.worldcubeassociation.org/competitions/AsianChampionship2014) |
-| 13 | 37 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | Republic of Korea | [WCA Asian Championship 2018](https://www.worldcubeassociation.org/competitions/AsianChampionship2018) |
-| 14 | 38 | [Jinseong Kim (김진성)](https://www.worldcubeassociation.org/persons/2011JINS01) | Republic of Korea | [Asian Championship 2012](https://www.worldcubeassociation.org/competitions/AsianChampionship2012) |
-| 15 | 38 | [Jinseong Kim (김진성)](https://www.worldcubeassociation.org/persons/2011JINS01) | Republic of Korea | [Asian Championship 2014](https://www.worldcubeassociation.org/competitions/AsianChampionship2014) |
+| 12 | 37 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | Republic of Korea | [WCA Asian Championship 2018](https://www.worldcubeassociation.org/competitions/AsianChampionship2018) |
+| 13 | 37 | [Choi Goho (최고호)](https://www.worldcubeassociation.org/persons/2007GOHO01) | Republic of Korea | [Asian Championship 2014](https://www.worldcubeassociation.org/competitions/AsianChampionship2014) |
+| 14 | 38 | [Jinseong Kim (김진성)](https://www.worldcubeassociation.org/persons/2011JINS01) | Republic of Korea | [Asian Championship 2014](https://www.worldcubeassociation.org/competitions/AsianChampionship2014) |
+| 15 | 38 | [Jinseong Kim (김진성)](https://www.worldcubeassociation.org/persons/2011JINS01) | Republic of Korea | [Asian Championship 2012](https://www.worldcubeassociation.org/competitions/AsianChampionship2012) |
 | 16 | 39 | [JaeYoung Chun (천재영)](https://www.worldcubeassociation.org/persons/2006JAEY01) | Republic of Korea | [WCA Asian Championship 2018](https://www.worldcubeassociation.org/competitions/AsianChampionship2018) |
 | 17 | 40 | [Choi Goho (최고호)](https://www.worldcubeassociation.org/persons/2007GOHO01) | Republic of Korea | [WCA Asian Championship 2018](https://www.worldcubeassociation.org/competitions/AsianChampionship2018) |
 | 18 | 41 | [Choi Goho (최고호)](https://www.worldcubeassociation.org/persons/2007GOHO01) | Republic of Korea | [Asian Championship 2016](https://www.worldcubeassociation.org/competitions/AsianChampionship2016) |
@@ -224,7 +224,7 @@
 | 17 | 13.19 | [Sungho Hong (홍성호)](https://www.worldcubeassociation.org/persons/2011SUNG01) | Republic of Korea | [Asian Championship 2012](https://www.worldcubeassociation.org/competitions/AsianChampionship2012) |
 | 18 | 13.85 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | Republic of Korea | [WCA Asian Championship 2018](https://www.worldcubeassociation.org/competitions/AsianChampionship2018) |
 | 19 | 13.92 | [Minjun Kim (김민준)](https://www.worldcubeassociation.org/persons/2017MINJ03) | Republic of Korea | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024) |
-| 20 | 14.06 | [Jimin Byeon (변지민)](https://www.worldcubeassociation.org/persons/2015BYEO01) | Republic of Korea | [Asian Championship 2016](https://www.worldcubeassociation.org/competitions/AsianChampionship2016) |
+| 20 | 14.06 | [Huisu Yu (유희수)](https://www.worldcubeassociation.org/persons/2022YUHU01) | Republic of Korea | [WCA Asian Championship 2024](https://www.worldcubeassociation.org/competitions/RubiksWCAAsianChampionship2024) |
 
 ### Megaminx
 

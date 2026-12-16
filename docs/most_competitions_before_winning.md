@@ -1,7 +1,7 @@
 ## Most competitions before winning
 
 *Note: Only those competitions count, which held the given event.*
-*Updated on 22 November 2026*
+*Updated on 15 December 2026*
 
 
 ### Rubik's Cube
@@ -34,25 +34,25 @@
 | # | Competitions | Person | First win |
 | ---: | ---: | :--- | :--- |
 | 1 | 15 | [Jinseo Hong](https://www.worldcubeassociation.org/persons/2017HONG17) | [Providence Fall 2019](https://www.worldcubeassociation.org/competitions/ProvidenceFall2019) |
-| 2 | 13 | [Yeojun Hwang (황여준)](https://www.worldcubeassociation.org/persons/2024HWAN04) | [Uhseo Osong 2026](https://www.worldcubeassociation.org/competitions/UhseoOsong2026) |
-| 3 | 13 | [Jong-Ho Jeong (정종호)](https://www.worldcubeassociation.org/persons/2008JONG03) | [Valencia Open 2014](https://www.worldcubeassociation.org/competitions/ValenciaOpen2014) |
-| 4 | 12 | [Habin Kim (김하빈)](https://www.worldcubeassociation.org/persons/2013KIMH01) | [Play Cube 2017](https://www.worldcubeassociation.org/competitions/PlayCube2017) |
-| 5 | 10 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | [Prime Cubing Day Seoul 2024](https://www.worldcubeassociation.org/competitions/PrimeCubingDaySeoul2024) |
-| 6 | 10 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | [Geffen Spring 2022](https://www.worldcubeassociation.org/competitions/GeffenSpring2022) |
-| 7 | 9 | [Shin Myeong Park (박신명)](https://www.worldcubeassociation.org/persons/2015MYEO01) | [Korean Championship 2018](https://www.worldcubeassociation.org/competitions/KoreanChampionship2018) |
-| 8 | 9 | [Minseo Gu (구민서)](https://www.worldcubeassociation.org/persons/2014GUMI01) | [Korean CWR Style 2017](https://www.worldcubeassociation.org/competitions/KoreanCWRStyle2017) |
-| 9 | 8 | [Beom San Kim (김범산)](https://www.worldcubeassociation.org/persons/2017KIMB02) | [Daegu Autumn Open 2019](https://www.worldcubeassociation.org/competitions/DaeguAutumnOpen2019) |
-| 10 | 7 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | [Jeju Open 2017](https://www.worldcubeassociation.org/competitions/JejuOpen2017) |
-| 11 | 5 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | [CWR Winter 2018](https://www.worldcubeassociation.org/competitions/CWRWinter2018) |
-| 12 | 4 | [SeungBeom Cho (조승범)](https://www.worldcubeassociation.org/persons/2012CHOS01) | [UIUC Fall 2013](https://www.worldcubeassociation.org/competitions/UIUCFall2013) |
-| 13 | 4 | [Jungwoo Ha (하정우)](https://www.worldcubeassociation.org/persons/2017HAJU01) | [Seoul Winter 2019](https://www.worldcubeassociation.org/competitions/SeoulWinter2019) |
-| 14 | 4 | [Kim Jun-Beom](https://www.worldcubeassociation.org/persons/2007JUNB01) | [Seoul 2008](https://www.worldcubeassociation.org/competitions/Seoul2008) |
-| 15 | 4 | [Taehoon Yoo](https://www.worldcubeassociation.org/persons/2024YOOT01) | [JCC Q8speedcubing Nationals 2024](https://www.worldcubeassociation.org/competitions/JCCQ8speedcubingNationals2024) |
-| 16 | 3 | [Lee Kyeong-Sub (이경섭)](https://www.worldcubeassociation.org/persons/2010KYEO01) | [Cubing Korea January 2012](https://www.worldcubeassociation.org/competitions/CubingKoreaJanuary2012) |
-| 17 | 3 | [Yunsu Nam (남윤수)](https://www.worldcubeassociation.org/persons/2008YUNS02) | [Korea 2009](https://www.worldcubeassociation.org/competitions/Korea2009) |
-| 18 | 1 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | [Thanks Cubing Day 2014](https://www.worldcubeassociation.org/competitions/ThanksCubingDay2014) |
-| 19 | 1 | [Kim Yong-Hun](https://www.worldcubeassociation.org/persons/2008YONG02) | [Cheonan 2008](https://www.worldcubeassociation.org/competitions/Cheonan2008) |
-| 20 | 1 | [Moon Bum-Seok](https://www.worldcubeassociation.org/persons/2008BUMS01) | [Cebu Open 2008](https://www.worldcubeassociation.org/competitions/CebuOpen2008) |
+| 2 | 13 | [YoonSung Choi (최윤성)](https://www.worldcubeassociation.org/persons/2024CHOI36) | [Pinklao Cubing Master 2026](https://www.worldcubeassociation.org/competitions/PinklaoCubingMaster2026) |
+| 3 | 13 | [Yeojun Hwang (황여준)](https://www.worldcubeassociation.org/persons/2024HWAN04) | [Uhseo Osong 2026](https://www.worldcubeassociation.org/competitions/UhseoOsong2026) |
+| 4 | 13 | [Jong-Ho Jeong (정종호)](https://www.worldcubeassociation.org/persons/2008JONG03) | [Valencia Open 2014](https://www.worldcubeassociation.org/competitions/ValenciaOpen2014) |
+| 5 | 12 | [Habin Kim (김하빈)](https://www.worldcubeassociation.org/persons/2013KIMH01) | [Play Cube 2017](https://www.worldcubeassociation.org/competitions/PlayCube2017) |
+| 6 | 10 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | [Prime Cubing Day Seoul 2024](https://www.worldcubeassociation.org/competitions/PrimeCubingDaySeoul2024) |
+| 7 | 10 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | [Geffen Spring 2022](https://www.worldcubeassociation.org/competitions/GeffenSpring2022) |
+| 8 | 9 | [Shin Myeong Park (박신명)](https://www.worldcubeassociation.org/persons/2015MYEO01) | [Korean Championship 2018](https://www.worldcubeassociation.org/competitions/KoreanChampionship2018) |
+| 9 | 9 | [Minseo Gu (구민서)](https://www.worldcubeassociation.org/persons/2014GUMI01) | [Korean CWR Style 2017](https://www.worldcubeassociation.org/competitions/KoreanCWRStyle2017) |
+| 10 | 8 | [Beom San Kim (김범산)](https://www.worldcubeassociation.org/persons/2017KIMB02) | [Daegu Autumn Open 2019](https://www.worldcubeassociation.org/competitions/DaeguAutumnOpen2019) |
+| 11 | 7 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | [Jeju Open 2017](https://www.worldcubeassociation.org/competitions/JejuOpen2017) |
+| 12 | 5 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | [CWR Winter 2018](https://www.worldcubeassociation.org/competitions/CWRWinter2018) |
+| 13 | 4 | [SeungBeom Cho (조승범)](https://www.worldcubeassociation.org/persons/2012CHOS01) | [UIUC Fall 2013](https://www.worldcubeassociation.org/competitions/UIUCFall2013) |
+| 14 | 4 | [Jungwoo Ha (하정우)](https://www.worldcubeassociation.org/persons/2017HAJU01) | [Seoul Winter 2019](https://www.worldcubeassociation.org/competitions/SeoulWinter2019) |
+| 15 | 4 | [Kim Jun-Beom](https://www.worldcubeassociation.org/persons/2007JUNB01) | [Seoul 2008](https://www.worldcubeassociation.org/competitions/Seoul2008) |
+| 16 | 4 | [Taehoon Yoo](https://www.worldcubeassociation.org/persons/2024YOOT01) | [JCC Q8speedcubing Nationals 2024](https://www.worldcubeassociation.org/competitions/JCCQ8speedcubingNationals2024) |
+| 17 | 3 | [Lee Kyeong-Sub (이경섭)](https://www.worldcubeassociation.org/persons/2010KYEO01) | [Cubing Korea January 2012](https://www.worldcubeassociation.org/competitions/CubingKoreaJanuary2012) |
+| 18 | 3 | [Yunsu Nam (남윤수)](https://www.worldcubeassociation.org/persons/2008YUNS02) | [Korea 2009](https://www.worldcubeassociation.org/competitions/Korea2009) |
+| 19 | 1 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | [Thanks Cubing Day 2014](https://www.worldcubeassociation.org/competitions/ThanksCubingDay2014) |
+| 20 | 1 | [Kim Yong-Hun](https://www.worldcubeassociation.org/persons/2008YONG02) | [Cheonan 2008](https://www.worldcubeassociation.org/competitions/Cheonan2008) |
 
 ### 4x4x4 Cube
 
@@ -250,8 +250,8 @@
 | 4 | 9 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | [Cubing Korea 2019](https://www.worldcubeassociation.org/competitions/CubingKorea2019) |
 | 5 | 8 | [Chae Jiseok (채지석)](https://www.worldcubeassociation.org/persons/2008JISE02) | [Cube Camp in Wonju 2019](https://www.worldcubeassociation.org/competitions/CubeCampinWonju2019) |
 | 6 | 6 | [On Yu (온유)](https://www.worldcubeassociation.org/persons/2019YUON01) | [Korean Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanChampionship2024) |
-| 7 | 5 | [YoungJin Noh (노영진)](https://www.worldcubeassociation.org/persons/2023NOHY01) | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025) |
-| 8 | 5 | [Noh HyunJin (노현진)](https://www.worldcubeassociation.org/persons/2024HYUN05) | [Ansan Favorites 2026](https://www.worldcubeassociation.org/competitions/AnsanFavorites2026) |
+| 7 | 5 | [Noh HyunJin (노현진)](https://www.worldcubeassociation.org/persons/2024HYUN05) | [Ansan Favorites 2026](https://www.worldcubeassociation.org/competitions/AnsanFavorites2026) |
+| 8 | 5 | [YoungJin Noh (노영진)](https://www.worldcubeassociation.org/persons/2023NOHY01) | [Korean Championship 2025](https://www.worldcubeassociation.org/competitions/KoreanChampionship2025) |
 | 9 | 5 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | [Korean Spring 2022](https://www.worldcubeassociation.org/competitions/KoreanSpring2022) |
 | 10 | 4 | [Keunsoo Heo (허근수)](https://www.worldcubeassociation.org/persons/2014HEOG01) | [Jeju Open 2017](https://www.worldcubeassociation.org/competitions/JejuOpen2017) |
 | 11 | 4 | [Choi Hyo-Jin (최효진)](https://www.worldcubeassociation.org/persons/2017HYOJ01) | [Korean Championship 2019](https://www.worldcubeassociation.org/competitions/KoreanChampionship2019) |
@@ -318,15 +318,16 @@
 | 1 | 13 | [Minhyun Kim (김민현)](https://www.worldcubeassociation.org/persons/2007MINH01) | [Westfries Open 2022](https://www.worldcubeassociation.org/competitions/WestFriesOpen2022) |
 | 2 | 6 | [Jong-Ho Jeong (정종호)](https://www.worldcubeassociation.org/persons/2008JONG03) | [ABHC 2015](https://www.worldcubeassociation.org/competitions/AugustBankHolidayCompetition2015) |
 | 3 | 5 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | [Buckeye Big Brain 2023](https://www.worldcubeassociation.org/competitions/BuckeyeBigBrain2023) |
-| 4 | 4 | [DongJae Lee](https://www.worldcubeassociation.org/persons/2018LEED01) | [Please Be Quiet Korea 2022](https://www.worldcubeassociation.org/competitions/PleaseBeQuietKorea2022) |
-| 5 | 4 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | [Korean Championship 2023](https://www.worldcubeassociation.org/competitions/KoreanChampionship2023) |
-| 6 | 3 | [Yu Da-Hyun (유다현)](https://www.worldcubeassociation.org/persons/2008YUDA01) | [Korean Championship 2018](https://www.worldcubeassociation.org/competitions/KoreanChampionship2018) |
-| 7 | 1 | [Choi Goho (최고호)](https://www.worldcubeassociation.org/persons/2007GOHO01) | [Happy Sheep Year 2015](https://www.worldcubeassociation.org/competitions/HappySheepYear2015) |
-| 8 | 1 | [Jeon Junhyeok (전준혁)](https://www.worldcubeassociation.org/persons/2017JUNH01) | [Korean Championship 2019](https://www.worldcubeassociation.org/competitions/KoreanChampionship2019) |
-| 9 | 1 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | [Cube Camp in Wonju 2019](https://www.worldcubeassociation.org/competitions/CubeCampinWonju2019) |
-| 10 | 1 | [Jinsol Hong](https://www.worldcubeassociation.org/persons/2022HONG01) | [Auckland Mind Games 2023](https://www.worldcubeassociation.org/competitions/AucklandMindGames2023) |
-| 11 | 0 | [Ha Min Oh (오해민)](https://www.worldcubeassociation.org/persons/2015OHHA01) | [Jeonju Spring 2016](https://www.worldcubeassociation.org/competitions/JeonjuSpring2016) |
-| 12 | 0 | [Dae Jeong Kim (김대정)](https://www.worldcubeassociation.org/persons/2019KIMD11) | [Korean Championship 2022](https://www.worldcubeassociation.org/competitions/KoreanChampionship2022) |
+| 4 | 5 | [Nahyun Jung (정나현)](https://www.worldcubeassociation.org/persons/2023JUNG04) | [Korean Quiet Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanQuietChampionship2026) |
+| 5 | 4 | [DongJae Lee](https://www.worldcubeassociation.org/persons/2018LEED01) | [Please Be Quiet Korea 2022](https://www.worldcubeassociation.org/competitions/PleaseBeQuietKorea2022) |
+| 6 | 4 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | [Korean Championship 2023](https://www.worldcubeassociation.org/competitions/KoreanChampionship2023) |
+| 7 | 3 | [Yu Da-Hyun (유다현)](https://www.worldcubeassociation.org/persons/2008YUDA01) | [Korean Championship 2018](https://www.worldcubeassociation.org/competitions/KoreanChampionship2018) |
+| 8 | 1 | [Choi Goho (최고호)](https://www.worldcubeassociation.org/persons/2007GOHO01) | [Happy Sheep Year 2015](https://www.worldcubeassociation.org/competitions/HappySheepYear2015) |
+| 9 | 1 | [Jeon Junhyeok (전준혁)](https://www.worldcubeassociation.org/persons/2017JUNH01) | [Korean Championship 2019](https://www.worldcubeassociation.org/competitions/KoreanChampionship2019) |
+| 10 | 1 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | [Cube Camp in Wonju 2019](https://www.worldcubeassociation.org/competitions/CubeCampinWonju2019) |
+| 11 | 1 | [Jinsol Hong](https://www.worldcubeassociation.org/persons/2022HONG01) | [Auckland Mind Games 2023](https://www.worldcubeassociation.org/competitions/AucklandMindGames2023) |
+| 12 | 0 | [Ha Min Oh (오해민)](https://www.worldcubeassociation.org/persons/2015OHHA01) | [Jeonju Spring 2016](https://www.worldcubeassociation.org/competitions/JeonjuSpring2016) |
+| 13 | 0 | [Dae Jeong Kim (김대정)](https://www.worldcubeassociation.org/persons/2019KIMD11) | [Korean Championship 2022](https://www.worldcubeassociation.org/competitions/KoreanChampionship2022) |
 
 ### 5x5x5 Blindfolded
 
@@ -334,12 +335,13 @@
 | ---: | ---: | :--- | :--- |
 | 1 | 7 | [Jaehyun Jeong (정재현)](https://www.worldcubeassociation.org/persons/2016JEON02) | [Korean Championship 2023](https://www.worldcubeassociation.org/competitions/KoreanChampionship2023) |
 | 2 | 4 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | [Silent Korea Spring 2024](https://www.worldcubeassociation.org/competitions/SilentKoreaSpring2024) |
-| 3 | 1 | [Yu Da-Hyun (유다현)](https://www.worldcubeassociation.org/persons/2008YUDA01) | [Korean Championship 2016](https://www.worldcubeassociation.org/competitions/KoreanChampionship2016) |
-| 4 | 1 | [Minhyun Kim (김민현)](https://www.worldcubeassociation.org/persons/2007MINH01) | [PSKubing 2017](https://www.worldcubeassociation.org/competitions/PSKubing2017) |
-| 5 | 0 | [Ha Min Oh (오해민)](https://www.worldcubeassociation.org/persons/2015OHHA01) | [Korea Winter 2015](https://www.worldcubeassociation.org/competitions/KoreaWinter2015) |
-| 6 | 0 | [DongJae Lee](https://www.worldcubeassociation.org/persons/2018LEED01) | [Please Be Quiet Korea 2019](https://www.worldcubeassociation.org/competitions/PleaseBeQuietKorea2019) |
-| 7 | 0 | [Dae Jeong Kim (김대정)](https://www.worldcubeassociation.org/persons/2019KIMD11) | [Korean Championship 2022](https://www.worldcubeassociation.org/competitions/KoreanChampionship2022) |
-| 8 | 0 | [Jinsol Hong](https://www.worldcubeassociation.org/persons/2022HONG01) | [Auckland Mind Games 2023](https://www.worldcubeassociation.org/competitions/AucklandMindGames2023) |
+| 3 | 2 | [Nahyun Jung (정나현)](https://www.worldcubeassociation.org/persons/2023JUNG04) | [Korean Quiet Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanQuietChampionship2026) |
+| 4 | 1 | [Yu Da-Hyun (유다현)](https://www.worldcubeassociation.org/persons/2008YUDA01) | [Korean Championship 2016](https://www.worldcubeassociation.org/competitions/KoreanChampionship2016) |
+| 5 | 1 | [Minhyun Kim (김민현)](https://www.worldcubeassociation.org/persons/2007MINH01) | [PSKubing 2017](https://www.worldcubeassociation.org/competitions/PSKubing2017) |
+| 6 | 0 | [Ha Min Oh (오해민)](https://www.worldcubeassociation.org/persons/2015OHHA01) | [Korea Winter 2015](https://www.worldcubeassociation.org/competitions/KoreaWinter2015) |
+| 7 | 0 | [DongJae Lee](https://www.worldcubeassociation.org/persons/2018LEED01) | [Please Be Quiet Korea 2019](https://www.worldcubeassociation.org/competitions/PleaseBeQuietKorea2019) |
+| 8 | 0 | [Dae Jeong Kim (김대정)](https://www.worldcubeassociation.org/persons/2019KIMD11) | [Korean Championship 2022](https://www.worldcubeassociation.org/competitions/KoreanChampionship2022) |
+| 9 | 0 | [Jinsol Hong](https://www.worldcubeassociation.org/persons/2022HONG01) | [Auckland Mind Games 2023](https://www.worldcubeassociation.org/competitions/AucklandMindGames2023) |
 
 ### 3x3x3 Multi-Blind
 
