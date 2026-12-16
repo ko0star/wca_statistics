@@ -1,4 +1,8 @@
-## Most podiums at a single competition
+## 한 대회 최다 입상 종목 수 / Most podiums at a single competition
+
+한국 선수가 한 대회에서 세 종목 이상 입상한 경우를 집계합니다.
+
+*Lists Korean competitors who placed in the top three in at least three event finals at one competition.*
 
 *Updated on 15 December 2026*
 

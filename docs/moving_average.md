@@ -1,12 +1,9 @@
-## Moving average
+## 평균 기록의 지수이동평균 / Moving average
 
-*Note: You may think of it as "how well the given person has been doing recently".
-      This computes exponentially moving average (EMA) of competitor averages.
-      EMA is a weighted average, with weights decreasing exponentially,
-      meaning that more recent values contribute more to the computed average.
-      Here we use α = 0.8, meaning that the average emphasizes last ~5 results
-      (weight of results older than 5 is around 1/3 in total and decreases quickly for particular results).
-      People with less than 5 averages are ignored (as there's not much data to base on).*
+최근 대회의 평균 기록에 더 큰 가중치를 둡니다. 한 라운드씩 거슬러 올라갈 때마다 가중치가 0.8배가 되어 최근 5개 기록의 영향이 큽니다. 유효한 평균이 5개 이상인 선수만 포함합니다.
+
+*This exponential moving average gives more weight to recent round averages. Each older result receives 0.8 times the weight of the next one, emphasizing the latest five results. At least five valid averages are required.*
+
 *Updated on 15 December 2026*
 
 

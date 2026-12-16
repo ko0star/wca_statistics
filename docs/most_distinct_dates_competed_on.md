@@ -1,4 +1,8 @@
-## Most distinct dates competed on
+## 참가 대회가 걸친 달력 날짜 수 / Most distinct calendar dates covered by attended competitions
+
+연도와 관계없이 같은 월·일은 한 번만 셉니다. 참가한 대회의 시작일부터 종료일까지 모두 포함하므로 실제 경기에 나서지 않은 날도 포함됩니다.
+
+*Each month and day counts once across years. All days of an attended competition count, even days when the competitor did not compete.*
 
 *Updated on 15 December 2026*
 

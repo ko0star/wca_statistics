@@ -1,4 +1,8 @@
-## National records count by person
+## 선수별 한국 기록 수립 횟수 / National records count by person
+
+한국 대표로 세운 한국 기록은 단일과 평균을 각각 한 건으로 셉니다. 아시아 기록과 세계 기록도 포함합니다.
+
+*Counts national records set while representing Korea, including Asian and world records. Singles and averages count separately.*
 
 *Updated on 15 December 2026*
 
@@ -35,68 +39,70 @@
 | 29 | 6 | [Seo Jin Yang (양서진)](https://www.worldcubeassociation.org/persons/2023YANG73) |
 | 30 | 6 | [SeungWoon Lee (이승운)](https://www.worldcubeassociation.org/persons/2006SEUN02) |
 | 31 | 6 | [Son Seul-Gi](https://www.worldcubeassociation.org/persons/2006SEUL01) |
-| 32 | 5 | [Lee Min Woo](https://www.worldcubeassociation.org/persons/2011WOOL01) |
-| 33 | 5 | [Noh HyunJin (노현진)](https://www.worldcubeassociation.org/persons/2024HYUN05) |
-| 34 | 5 | [Park Sang-Jun](https://www.worldcubeassociation.org/persons/2008SANG01) |
-| 35 | 4 | [Choi Goho (최고호)](https://www.worldcubeassociation.org/persons/2007GOHO01) |
-| 36 | 4 | [Hyeon Kyo Kyoung (경현교)](https://www.worldcubeassociation.org/persons/2013KYOU01) |
-| 37 | 4 | [Inha Woo (우인하)](https://www.worldcubeassociation.org/persons/2010INHA01) |
-| 38 | 4 | [Jaehyun Jeong (정재현)](https://www.worldcubeassociation.org/persons/2016JEON02) |
-| 39 | 4 | [Jimin Byeon (변지민)](https://www.worldcubeassociation.org/persons/2015BYEO01) |
-| 40 | 4 | [Lee Jin-Hyung (이진형)](https://www.worldcubeassociation.org/persons/2010JINH01) |
-| 41 | 4 | [Park Byung-Hwa](https://www.worldcubeassociation.org/persons/2006BYUN01) |
-| 42 | 4 | [Park Ji Won (박지원)](https://www.worldcubeassociation.org/persons/2017WONP01) |
-| 43 | 4 | [Park Sang-Min (박상민)](https://www.worldcubeassociation.org/persons/2008SANG04) |
-| 44 | 4 | [Wonjun Choi](https://www.worldcubeassociation.org/persons/2008CHOI01) |
-| 45 | 3 | [Chae Jiseok (채지석)](https://www.worldcubeassociation.org/persons/2008JISE02) |
-| 46 | 3 | [Chang Jee-Hoon](https://www.worldcubeassociation.org/persons/2007JEEH01) |
-| 47 | 3 | [Cho Won-Bang](https://www.worldcubeassociation.org/persons/2006WONB01) |
-| 48 | 3 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) |
-| 49 | 3 | [EunKyeol Seo (서은결)](https://www.worldcubeassociation.org/persons/2022SEOE01) |
-| 50 | 3 | [Ha Min Oh (오해민)](https://www.worldcubeassociation.org/persons/2015OHHA01) |
-| 51 | 3 | [Kang Ji-Jon](https://www.worldcubeassociation.org/persons/2007JIJO01) |
-| 52 | 3 | [Minhyun Kim (김민현)](https://www.worldcubeassociation.org/persons/2007MINH01) |
-| 53 | 3 | [Moon Soo-Chul](https://www.worldcubeassociation.org/persons/2006SOOC01) |
-| 54 | 3 | [Ui-Min Park (박의민)](https://www.worldcubeassociation.org/persons/2011PARK07) |
-| 55 | 2 | [ChoongMyoung Lee (이충명)](https://www.worldcubeassociation.org/persons/2012LEEC01) |
-| 56 | 2 | [Dae Jeong Kim (김대정)](https://www.worldcubeassociation.org/persons/2019KIMD11) |
-| 57 | 2 | [Gang Yong-Jin](https://www.worldcubeassociation.org/persons/2015YONG02) |
-| 58 | 2 | [Heo Chang-Hoe (허창회)](https://www.worldcubeassociation.org/persons/2011CHAN12) |
-| 59 | 2 | [Hong Seungbin](https://www.worldcubeassociation.org/persons/2014SEUN01) |
-| 60 | 2 | [James Song (송승우)](https://www.worldcubeassociation.org/persons/2005SONG01) |
-| 61 | 2 | [JiHun Yim (임지훈)](https://www.worldcubeassociation.org/persons/2023YIMJ01) |
-| 62 | 2 | [Jinseong Kim (김진성)](https://www.worldcubeassociation.org/persons/2011JINS01) |
-| 63 | 2 | [Jo Han-Hyuk (조한혁)](https://www.worldcubeassociation.org/persons/2008HANH01) |
-| 64 | 2 | [Joon Cha (차준혁)](https://www.worldcubeassociation.org/persons/2012CHAJ01) |
-| 65 | 2 | [Joseph Hong](https://www.worldcubeassociation.org/persons/2008HONG01) |
-| 66 | 2 | [Kang Jun Lee (이광준)](https://www.worldcubeassociation.org/persons/2010JUNL01) |
-| 67 | 2 | [Kim Hyun-Gyum](https://www.worldcubeassociation.org/persons/2007HYUN01) |
-| 68 | 2 | [Kim Tae Hyung (김태형)](https://www.worldcubeassociation.org/persons/2010HYUN01) |
-| 69 | 2 | [Lee Chan-Ho](https://www.worldcubeassociation.org/persons/2007CHAN02) |
-| 70 | 2 | [Lee Jung-Hyun](https://www.worldcubeassociation.org/persons/2008JUNG01) |
-| 71 | 2 | [Lee Seung Ha (이승하)](https://www.worldcubeassociation.org/persons/2014HALE02) |
-| 72 | 2 | [Moon Bum-Seok](https://www.worldcubeassociation.org/persons/2008BUMS01) |
-| 73 | 2 | [Seung-Ho Song (송승호)](https://www.worldcubeassociation.org/persons/2018SONG36) |
-| 74 | 2 | [Yong Hyeon Jo (조용현)](https://www.worldcubeassociation.org/persons/2014JOYO01) |
-| 75 | 2 | [Yu Byeong-Seon (유병선)](https://www.worldcubeassociation.org/persons/2008BYEO01) |
-| 76 | 1 | [Beomseok Ryu (류범석)](https://www.worldcubeassociation.org/persons/2019RYUB01) |
-| 77 | 1 | [Dong-Hyun Kim (김동현)](https://www.worldcubeassociation.org/persons/2012KIMD01) |
-| 78 | 1 | [HyunDong You (유현동)](https://www.worldcubeassociation.org/persons/2011HYEO01) |
-| 79 | 1 | [JaeMin Kim (김재민)](https://www.worldcubeassociation.org/persons/2008JAEM01) |
-| 80 | 1 | [JaeSeong Choe (최재성)](https://www.worldcubeassociation.org/persons/2014CHOE01) |
-| 81 | 1 | [Jeong Choong-Rae](https://www.worldcubeassociation.org/persons/2010CHOO01) |
-| 82 | 1 | [Jeong Joo-Young](https://www.worldcubeassociation.org/persons/2006JOOY01) |
-| 83 | 1 | [Jho Sang-Hyun](https://www.worldcubeassociation.org/persons/2007SANG01) |
-| 84 | 1 | [Jung Hwan Lee](https://www.worldcubeassociation.org/persons/2015LEEJ05) |
-| 85 | 1 | [Junsu Kim (김준수)](https://www.worldcubeassociation.org/persons/2014KIMJ09) |
-| 86 | 1 | [Kim Dong-Young (김동영)](https://www.worldcubeassociation.org/persons/2008DONG02) |
-| 87 | 1 | [Kim Simin](https://www.worldcubeassociation.org/persons/2017SIMI02) |
-| 88 | 1 | [Lee Jae-Yong](https://www.worldcubeassociation.org/persons/2007JAEY02) |
-| 89 | 1 | [Lee Kyeong-Sub (이경섭)](https://www.worldcubeassociation.org/persons/2010KYEO01) |
-| 90 | 1 | [Lim Jung-Hyoun](https://www.worldcubeassociation.org/persons/2006JUNG01) |
-| 91 | 1 | [Minjun Kim (김민준)](https://www.worldcubeassociation.org/persons/2017MINJ03) |
-| 92 | 1 | [Nahyun Jung (정나현)](https://www.worldcubeassociation.org/persons/2023JUNG04) |
-| 93 | 1 | [Nam Yun-Sang (남윤상)](https://www.worldcubeassociation.org/persons/2008YUNS01) |
-| 94 | 1 | [SeungWook Eun (은승욱)](https://www.worldcubeassociation.org/persons/2011EUNS01) |
-| 95 | 1 | [Tae-Yeong Baek (백태영)](https://www.worldcubeassociation.org/persons/2006TAEY01) |
-| 96 | 1 | [Yeom Seok-Hoon](https://www.worldcubeassociation.org/persons/2007SEOK01) |
+| 32 | 5 | [Kevin Min](https://www.worldcubeassociation.org/persons/2015MINK04) |
+| 33 | 5 | [Lee Min Woo](https://www.worldcubeassociation.org/persons/2011WOOL01) |
+| 34 | 5 | [Noh HyunJin (노현진)](https://www.worldcubeassociation.org/persons/2024HYUN05) |
+| 35 | 5 | [Park Sang-Jun](https://www.worldcubeassociation.org/persons/2008SANG01) |
+| 36 | 4 | [Choi Goho (최고호)](https://www.worldcubeassociation.org/persons/2007GOHO01) |
+| 37 | 4 | [Hyeon Kyo Kyoung (경현교)](https://www.worldcubeassociation.org/persons/2013KYOU01) |
+| 38 | 4 | [Inha Woo (우인하)](https://www.worldcubeassociation.org/persons/2010INHA01) |
+| 39 | 4 | [Jaehyun Jeong (정재현)](https://www.worldcubeassociation.org/persons/2016JEON02) |
+| 40 | 4 | [Jimin Byeon (변지민)](https://www.worldcubeassociation.org/persons/2015BYEO01) |
+| 41 | 4 | [Lee Jin-Hyung (이진형)](https://www.worldcubeassociation.org/persons/2010JINH01) |
+| 42 | 4 | [Park Byung-Hwa](https://www.worldcubeassociation.org/persons/2006BYUN01) |
+| 43 | 4 | [Park Ji Won (박지원)](https://www.worldcubeassociation.org/persons/2017WONP01) |
+| 44 | 4 | [Park Sang-Min (박상민)](https://www.worldcubeassociation.org/persons/2008SANG04) |
+| 45 | 4 | [Wonjun Choi](https://www.worldcubeassociation.org/persons/2008CHOI01) |
+| 46 | 3 | [Chae Jiseok (채지석)](https://www.worldcubeassociation.org/persons/2008JISE02) |
+| 47 | 3 | [Chang Jee-Hoon](https://www.worldcubeassociation.org/persons/2007JEEH01) |
+| 48 | 3 | [Cho Won-Bang](https://www.worldcubeassociation.org/persons/2006WONB01) |
+| 49 | 3 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) |
+| 50 | 3 | [EunKyeol Seo (서은결)](https://www.worldcubeassociation.org/persons/2022SEOE01) |
+| 51 | 3 | [Ha Min Oh (오해민)](https://www.worldcubeassociation.org/persons/2015OHHA01) |
+| 52 | 3 | [Kang Ji-Jon](https://www.worldcubeassociation.org/persons/2007JIJO01) |
+| 53 | 3 | [Minhyun Kim (김민현)](https://www.worldcubeassociation.org/persons/2007MINH01) |
+| 54 | 3 | [Moon Soo-Chul](https://www.worldcubeassociation.org/persons/2006SOOC01) |
+| 55 | 3 | [Ui-Min Park (박의민)](https://www.worldcubeassociation.org/persons/2011PARK07) |
+| 56 | 2 | [ChoongMyoung Lee (이충명)](https://www.worldcubeassociation.org/persons/2012LEEC01) |
+| 57 | 2 | [Dae Jeong Kim (김대정)](https://www.worldcubeassociation.org/persons/2019KIMD11) |
+| 58 | 2 | [Gang Yong-Jin](https://www.worldcubeassociation.org/persons/2015YONG02) |
+| 59 | 2 | [Heo Chang-Hoe (허창회)](https://www.worldcubeassociation.org/persons/2011CHAN12) |
+| 60 | 2 | [Hong Seungbin](https://www.worldcubeassociation.org/persons/2014SEUN01) |
+| 61 | 2 | [James Song (송승우)](https://www.worldcubeassociation.org/persons/2005SONG01) |
+| 62 | 2 | [JiHun Yim (임지훈)](https://www.worldcubeassociation.org/persons/2023YIMJ01) |
+| 63 | 2 | [Jinseong Kim (김진성)](https://www.worldcubeassociation.org/persons/2011JINS01) |
+| 64 | 2 | [Jo Han-Hyuk (조한혁)](https://www.worldcubeassociation.org/persons/2008HANH01) |
+| 65 | 2 | [Joon Cha (차준혁)](https://www.worldcubeassociation.org/persons/2012CHAJ01) |
+| 66 | 2 | [Joseph Hong](https://www.worldcubeassociation.org/persons/2008HONG01) |
+| 67 | 2 | [Kang Jun Lee (이광준)](https://www.worldcubeassociation.org/persons/2010JUNL01) |
+| 68 | 2 | [Kim Hyun-Gyum](https://www.worldcubeassociation.org/persons/2007HYUN01) |
+| 69 | 2 | [Kim Tae Hyung (김태형)](https://www.worldcubeassociation.org/persons/2010HYUN01) |
+| 70 | 2 | [Lee Chan-Ho](https://www.worldcubeassociation.org/persons/2007CHAN02) |
+| 71 | 2 | [Lee Jung-Hyun](https://www.worldcubeassociation.org/persons/2008JUNG01) |
+| 72 | 2 | [Lee Seung Ha (이승하)](https://www.worldcubeassociation.org/persons/2014HALE02) |
+| 73 | 2 | [Moon Bum-Seok](https://www.worldcubeassociation.org/persons/2008BUMS01) |
+| 74 | 2 | [Seung-Ho Song (송승호)](https://www.worldcubeassociation.org/persons/2018SONG36) |
+| 75 | 2 | [Yong Hyeon Jo (조용현)](https://www.worldcubeassociation.org/persons/2014JOYO01) |
+| 76 | 2 | [Yu Byeong-Seon (유병선)](https://www.worldcubeassociation.org/persons/2008BYEO01) |
+| 77 | 1 | [Beomseok Ryu (류범석)](https://www.worldcubeassociation.org/persons/2019RYUB01) |
+| 78 | 1 | [Danny Sungin Park (박성인)](https://www.worldcubeassociation.org/persons/2015PARK13) |
+| 79 | 1 | [Dong-Hyun Kim (김동현)](https://www.worldcubeassociation.org/persons/2012KIMD01) |
+| 80 | 1 | [HyunDong You (유현동)](https://www.worldcubeassociation.org/persons/2011HYEO01) |
+| 81 | 1 | [JaeMin Kim (김재민)](https://www.worldcubeassociation.org/persons/2008JAEM01) |
+| 82 | 1 | [JaeSeong Choe (최재성)](https://www.worldcubeassociation.org/persons/2014CHOE01) |
+| 83 | 1 | [Jeong Choong-Rae](https://www.worldcubeassociation.org/persons/2010CHOO01) |
+| 84 | 1 | [Jeong Joo-Young](https://www.worldcubeassociation.org/persons/2006JOOY01) |
+| 85 | 1 | [Jho Sang-Hyun](https://www.worldcubeassociation.org/persons/2007SANG01) |
+| 86 | 1 | [Jung Hwan Lee](https://www.worldcubeassociation.org/persons/2015LEEJ05) |
+| 87 | 1 | [Junsu Kim (김준수)](https://www.worldcubeassociation.org/persons/2014KIMJ09) |
+| 88 | 1 | [Kim Dong-Young (김동영)](https://www.worldcubeassociation.org/persons/2008DONG02) |
+| 89 | 1 | [Kim Simin](https://www.worldcubeassociation.org/persons/2017SIMI02) |
+| 90 | 1 | [Lee Jae-Yong](https://www.worldcubeassociation.org/persons/2007JAEY02) |
+| 91 | 1 | [Lee Kyeong-Sub (이경섭)](https://www.worldcubeassociation.org/persons/2010KYEO01) |
+| 92 | 1 | [Lim Jung-Hyoun](https://www.worldcubeassociation.org/persons/2006JUNG01) |
+| 93 | 1 | [Minjun Kim (김민준)](https://www.worldcubeassociation.org/persons/2017MINJ03) |
+| 94 | 1 | [Nahyun Jung (정나현)](https://www.worldcubeassociation.org/persons/2023JUNG04) |
+| 95 | 1 | [Nam Yun-Sang (남윤상)](https://www.worldcubeassociation.org/persons/2008YUNS01) |
+| 96 | 1 | [SeungWook Eun (은승욱)](https://www.worldcubeassociation.org/persons/2011EUNS01) |
+| 97 | 1 | [Tae-Yeong Baek (백태영)](https://www.worldcubeassociation.org/persons/2006TAEY01) |
+| 98 | 1 | [Yeom Seok-Hoon](https://www.worldcubeassociation.org/persons/2007SEOK01) |

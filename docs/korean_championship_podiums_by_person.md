@@ -1,4 +1,8 @@
-## Korean Championship podiums by person
+## 한국 선수권대회 선수별 입상 횟수 / Korean Championship podiums by person
+
+대회 당시 한국을 대표한 선수끼리 결승 순위를 다시 매긴 뒤 메달 수를 집계합니다. 공동 순위는 그대로 인정합니다.
+
+*Medals are counted after reranking finalists who represented Korea at each championship. Tied places are preserved.*
 
 *Updated on 15 December 2026*
 

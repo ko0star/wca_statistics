@@ -1,6 +1,9 @@
-## Average of 12
+## 연속 12회 평균 기록 / Average of 12
 
-*Note: 12 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
+해당 종목 단일 기록이 한국 1,000위 이내인 선수의 연속 12회 공식 시도로 평균을 계산합니다. DNS는 DNF와 같이 처리합니다. 시작일이 같은 대회는 대회 ID, 라운드, 시도 순으로 정렬합니다.
+
+*12 consecutive official attempts are considered. Only competitors ranked in Korea’s top 1,000 for the event’s single are included. DNS counts as DNF. Competitions with the same start date are ordered by ID, then by round and attempt.*
+
 *Updated on 15 December 2026*
 
 
@@ -26,8 +29,8 @@
 | 16 | 7.50 | [Lee HwanHee (이환희)](https://www.worldcubeassociation.org/persons/2022HWAN06) | 6.98, 7.70, 7.75, 6.95, 9.51, 7.51, 7.83, 6.92, 7.60, 8.26, 7.06, 7.39 |
 | 17 | 7.55 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | 7.73, 7.82, 6.84, 7.78, 8.62, 8.16, 6.83, 7.35, 13.31, 6.22, 7.16, 7.19 |
 | 18 | 7.63 | [Minkyu Shin (신민규)](https://www.worldcubeassociation.org/persons/2018SHIN08) | 6.79, 6.41, 6.24, 7.52, 7.16, 8.22, 7.26, 8.90, 8.47, 7.65, 8.87, 7.93 |
-| 19 | 7.64 | [Yongjun Dan (단용준)](https://www.worldcubeassociation.org/persons/2014DANY02) | 7.09, 6.74, 9.75, 7.67, 7.84, 7.78, 8.10, 7.84, 7.58, 7.61, 7.44, 7.48 |
-| 20 | 7.64 | [HyunDong You (유현동)](https://www.worldcubeassociation.org/persons/2011HYEO01) | 8.76, 7.58, 7.19, 7.29, 8.25, 6.46, 6.81, 7.96, 9.93, 7.36, 8.12, 7.09 |
+| 19 | 7.64 | [HyunDong You (유현동)](https://www.worldcubeassociation.org/persons/2011HYEO01) | 8.76, 7.58, 7.19, 7.29, 8.25, 6.46, 6.81, 7.96, 9.93, 7.36, 8.12, 7.09 |
+| 20 | 7.64 | [Yongjun Dan (단용준)](https://www.worldcubeassociation.org/persons/2014DANY02) | 7.09, 6.74, 9.75, 7.67, 7.84, 7.78, 8.10, 7.84, 7.58, 7.61, 7.44, 7.48 |
 
 ### 2x2x2 Cube
 
@@ -75,8 +78,8 @@
 | 15 | 29.58 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | 33.56, 29.48, 28.98, 30.00, 28.64, 26.37, 30.17, 29.96, 28.94, 27.88, 31.93, 29.84 |
 | 16 | 29.66 | [SeungBeom Cho (조승범)](https://www.worldcubeassociation.org/persons/2012CHOS01) | 31.01, 27.40, 31.48, 27.68, 29.33, 32.88, 25.36, 32.31, 31.18, 28.26, 28.91, 28.99 |
 | 17 | 29.79 | [Kim Eden (김이든)](https://www.worldcubeassociation.org/persons/2024EDEN01) | 29.58, 31.85, 27.54, 24.39, 32.08, 31.02, 29.68, 30.19, 28.23, 32.60, 28.83, 28.85 |
-| 18 | 29.87 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | 38.49, 31.22, 29.86, 31.06, 27.83, 29.89, 29.92, 28.46, 30.41, 28.21, 27.81, 31.85 |
-| 19 | 29.87 | [Jihyun Choi (최지현)](https://www.worldcubeassociation.org/persons/2019CHOI10) | 28.09, 28.82, 35.01, 31.93, 25.84, 28.50, 25.47, 33.72, 38.56, 26.48, 29.83, 30.46 |
+| 18 | 29.87 | [Jihyun Choi (최지현)](https://www.worldcubeassociation.org/persons/2019CHOI10) | 28.09, 28.82, 35.01, 31.93, 25.84, 28.50, 25.47, 33.72, 38.56, 26.48, 29.83, 30.46 |
+| 19 | 29.87 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | 38.49, 31.22, 29.86, 31.06, 27.83, 29.89, 29.92, 28.46, 30.41, 28.21, 27.81, 31.85 |
 | 20 | 29.96 | [Hyunmin Roh (노현민)](https://www.worldcubeassociation.org/persons/2022ROHH01) | 29.40, 29.40, 31.23, 29.35, 32.15, 29.84, 28.22, 31.77, 29.65, 27.86, 33.13, 28.60 |
 
 ### 5x5x5 Cube
@@ -196,8 +199,8 @@
 | ---: | ---: | :--- | :--- |
 | 1 | 9.25 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 9.25, 9.45, 9.05, 10.55, 9.50, 9.66, 9.50, 8.80, 8.94, 8.90, 9.48, 7.54 |
 | 2 | 10.51 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 10.76, 9.90, 9.97, 8.93, 12.36, 8.43, 11.62, 11.40, 10.72, 14.32, 11.02, 7.57 |
-| 3 | 10.80 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 10.52, 10.29, 13.22, 9.95, 11.18, 10.79, 11.65, 10.57, 11.64, 11.99, 9.12, 9.44 |
-| 4 | 10.80 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | 10.75, 10.67, 9.06, 11.09, 13.22, 12.99, 10.45, 10.39, 10.34, 8.27, 10.68, 11.54 |
+| 3 | 10.80 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | 10.75, 10.67, 9.06, 11.09, 13.22, 12.99, 10.45, 10.39, 10.34, 8.27, 10.68, 11.54 |
+| 4 | 10.80 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 10.52, 10.29, 13.22, 9.95, 11.18, 10.79, 11.65, 10.57, 11.64, 11.99, 9.12, 9.44 |
 | 5 | 10.90 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | 12.50, 10.79, 10.80, 10.03, 9.56, 11.08, 11.01, 13.54, 10.46, 10.60, 10.63, 11.08 |
 | 6 | 11.83 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 12.96, 9.82, 10.73, 11.19, 15.69, 13.03, 13.55, 9.25, 11.02, 12.97, 11.92, 11.13 |
 | 7 | 12.25 | [Min-Je Song (송민제)](https://www.worldcubeassociation.org/persons/2016SONG03) | 12.84, 11.93, 12.87, 9.75, 13.49, 17.26, 11.37, 11.10, 13.77, 11.71, 13.44, 9.97 |
@@ -262,8 +265,8 @@
 | 16 | 3.30 | [Park Ji Won (박지원)](https://www.worldcubeassociation.org/persons/2017WONP01) | 2.83, 1.61, 3.66, 4.63, 3.24, 6.28, 3.19, 2.17, 1.85, 3.93, 3.61, 3.91 |
 | 17 | 3.36 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | 4.49, 3.63, 2.25, 5.43, 2.34, 4.76, 2.75, 4.37, 2.97, 2.97, 3.03, 1.87 |
 | 18 | 3.39 | [TaeHan Park (박태한)](https://www.worldcubeassociation.org/persons/2024PARK49) | 3.87, 4.06, 3.32, 2.96, 3.02, 5.45, 2.69, 3.00, 2.73, 3.46, 4.48, 3.01 |
-| 19 | 3.47 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | 4.51, 5.38, 2.91, 2.82, 3.31, 3.93, 3.03, 3.72, 2.71, 2.61, 4.21, 3.53 |
-| 20 | 3.47 | [Inha Woo (우인하)](https://www.worldcubeassociation.org/persons/2010INHA01) | 3.46, 3.24, 4.58, 3.36, 2.37, 5.27, 3.34, 5.53, 3.28, 2.21, 2.95, 2.81 |
+| 19 | 3.47 | [Inha Woo (우인하)](https://www.worldcubeassociation.org/persons/2010INHA01) | 3.46, 3.24, 4.58, 3.36, 2.37, 5.27, 3.34, 5.53, 3.28, 2.21, 2.95, 2.81 |
+| 20 | 3.47 | [Gyure Cho](https://www.worldcubeassociation.org/persons/2025CHOG01) | 2.65, 3.97, DNF, 2.38, 4.42, 3.31, 3.35, 3.04, 4.09, 4.07, 2.25, 3.40 |
 
 ### Rubik's Clock
 
@@ -281,8 +284,8 @@
 | 10 | 4.57 | [Woo Seongmin (우성민)](https://www.worldcubeassociation.org/persons/2022SEON01) | 4.89, 4.35, 4.27, 3.12, 3.04, 4.44, 6.37, DNF, 4.32, 4.64, 4.27, 4.98 |
 | 11 | 4.90 | [On Yu (온유)](https://www.worldcubeassociation.org/persons/2019YUON01) | 5.02, 5.14, 4.56, 4.05, 4.17, 6.32, 4.54, 4.81, 7.51, 4.92, 4.11, 5.38 |
 | 12 | 5.13 | [Hyunseong Hwang (황현성)](https://www.worldcubeassociation.org/persons/2024HWAN01) | 4.68, 4.91, 6.62, 5.20, 5.95, 4.87, 6.15, 4.78, 5.14, 5.39, 4.20, 4.23 |
-| 13 | 5.39 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 4.75, 15.44, 4.84, 6.22, 6.47, 4.69, 6.21, 4.73, 5.53, 5.61, 4.86, 4.58 |
-| 14 | 5.39 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | 4.26, 4.75, 4.61, 4.97, 6.57, 5.23, 3.95, 8.37, 5.44, 4.04, 8.73, 5.69 |
+| 13 | 5.39 | [SeungO Han (한승오)](https://www.worldcubeassociation.org/persons/2019HANS03) | 4.26, 4.75, 4.61, 4.97, 6.57, 5.23, 3.95, 8.37, 5.44, 4.04, 8.73, 5.69 |
+| 14 | 5.39 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | 4.75, 15.44, 4.84, 6.22, 6.47, 4.69, 6.21, 4.73, 5.53, 5.61, 4.86, 4.58 |
 | 15 | 6.15 | [Hyunmin Roh (노현민)](https://www.worldcubeassociation.org/persons/2022ROHH01) | 6.26, 5.74, 6.97, 7.04, 5.78, 6.35, 5.32, 11.39, 5.70, 5.89, 6.08, 5.64 |
 | 16 | 6.28 | [Yunho Nam (남윤호)](https://www.worldcubeassociation.org/persons/2014NAMY01) | 6.89, 7.47, 5.31, 6.81, 5.78, 6.16, 5.97, 5.72, 8.58, 6.22, 5.81, 5.96 |
 | 17 | 6.34 | [An JiWan (안지완)](https://www.worldcubeassociation.org/persons/2023JIWA01) | 4.63, 6.55, 6.61, 5.51, 6.55, DNF, 8.11, 5.11, 5.34, 8.89, 5.44, 5.24 |
@@ -302,8 +305,8 @@
 | 6 | 3.45 | [Hong Seungbin](https://www.worldcubeassociation.org/persons/2014SEUN01) | 2.56, 3.27, 5.04, 1.93, 3.00, 3.43, 3.19, 3.09, 3.65, 4.72, 4.80, 2.78 |
 | 7 | 3.47 | [Park Ji Won (박지원)](https://www.worldcubeassociation.org/persons/2017WONP01) | 4.33, 5.81, 3.32, 3.25, 3.27, 5.62, 1.96, 2.75, 2.49, 2.56, 3.22, 3.89 |
 | 8 | 3.49 | [Jungwoo Kim (김정우)](https://www.worldcubeassociation.org/persons/2014KIMJ02) | 3.15, 3.04, 4.33, 3.31, 3.34, 4.16, 1.92, 3.76, 3.54, 3.69, 3.41, 3.50 |
-| 9 | 3.50 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | 3.25, 2.88, 4.08, 3.74, 2.58, 3.95, 3.25, 4.35, 3.58, 3.36, 4.42, 1.61 |
-| 10 | 3.50 | [Kim Simin](https://www.worldcubeassociation.org/persons/2017SIMI02) | 3.32, 3.61, 3.47, 1.41, 2.57, 3.29, 4.26, 3.90, 5.27, 3.54, 3.37, 3.70 |
+| 9 | 3.50 | [Kim Simin](https://www.worldcubeassociation.org/persons/2017SIMI02) | 3.32, 3.61, 3.47, 1.41, 2.57, 3.29, 4.26, 3.90, 5.27, 3.54, 3.37, 3.70 |
+| 10 | 3.50 | [Jaemin Chang (장재민)](https://www.worldcubeassociation.org/persons/2016CHAN09) | 3.25, 2.88, 4.08, 3.74, 2.58, 3.95, 3.25, 4.35, 3.58, 3.36, 4.42, 1.61 |
 | 11 | 3.62 | [Junsu Kim (김준수)](https://www.worldcubeassociation.org/persons/2014KIMJ09) | 4.78, 4.84, 1.73, 2.00, 3.28, 1.91, 3.72, 3.94, 4.01, 4.79, 3.94, 3.79 |
 | 12 | 3.66 | [Dongheon Ryu (류동헌)](https://www.worldcubeassociation.org/persons/2017RYUD02) | 3.68, 3.13, 4.34, 3.89, 2.84, 4.14, 4.09, 2.77, 4.38, 4.50, 3.09, 2.97 |
 | 13 | 3.66 | [SeongYong Yoo (유성용)](https://www.worldcubeassociation.org/persons/2022YOOS01) | 3.18, 5.33, 2.94, 2.90, DNF, 3.41, 3.27, 3.76, 4.59, 3.73, 3.48, 2.90 |
@@ -338,7 +341,7 @@
 | 17 | 12.74 | [Minjun Kim (김민준)](https://www.worldcubeassociation.org/persons/2017MINJ03) | 8.91, 16.58, 21.78, 10.98, 13.79, 12.55, 13.49, 10.31, 15.08, 10.65, 13.73, 10.24 |
 | 18 | 12.81 | [Eunho Hwang (황은호)](https://www.worldcubeassociation.org/persons/2024HWAN17) | 9.71, 12.72, 13.66, 12.24, 12.81, 13.88, 10.37, 10.49, 12.64, 18.38, 14.89, 14.44 |
 | 19 | 12.85 | [Geonhee Park (박건희)](https://www.worldcubeassociation.org/persons/2023PARK09) | 9.85, 12.52, 28.77, 11.71, 11.53, 15.14, 13.71, 11.67, 13.64, 12.02, 14.26, 12.26 |
-| 20 | 12.87 | [Yong Hyeon Jo (조용현)](https://www.worldcubeassociation.org/persons/2014JOYO01) | 12.83, 15.37, 8.95, 20.22, 11.45, 15.74, 12.01, 10.50, 15.19, 12.09, 9.49, 14.06 |
+| 20 | 12.87 | [Sangyoon Park (박상윤)](https://www.worldcubeassociation.org/persons/2023PARK10) | 13.84, 11.20, 17.45, 11.62, 11.17, 13.29, 14.90, 14.46, 20.04, 9.75, 9.72, 10.98 |
 
 ### 4x4x4 Blindfolded
 

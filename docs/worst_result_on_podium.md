@@ -1,6 +1,9 @@
-## Worst result providing a podium
+## 종목별 입상 기록 하위 순위 / Worst result providing a podium
 
-*Note: Only finals are taken into account. Results where the main statistic is DNF are ignored.*
+결승에서 입상한 기록을 종목별 순위 기준에 따라 낮은 성적부터 보여 줍니다. 주된 순위 기준에 유효한 기록이 없는 경우는 제외합니다.
+
+*Lists podium finishes from the weakest qualifying performance upward. Only finals with a valid result in the event’s primary ranking metric are included.*
+
 *Updated on 15 December 2026*
 
 

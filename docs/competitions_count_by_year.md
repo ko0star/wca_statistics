@@ -1,4 +1,8 @@
-## Competitions count by year
+## 연도별 국내 대회 수 / Competitions count by year
+
+종료 후 결과가 등록된 국내 대회를 시작 연도별로 집계합니다.
+
+*Counts completed competitions in Korea with published results, grouped by the year they started.*
 
 *Updated on 15 December 2026*
 
@@ -18,11 +22,10 @@
 | 12 | 5 | 2008 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2008-01-20&to_date=2008-09-21) |
 | 13 | 3 | 2012 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2012-01-07&to_date=2012-12-22) |
 | 14 | 3 | 2011 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2011-07-31&to_date=2011-12-31) |
-| 15 | 2 | 2027 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2027-01-02&to_date=2027-01-24) |
-| 16 | 2 | 2013 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2013-01-05&to_date=2013-12-28) |
-| 17 | 2 | 2007 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2007-01-07&to_date=2007-08-12) |
-| 18 | 1 | 2021 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2021-12-18&to_date=2021-12-18) |
-| 19 | 1 | 2020 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2020-02-01&to_date=2020-02-01) |
-| 20 | 1 | 2010 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2010-01-23&to_date=2010-01-24) |
-| 21 | 1 | 2009 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2009-01-18&to_date=2009-01-18) |
-| 22 | 1 | 2006 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2006-01-22&to_date=2006-01-22) |
+| 15 | 2 | 2013 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2013-01-05&to_date=2013-12-28) |
+| 16 | 2 | 2007 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2007-01-07&to_date=2007-08-12) |
+| 17 | 1 | 2021 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2021-12-18&to_date=2021-12-18) |
+| 18 | 1 | 2020 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2020-02-01&to_date=2020-02-01) |
+| 19 | 1 | 2010 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2010-01-23&to_date=2010-01-24) |
+| 20 | 1 | 2009 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2009-01-18&to_date=2009-01-18) |
+| 21 | 1 | 2006 | [List](https://www.worldcubeassociation.org/competitions?state=custom&region=KR&from_date=2006-01-22&to_date=2006-01-22) |

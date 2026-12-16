@@ -1,4 +1,8 @@
-## Asian records count by person
+## 선수별 아시아 기록 수립 횟수 / Asian records count by person
+
+한국 대표로 세운 아시아 기록과 세계 기록을 합산합니다. 단일과 평균은 따로 셉니다.
+
+*Counts Asian and world records set while representing Korea. Singles and averages count separately.*
 
 *Updated on 15 December 2026*
 
@@ -30,11 +34,12 @@
 | 24 | 2 | [Lee Jung-Hyun](https://www.worldcubeassociation.org/persons/2008JUNG01) |
 | 25 | 2 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) |
 | 26 | 1 | [Hyeon Kyo Kyoung (경현교)](https://www.worldcubeassociation.org/persons/2013KYOU01) |
-| 27 | 1 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) |
-| 28 | 1 | [Lee Chan-Ho](https://www.worldcubeassociation.org/persons/2007CHAN02) |
-| 29 | 1 | [Lee Jun-Kyo](https://www.worldcubeassociation.org/persons/2005JUNK01) |
-| 30 | 1 | [Park Byung-Hwa](https://www.worldcubeassociation.org/persons/2006BYUN01) |
-| 31 | 1 | [Park Sang-Jun](https://www.worldcubeassociation.org/persons/2008SANG01) |
-| 32 | 1 | [SeungWoon Lee (이승운)](https://www.worldcubeassociation.org/persons/2006SEUN02) |
-| 33 | 1 | [Son Seul-Gi](https://www.worldcubeassociation.org/persons/2006SEUL01) |
-| 34 | 1 | [Tae-Yeong Baek (백태영)](https://www.worldcubeassociation.org/persons/2006TAEY01) |
+| 27 | 1 | [Kevin Min](https://www.worldcubeassociation.org/persons/2015MINK04) |
+| 28 | 1 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) |
+| 29 | 1 | [Lee Chan-Ho](https://www.worldcubeassociation.org/persons/2007CHAN02) |
+| 30 | 1 | [Lee Jun-Kyo](https://www.worldcubeassociation.org/persons/2005JUNK01) |
+| 31 | 1 | [Park Byung-Hwa](https://www.worldcubeassociation.org/persons/2006BYUN01) |
+| 32 | 1 | [Park Sang-Jun](https://www.worldcubeassociation.org/persons/2008SANG01) |
+| 33 | 1 | [SeungWoon Lee (이승운)](https://www.worldcubeassociation.org/persons/2006SEUN02) |
+| 34 | 1 | [Son Seul-Gi](https://www.worldcubeassociation.org/persons/2006SEUL01) |
+| 35 | 1 | [Tae-Yeong Baek (백태영)](https://www.worldcubeassociation.org/persons/2006TAEY01) |

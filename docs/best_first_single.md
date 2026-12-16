@@ -1,6 +1,9 @@
-## Best first single
+## 종목별 첫 시도 단일 기록 순위 / Best first single
 
-*Note: In other words, it's the best first time done when participating for the first time in the given event.*
+해당 종목에 처음 출전한 첫 라운드의 첫 번째 시도가 유효한 경우만 비교합니다.
+
+*Ranks successful first attempts from each competitor’s first round in the event.*
+
 *Updated on 15 December 2026*
 
 

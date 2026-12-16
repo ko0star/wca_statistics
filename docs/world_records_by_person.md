@@ -1,4 +1,8 @@
-## World records count by person
+## 선수별 세계 기록 수립 횟수 / World records count by person
+
+현재 한국 대표 선수들이 세운 세계 기록을 집계합니다. 단일 기록과 평균 기록은 따로 셉니다.
+
+*Counts world records set by competitors who currently represent Korea. Singles and averages count separately.*
 
 *Updated on 15 December 2026*
 

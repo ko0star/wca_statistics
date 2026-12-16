@@ -1,4 +1,8 @@
-## Asian Championship podiums by person
+## 아시아 선수권대회 선수별 입상 횟수 / Asian Championship podiums by person
+
+대회 당시 아시아를 대표한 선수끼리 결승 순위를 다시 매긴 뒤, 당시 한국 대표 선수의 메달을 집계합니다.
+
+*Finalists are ranked among competitors who represented Asian countries at the time. Medals are counted for those who represented Korea.*
 
 *Updated on 15 December 2026*
 

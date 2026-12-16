@@ -1,4 +1,8 @@
-## Competitions per year by person
+## 선수별 연평균 대회 참가 횟수 / Competitions per year by person
+
+첫 대회부터 현재까지 1년 이상 지난 한국 선수를 대상으로, 전체 대회 참가 횟수를 첫 출전 후 경과 연수로 나눕니다.
+
+*For Korean competitors who debuted at least a year ago, total competitions are divided by the years since their debut.*
 
 *Updated on 15 December 2026*
 

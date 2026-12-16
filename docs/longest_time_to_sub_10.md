@@ -1,4 +1,8 @@
-## Longest time to achieve sub 10 3x3x3 average
+## 3×3×3 평균 10초 미만 달성까지 걸린 최장 기간 / Longest time to achieve sub 10 3x3x3 average
+
+처음 참가한 대회부터 3×3×3 평균이 처음으로 10초 미만이 된 대회까지의 기간을 시작일 기준으로 계산합니다.
+
+*Measures the time from a competitor’s first competition in any event to their first 3×3×3 average under 10 seconds, using competition start dates.*
 
 *Updated on 15 December 2026*
 

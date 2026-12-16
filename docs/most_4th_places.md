@@ -1,6 +1,9 @@
-## Most 4th places
+## 결승에서 4위를 가장 많이 한 선수 / Most 4th places
 
-*Note: Only finals are taken into account.*
+한국 선수가 국내외 대회 결승에서 4위에 오른 횟수를 합산합니다.
+
+*Counts fourth-place finishes by Korean competitors in finals worldwide.*
+
 *Updated on 15 December 2026*
 
 | # | 4th places | Person |

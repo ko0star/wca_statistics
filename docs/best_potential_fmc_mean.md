@@ -1,6 +1,9 @@
-## Best potential FMC mean
+## 최소회전수 종목의 가상 최고 평균 / Best potential FMC mean
 
-*Note: The means are computed by taking the best result for each attempt in the given round.*
+국내 대회의 같은 라운드에서 1·2·3차 시도별로 가장 적은 회전 수를 뽑아 평균을 냅니다. 각 시도의 선수는 달라도 됩니다.
+
+*For each FMC round in Korea, the mean combines the best first, second and third attempts, which may come from different competitors.*
+
 *Updated on 15 December 2026*
 
 | # | Mean | Attempt 1 | Attempt 2 | Attempt 3 | Competition |

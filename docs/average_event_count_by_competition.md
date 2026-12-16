@@ -1,6 +1,9 @@
-## Average event count by competition
+## 국내 대회별 1인당 평균 출전 종목 수 / Average event count by competition
 
-*Note: In other words, average number of events competitors participated in.*
+국내 대회 참가자 한 명이 평균 몇 종목에 출전했는지 보여 줍니다. 같은 종목의 여러 라운드는 한 번만 셉니다.
+
+*The average number of distinct events entered per competitor at each competition in Korea. Multiple rounds of the same event count once.*
+
 *Updated on 15 December 2026*
 
 | # | Competition | Average event count | Competitors | Country |

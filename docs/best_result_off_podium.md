@@ -1,6 +1,9 @@
-## Best result not providing a podium
+## 입상을 놓친 최고 기록 / Best result not providing a podium
 
-*Note: Only finals are taken into account.*
+결승에서 4위 이하를 기록한 한국 선수의 성적을 종목별로 비교합니다.
+
+*Compares results by Korean competitors who finished fourth or lower in a final.*
+
 *Updated on 15 December 2026*
 
 

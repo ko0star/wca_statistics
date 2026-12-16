@@ -1,6 +1,9 @@
-## Shortest time to get all singles
+## 전 종목 단일 기록 달성 최단 기간 / Shortest time to get all singles
 
-*Note: Only current official events are taken into account.*
+첫 대회부터 FTO를 제외한 17개 종목에서 모두 유효한 단일 기록을 내기까지 걸린 기간입니다.
+
+*Days from debut to a valid single in all 17 events, excluding FTO.*
+
 *Updated on 15 December 2026*
 
 | # | Days | Person |

@@ -1,4 +1,8 @@
-## Most competitions
+## 대회 참가 횟수가 가장 많은 선수 / Most competitions
+
+한국 선수가 참가한 국내외 대회 수를 합산합니다. 같은 대회에서 여러 종목이나 라운드에 출전해도 한 번만 셉니다.
+
+*Counts each competition attended by a Korean competitor worldwide once, regardless of the number of events or rounds entered.*
 
 *Updated on 15 December 2026*
 

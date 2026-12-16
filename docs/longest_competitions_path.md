@@ -1,6 +1,9 @@
-## Longest competitions path
+## 대회 간 누적 이동 거리가 가장 긴 선수 / Longest competitions path
 
-*Note: Calculated as the sum of direct distance between subsequent competitions.*
+참가한 대회를 시간순으로 놓고 연속한 두 대회장 사이의 직선거리를 합산합니다. 여러 국가에서 열린 대회는 제외합니다.
+
+*Sums the straight-line distances between consecutive competitions attended by each competitor. Multi-country competitions are excluded.*
+
 *Updated on 15 December 2026*
 
 | # | Person | Distance |

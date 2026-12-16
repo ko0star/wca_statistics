@@ -1,4 +1,8 @@
-## Podiums by person
+## 선수별 입상 횟수 / Podiums by person
+
+한국 선수가 국내외 대회 결승에서 획득한 금·은·동메달과 전체 입상 횟수를 집계합니다.
+
+*Counts gold, silver and bronze medals and total podium finishes by Korean competitors in finals worldwide.*
 
 *Updated on 15 December 2026*
 

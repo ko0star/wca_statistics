@@ -1,4 +1,8 @@
-## World Championship podiums by person
+## 세계 선수권대회 선수별 입상 횟수 / World Championship podiums by person
+
+세계 선수권대회 당시 한국을 대표한 선수가 전체 결승에서 획득한 메달을 집계합니다.
+
+*Counts medals won in the overall World Championship finals by competitors representing Korea at the time.*
 
 *Updated on 15 December 2026*
 

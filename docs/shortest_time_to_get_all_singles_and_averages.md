@@ -1,6 +1,9 @@
-## Shortest time to get all singles and averages
+## 전 종목 단일·평균 기록 달성 최단 기간 / Shortest time to get all singles and averages
 
-*Note: Only current official events are taken into account.*
+첫 대회부터 FTO를 제외한 17개 종목의 단일 기록과 멀티 블라인드를 제외한 16개 종목의 평균 기록을 모두 달성하기까지 걸린 기간입니다.
+
+*Days from debut to valid singles in all 17 events and averages in the 16 events with averages. FTO is excluded. Multi-Blind only requires a single.*
+
 *Updated on 15 December 2026*
 
 | # | Days | Person |

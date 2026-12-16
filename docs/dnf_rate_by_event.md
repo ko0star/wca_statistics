@@ -1,4 +1,8 @@
-## DNF rate by event
+## 종목별 실패율(DNF) / DNF rate by event
+
+한국 선수의 전체 시도에서 미시도(DNS)를 제외한 뒤, 실패(DNF)가 차지하는 비율을 계산합니다.
+
+*The percentage of Korean competitors’ attempts that ended in DNF, excluding DNS attempts.*
 
 *Updated on 15 December 2026*
 

@@ -1,4 +1,8 @@
-## Most delegated competitions
+## 담당 대회가 가장 많은 WCA 파견위원 / Most delegated competitions
+
+한국 파견위원이 국내외에서 담당한 공개 대회 중 시작일이 지난 대회를 셉니다. 취소된 대회는 제외합니다.
+
+*Counts non-cancelled public competitions worldwide with a start date before today for each Korean delegate.*
 
 *Updated on 15 December 2026*
 

@@ -1,6 +1,9 @@
-## Most competitions before winning
+## 첫 우승 전 최다 출전 횟수 / Most competitions before winning
 
-*Note: Only those competitions count, which held the given event.*
+종목별로 처음 우승하기 전에 해당 종목에 출전한 대회 수를 셉니다. 첫 우승 대회는 제외합니다.
+
+*Counts entries in the given event before the competitor’s first win in that event.*
+
 *Updated on 15 December 2026*
 
 

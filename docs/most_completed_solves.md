@@ -1,9 +1,13 @@
-## Most completed solves
+## 최다 성공 횟수 / Most completed solves
+
+첫 두 표는 한국 선수의 국내외 대회별 실적과 국내 대회 전체 참가자의 실적입니다. 나머지 표는 한국 선수의 국내외 기록을 집계합니다. 시도 횟수에는 성공과 실패(DNF)가 포함됩니다.
+
+*The first two tables compare Korean competitors worldwide and all competitors at events in Korea, respectively. The other tables cover Korean competitors worldwide. Attempts include successful solves and DNFs.*
 
 *Updated on 15 December 2026*
 
 
-### Competition
+### Korean competitors at any competition
 
 | # |  | Solves | Attempts |
 | ---: | :--- | ---: | ---: |
@@ -27,6 +31,31 @@
 | 18 | [Suwon Summer 2025](https://www.worldcubeassociation.org/competitions/SuwonSummer2025) | **3364** | 3440 |
 | 19 | [Daejeon Spring 2025](https://www.worldcubeassociation.org/competitions/DaejeonSpring2025) | **3301** | 3373 |
 | 20 | [Cube Camp in Jeju 2026](https://www.worldcubeassociation.org/competitions/CubeCampinJeju2026) | **3267** | 3443 |
+
+### All competitors at competitions in Korea
+
+| # |  | Solves | Attempts |
+| ---: | :--- | ---: | ---: |
+| 1 | [WCA World Championship 2023](https://www.worldcubeassociation.org/competitions/WC2023) | **34429** | 36249 |
+| 2 | [Korea Open 2025](https://www.worldcubeassociation.org/competitions/KoreaOpen2025) | **12298** | 12788 |
+| 3 | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026) | **11583** | 12074 |
+| 4 | [Korean Championship 2024](https://www.worldcubeassociation.org/competitions/KoreanChampionship2024) | **8176** | 8557 |
+| 5 | [Korean Championship 2023](https://www.worldcubeassociation.org/competitions/KoreanChampionship2023) | **5749** | 6073 |
+| 6 | [Happy Suseong 2025](https://www.worldcubeassociation.org/competitions/HappySuseong2025) | **5448** | 5545 |
+| 7 | [Korean Championship 2022](https://www.worldcubeassociation.org/competitions/KoreanChampionship2022) | **4676** | 4990 |
+| 8 | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026) | **4583** | 4806 |
+| 9 | [Busan Spring 2024](https://www.worldcubeassociation.org/competitions/BusanSpring2024) | **4552** | 4647 |
+| 10 | [Korean Championship 2018](https://www.worldcubeassociation.org/competitions/KoreanChampionship2018) | **4551** | 4784 |
+| 11 | [Korean Championship 2019](https://www.worldcubeassociation.org/competitions/KoreanChampionship2019) | **4347** | 4585 |
+| 12 | [Daegu Spring 2023](https://www.worldcubeassociation.org/competitions/DaeguSpring2023) | **4257** | 4368 |
+| 13 | [Korean Championship 2016](https://www.worldcubeassociation.org/competitions/KoreanChampionship2016) | **4055** | 4294 |
+| 14 | [Anyang Haseyo 2025](https://www.worldcubeassociation.org/competitions/AnyangHaseyo2025) | **3751** | 3873 |
+| 15 | [Daegu Cold Winter 2024](https://www.worldcubeassociation.org/competitions/DaeguColdWinter2024) | **3692** | 3875 |
+| 16 | [Hamoye Jinju 2026](https://www.worldcubeassociation.org/competitions/HamoyeJinju2026) | **3591** | 3744 |
+| 17 | [Suwon Summer 2025](https://www.worldcubeassociation.org/competitions/SuwonSummer2025) | **3556** | 3642 |
+| 18 | [Korean Championship 2017](https://www.worldcubeassociation.org/competitions/KoreanChampionship2017) | **3548** | 3751 |
+| 19 | [Seoul Summer 2022](https://www.worldcubeassociation.org/competitions/SeoulSummer2022) | **3539** | 3625 |
+| 20 | [Cube Camp in Jeju 2026](https://www.worldcubeassociation.org/competitions/CubeCampinJeju2026) | **3450** | 3627 |
 
 ### Person
 

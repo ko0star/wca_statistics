@@ -1,6 +1,9 @@
-## Yearly rankings
+## 올해의 종목별 기록 순위 / Yearly rankings
 
-*Note: By definition these rankings include only results from the current year.*
+올해 시작한 대회에서 나온 기록만 집계합니다. 단일 순위에는 해당 라운드의 모든 시도를 표시하고, 평균 순위에서는 일대일 맞대결 라운드를 제외합니다.
+
+*By definition these rankings include only results from the current year. Single results show all attempts. Head-to-head rounds are excluded from averages.*
+
 *Updated on 15 December 2026*
 
 
@@ -11,9 +14,9 @@
 | 1 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | **4.46** | Republic of Korea | [Seoul Summer 2026](https://www.worldcubeassociation.org/competitions/SeoulSummer2026) | 4.46, 6.48, 7.55, 6.61, 6.30 |
 | 2 | [Doyul Kim (김도율)](https://www.worldcubeassociation.org/persons/2014KIMD06) | **4.60** | Republic of Korea | [Korean Championship 2026](https://www.worldcubeassociation.org/competitions/KoreanChampionship2026) | 4.60, 7.79, 6.75, 7.23, 7.85 |
 | 3 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | **4.72** | Republic of Korea | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026) | 6.68, 8.16, 6.73, 4.72, 6.31 |
-| 4 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | **4.98** | Republic of Korea | [Seoul Spring 2026](https://www.worldcubeassociation.org/competitions/SeoulSpring2026) | 4.98, 7.54, 6.49, 6.51, 5.60 |
+| 4 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | **4.98** | Republic of Korea | [Seoul Spring 2026](https://www.worldcubeassociation.org/competitions/SeoulSpring2026) | 4.98, 7.54, 6.49, 6.51, 5.60, 8.47, 6.88, 6.93, 8.64, 5.82, 6.60, 11.50, 6.80, 7.51, 6.55, 6.97, 6.74, 6.82, 6.80, 6.44, 10.06, 6.99 |
 | 5 | [Hyunmin Roh (노현민)](https://www.worldcubeassociation.org/persons/2022ROHH01) | **5.08** | Republic of Korea | [Okay Okcheon 2026](https://www.worldcubeassociation.org/competitions/OkayOkcheon2026) | 7.66, 5.08, 7.36, 6.72, 8.00 |
-| 6 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | **5.16** | Republic of Korea | [Seoul Spring 2026](https://www.worldcubeassociation.org/competitions/SeoulSpring2026) | 7.34, 5.16, 9.63, 6.62, 12.55 |
+| 6 | [Yoochan Hong (홍유찬)](https://www.worldcubeassociation.org/persons/2016HONG03) | **5.16** | Republic of Korea | [Seoul Spring 2026](https://www.worldcubeassociation.org/competitions/SeoulSpring2026) | 7.34, 5.16, 9.63, 6.62, 12.55, 8.91, 7.53, 6.95, 7.62, 6.70, 8.80, 8.09, 6.60, 5.76, 5.83, 7.38, 6.09, 5.59 |
 | 7 | [Yeojun Hwang (황여준)](https://www.worldcubeassociation.org/persons/2024HWAN04) | **5.22** | Republic of Korea | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026) | 9.28, 8.37, 10.65, 5.80, 5.22 |
 | 8 | [Jerry Hwang (황동욱)](https://www.worldcubeassociation.org/persons/2017HWAN04) | **5.33** | Republic of Korea | [Okay Okcheon 2026](https://www.worldcubeassociation.org/competitions/OkayOkcheon2026) | 9.08, 9.57, 9.19, 9.41, 5.33 |
 | 9 | [Park Ji Won (박지원)](https://www.worldcubeassociation.org/persons/2017WONP01) | **5.39** | Republic of Korea | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026) | 5.39, 9.11, 8.50, 8.40, 9.82 |

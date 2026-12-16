@@ -1,6 +1,9 @@
-## Longest streak of podiums
+## 종목별 최장 연속 입상 / Longest streak of podiums
 
-*Note: All competitions that did not hold the given event are ignored. Results without any completed attempt are not eligible for podium. Only finals are taken into account.*
+해당 종목에 출전한 대회만 시간순으로 비교합니다. 결승에서 한 번 이상 성공하고 3위 안에 들면 입상으로 셉니다.
+
+*Counts consecutive podiums among competitions where the person entered the event. A podium requires a top-three finish in the final with at least one successful attempt.*
+
 *Updated on 15 December 2026*
 
 | # | Count | Person | Event | Started at | Ended at |

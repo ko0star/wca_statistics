@@ -1,4 +1,8 @@
-## Most podiums together
+## 가장 많이 함께 입상한 선수 조합 / Most podiums together
+
+같은 대회의 같은 종목에서 함께 입상한 한국 선수 두 명 또는 세 명의 조합별로 횟수를 셉니다.
+
+*Counts how often each pair or trio of Korean competitors shared a podium in the same event at the same competition.*
 
 *Updated on 15 December 2026*
 

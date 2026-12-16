@@ -1,4 +1,8 @@
-## Most solves before getting a successful BLD attempt
+## 블라인드 종목 첫 성공 전 최다 실패 횟수 / Most solves before getting a successful BLD attempt
+
+블라인드 종목별로 첫 성공에 앞서 실패한 시도(DNF)를 셉니다. 미시도(DNS)와 아직 성공하지 못한 선수는 제외합니다.
+
+*Counts DNFs before the first successful attempt in each blindfolded event. DNS attempts and competitors with no success are excluded.*
 
 *Updated on 15 December 2026*
 
