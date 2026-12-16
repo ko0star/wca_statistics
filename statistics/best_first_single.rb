@@ -4,8 +4,10 @@ require_relative "../core/solve_time"
 
 class BestFirstSingle < GroupedStatistic
   def initialize
+    @title_ko = "종목별 첫 시도 단일 기록 순위"
     @title = "Best first single"
-    @note = "In other words, it's the best first time done when participating for the first time in the given event."
+    @note_ko = "해당 종목에 처음 출전한 첫 라운드의 첫 번째 시도가 유효한 경우만 비교합니다."
+    @note = "Ranks successful first attempts from each competitor’s first round in the event."
     @table_header = { "First single" => :right, "Person": :left }
   end
 

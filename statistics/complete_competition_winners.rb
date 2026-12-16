@@ -2,8 +2,10 @@ require_relative "../core/statistic"
 
 class CompleteCompetitionWinners < Statistic
   def initialize
+    @title_ko = "한 대회 전 종목 우승자"
     @title = "Complete competition winners"
-    @note = "A complete win means taking the first place in every event on the given competition."
+    @note_ko = "두 종목 이상 열린 대회에서 모든 종목의 우승자가 한 명인 경우만 집계합니다."
+    @note = "Includes competitions with at least two events where the same competitor was the sole winner across all events."
     @table_header = { "Events count" => :right, "Person" => :left, "Citizen of" => :left, "Competition" => :left }
   end
 
@@ -22,7 +24,7 @@ class CompleteCompetitionWinners < Statistic
         FROM results
         WHERE round_type_id IN ('c', 'f') AND pos = 1 AND best > 0
         GROUP BY competition_id
-        HAVING COUNT(DISTINCT person_id) = 1
+        HAVING COUNT(DISTINCT person_id) = 1 AND events_count >= 2
       ) AS competitions_with_complete_winners
       JOIN persons person ON person.wca_id = person_id AND sub_id = 1
        AND person.country_id = 'Korea'

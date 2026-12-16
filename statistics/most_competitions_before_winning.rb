@@ -3,8 +3,10 @@ require_relative "../core/events"
 
 class MostCompetitionsBeforeWinning < GroupedStatistic
   def initialize
+    @title_ko = "첫 우승 전 최다 출전 횟수"
     @title = "Most competitions before winning"
-    @note = "Only those competitions count, which held the given event."
+    @note_ko = "종목별로 처음 우승하기 전에 해당 종목에 출전한 대회 수를 셉니다. 첫 우승 대회는 제외합니다."
+    @note = "Counts entries in the given event before the competitor’s first win in that event."
     @table_header = { "Competitions" => :right, "Person" => :left, "First win" => :left }
   end
 

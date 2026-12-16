@@ -4,7 +4,10 @@ require_relative "../core/solve_time"
 
 class LongestStandingRecords < GroupedStatistic
   def initialize
+    @title_ko = "가장 오래 유지된 한국 기록"
     @title = "Longest standing national records"
+    @note_ko = "대회 시작일부터 더 좋은 한국 기록이 나온 대회의 시작일 또는 데이터 추출일까지의 일수를 셉니다. 동률은 유지 기간을 끊지 않습니다."
+    @note = "Days from the competition start until the next strictly better Korean record or the database export date. Ties do not end a record."
     @table_header = { "Event" => :left, "Type" => :left, "Days" => :right, "Result" => :right, "Person" => :left, "Competition" => :left }
   end
 
@@ -18,14 +21,11 @@ class LongestStandingRecords < GroupedStatistic
         CONCAT('[', person.name, '](https://www.worldcubeassociation.org/persons/', person.wca_id, ')') person_link,
         CONCAT('[', competition.cell_name, '](https://www.worldcubeassociation.org/competitions/', competition.id, '/results/by_person#', person.wca_id, ')') results_link,
         competition.start_date competition_date,
-        event_id,
-        continent.name continent
+        event_id
       FROM results result
       JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1
-       AND person.country_id = 'Korea'
+       AND result.country_id = 'Korea'
       JOIN competitions competition ON competition.id = competition_id
-      JOIN countries country ON country.id = result.country_id
-      JOIN continents continent ON continent.id = country.continent_id
       WHERE regional_single_record IN ('NR', 'AsR', 'WR')
          OR regional_average_record IN ('NR', 'AsR', 'WR')
       ORDER BY competition_date
@@ -33,6 +33,7 @@ class LongestStandingRecords < GroupedStatistic
   end
 
   def transform(query_results)
+    export_date = Time.parse(Database.metadata.fetch("export_timestamp")).to_date
     {
       "National" => %w(NR AsR WR)
     }.map do |region, record_ids|
@@ -45,8 +46,10 @@ class LongestStandingRecords < GroupedStatistic
           .group_by { |result| result["event_id"] }
           .flat_map do |event_id, results|
             results.each do |result_1|
-              better_result = results.find { |result_2| result_2[type] < result_1[type] }
-              better_date = better_result ? better_result["competition_date"] : Date.today
+              better_result = results.find do |result_2|
+                result_2["competition_date"] >= result_1["competition_date"] && result_2[type] < result_1[type]
+              end
+              better_date = better_result ? better_result["competition_date"] : export_date
               result_1["days"] = better_date - result_1["competition_date"]
             end
             results
@@ -58,7 +61,6 @@ class LongestStandingRecords < GroupedStatistic
           end
         end
         .sort_by! { |event, type, days, *rest| -days }
-        # .take(10)
         .map! { |event, type, days, *rest| [event, type, "**#{days}**", *rest] }
       [region, results]
     end

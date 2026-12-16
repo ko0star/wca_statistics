@@ -1,9 +1,14 @@
-require_relative "../core/statistic"
+require_relative "../core/grouped_statistic"
+require_relative "abstract/competition_locations"
 
-class BestMedalCollectionFromAbroadByPerson < Statistic
+class BestMedalCollectionFromAbroadByPerson < GroupedStatistic
+  include CompetitionLocations
+
   def initialize
+    @title_ko = "선수별 해외 대회 메달 순위"
     @title = "Best medal collection from abroad by person"
-    @note = "Only medals got abroad are taken into account."
+    @note_ko = "한국 밖에서 획득한 메달을 집계합니다. 여러 나라에서 열린 대회 중 실제 참가 국가를 알 수 없는 경우는 별도 표에 표시합니다."
+    @note = "Medals won outside Korea are ranked separately from multi-country competitions where the competitor’s venue is unknown."
     @table_header = { "Person" => :left, "Gold" => :center, "Silver" => :center, "Bronze" => :center, "Total" => :center }
   end
 
@@ -11,29 +16,28 @@ class BestMedalCollectionFromAbroadByPerson < Statistic
     <<-SQL
       SELECT
         CONCAT('[', person.name, '](https://www.worldcubeassociation.org/persons/', person.wca_id, ')') person_link,
-        CONCAT('**', gold_medals, '**'),
-        silver_medals,
-        bronze_medals,
-        gold_medals + silver_medals + bronze_medals total
-      FROM (
-        SELECT
-          person_id,
-          SUM(IF(pos = 1, 1, 0)) gold_medals,
-          SUM(IF(pos = 2, 1, 0)) silver_medals,
-          SUM(IF(pos = 3, 1, 0)) bronze_medals
-        FROM results result
-        JOIN competitions competition ON competition.id = competition_id
-        WHERE 1
-          AND round_type_id IN ('c', 'f')
-          AND best > 0
-          AND competition.country_id != result.country_id
-        GROUP BY person_id
-      ) AS medals_by_country
-      JOIN persons person ON person.wca_id = person_id AND sub_id = 1
-       AND person.country_id = 'Korea'
-      WHERE gold_medals + silver_medals + bronze_medals > 0
-      ORDER BY gold_medals DESC, silver_medals DESC, bronze_medals DESC, person.name
-      LIMIT 100
+        (#{multi_country_competition}) unknown_country,
+        SUM(result.pos = 1) gold,
+        SUM(result.pos = 2) silver,
+        SUM(result.pos = 3) bronze,
+        COUNT(*) total
+      FROM results result
+      JOIN competitions competition ON competition.id = result.competition_id
+      JOIN persons person ON person.wca_id = result.person_id AND person.sub_id = 1
+      WHERE person.country_id = 'Korea' AND competition.country_id <> 'Korea'
+        AND result.round_type_id IN ('c', 'f') AND result.best > 0 AND result.pos BETWEEN 1 AND 3
+      GROUP BY person.wca_id, person.name, unknown_country
+      ORDER BY gold DESC, silver DESC, bronze DESC, person.name, person.wca_id
     SQL
+  end
+
+  def transform(query_results)
+    groups = query_results.group_by { |row| row["unknown_country"] }
+    { 0 => "Outside Korea", 1 => "Unknown venue country" }.map do |key, label|
+      rows = groups.fetch(key, []).first(100).map do |row|
+        [row["person_link"], "**#{row["gold"].to_i}**", row["silver"].to_i, row["bronze"].to_i, row["total"]]
+      end
+      [label, rows]
+    end
   end
 end

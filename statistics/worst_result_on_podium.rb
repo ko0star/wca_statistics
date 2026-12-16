@@ -4,8 +4,10 @@ require_relative "../core/solve_time"
 
 class WorstResultOnPodium < GroupedStatistic
   def initialize
+    @title_ko = "종목별 입상 기록 하위 순위"
     @title = "Worst result providing a podium"
-    @note = "Only finals are taken into account. Results where the main statistic is DNF are ignored."
+    @note_ko = "결승에서 입상한 기록을 종목별 순위 기준에 따라 낮은 성적부터 보여 줍니다. 주된 순위 기준에 유효한 기록이 없는 경우는 제외합니다."
+    @note = "Lists podium finishes from the weakest qualifying performance upward. Only finals with a valid result in the event’s primary ranking metric are included."
     @table_header = { "Person" => :left, "Single" => :right, "Average" => :right, "Competition" => :left, "Place" => :center }
   end
 

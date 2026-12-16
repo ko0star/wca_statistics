@@ -4,7 +4,9 @@ require_relative "database"
 class Statistic
   KOREA_COUNTRY_ID = "Korea"
 
-  attr_reader :title
+  def title
+    [@title_ko, @title].compact.join(" / ")
+  end
 
   def query
     raise "Must implement #query"
@@ -22,12 +24,15 @@ class Statistic
     @data ||= transform(query_results)
   end
 
+  def heading
+    paragraphs = ["## #{title}", @note_ko]
+    paragraphs << "*#{@note.split.join(' ')}*" if @note
+    paragraphs.compact.join("\n\n") + "\n\n"
+  end
+
   def top
     timestamp = Time.parse(Database.metadata["export_timestamp"])
-
-    markdown = "## #{@title}\n\n"
-    markdown += "*Note: #{@note}*\n" if @note
-    markdown + timestamp.strftime("*Updated on %e %B %Y*\n\n")
+    heading + timestamp.strftime("*Updated on %e %B %Y*\n\n")
   end
 
   def markdown

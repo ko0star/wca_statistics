@@ -2,7 +2,10 @@ require_relative "../core/grouped_statistic"
 
 class MostRecordsAtSingleCompetition < GroupedStatistic
   def initialize
+    @title_ko = "한 대회 최다 기록 수립 횟수"
     @title = "Most records at a single competition"
+    @note_ko = "한국 대표로 한 대회에서 세운 단일과 평균 기록을 따로 셉니다. 세계 기록은 아시아 기록과 한국 기록에, 아시아 기록은 한국 기록에 포함합니다."
+    @note = "Counts single and average records set while representing Korea, including higher-level records."
     @table_header = { "Records" => :right, "Person" => :left, "Results" => :left }
   end
 
@@ -15,7 +18,7 @@ class MostRecordsAtSingleCompetition < GroupedStatistic
         CONCAT('[', competition.cell_name, '](https://www.worldcubeassociation.org/competitions/', competition.id, '/results/by_person#', person.wca_id, ')') results_link
       FROM results
       JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1
-       AND person.country_id = 'Korea'
+       AND results.country_id = 'Korea'
       JOIN competitions competition ON competition.id = competition_id
       WHERE (regional_single_record IS NOT NULL AND regional_single_record != '')
          OR (regional_average_record IS NOT NULL AND regional_average_record != '')
@@ -25,8 +28,8 @@ class MostRecordsAtSingleCompetition < GroupedStatistic
   def transform(query_results)
     {
       "World" => %w(WR),
-      "Continental" => %w(AfR AsR NAR SAR ER OcR WR),
-      "National" => %w(NR AfR AsR NAR SAR ER OcR WR)
+      "Continental" => %w(AsR WR),
+      "National" => %w(NR AsR WR)
     }.map do |header, record_ids|
       records_at_single_competition = query_results
         .group_by { |result| [result["person_link"], result["results_link"]] } # Group by person and competition.

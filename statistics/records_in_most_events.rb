@@ -2,8 +2,10 @@ require_relative "../core/grouped_statistic"
 
 class RecordsInMostEvents < GroupedStatistic
   def initialize
+    @title_ko = "가장 많은 종목에서 기록을 세운 선수"
     @title = "Records in the highest number of events"
-    @note = "All historical records are taken into account (i.e. not only the current ones)."
+    @note_ko = "한국 대표로 기록을 세운 종목 수를 집계합니다. 이후 깨진 기록과 폐지된 종목도 포함합니다."
+    @note = "Includes all historical records set while representing Korea, including discontinued events."
     @table_header = { "Events" => :right, "Person" => :left, "List" => :left }
   end
 
@@ -16,7 +18,7 @@ class RecordsInMostEvents < GroupedStatistic
         event.name event_name
       FROM results
       JOIN persons person ON person.wca_id = person_id AND sub_id = 1
-       AND person.country_id = 'Korea'
+       AND results.country_id = 'Korea'
       JOIN events event ON event.id = event_id
       WHERE (regional_single_record IS NOT NULL AND regional_single_record != '')
          OR (regional_average_record IS NOT NULL AND regional_average_record != '')
@@ -27,8 +29,8 @@ class RecordsInMostEvents < GroupedStatistic
   def transform(query_results)
     {
       "World" => %w(WR),
-      "Continental" => %w(AfR AsR NAR SAR ER OcR WR),
-      "National" => %w(NR AfR AsR NAR SAR ER OcR WR)
+      "Continental" => %w(AsR WR),
+      "National" => %w(NR AsR WR)
     }.map do |header, record_ids|
       events_with_people = query_results
         .group_by { |result| result["person_link"] }

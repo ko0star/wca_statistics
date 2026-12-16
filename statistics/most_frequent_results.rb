@@ -4,7 +4,10 @@ require_relative "../core/solve_time"
 
 class MostFrequentResults < GroupedStatistic
   def initialize
+    @title_ko = "종목별로 가장 자주 나온 기록"
     @title = "Most frequent results"
+    @note_ko = "한국 선수의 성공한 시도 중 같은 기록이 몇 번 나왔는지 종목별로 집계합니다."
+    @note = "Counts how often each result occurred among successful attempts by Korean competitors in each event."
     @table_header = { "Count" => :right, "Result" => :right }
   end
 

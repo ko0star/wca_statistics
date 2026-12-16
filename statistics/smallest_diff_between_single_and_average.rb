@@ -4,8 +4,10 @@ require_relative "../core/solve_time"
 
 class SmallestDiffBetweenSingleAndAverage < GroupedStatistic
   def initialize
+    @title_ko = "단일과 평균 기록의 최소 차이"
     @title = "Smallest difference between a single and an average"
-    @note = "FMC is ignored because values are integers, thus it's likely to get the same single and average."
+    @note_ko = "같은 라운드의 최고 단일 기록과 평균 기록을 비교합니다. 최소회전수(FMC)는 단일 기록이 정수여서 평균과 같아지기 쉬우므로 제외합니다."
+    @note = "Compares the best single and average in the same round. FMC is excluded because whole-move singles often equal the mean."
     @table_header = { "Diff" => :right, "Person" => :left, "Single" => :right, "Average" => :right, "Results" => :left }
   end
 

@@ -2,7 +2,10 @@ require_relative "../core/statistic"
 
 class CompetitionsPerYearByPerson < Statistic
   def initialize
+    @title_ko = "선수별 연평균 대회 참가 횟수"
     @title = "Competitions per year by person"
+    @note_ko = "첫 대회부터 현재까지 1년 이상 지난 한국 선수를 대상으로, 전체 대회 참가 횟수를 첫 출전 후 경과 연수로 나눕니다."
+    @note = "For Korean competitors who debuted at least a year ago, total competitions are divided by the years since their debut."
     @table_header = { "Competitions per year" => :right, "Competitions" => :right, "Years" => :right, "Person" => :left }
   end
 

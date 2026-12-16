@@ -2,9 +2,10 @@ require_relative "../core/statistic"
 
 class DelegatedCompetitionPerYear < Statistic
   def initialize
+    @title_ko = "WCA 파견위원별 연평균 담당 대회 수"
     @title = "Delegated competitions per year"
-    @note = "Only delegates with at least 5 competitions are taken into account.
-             Delegate period is calculated as the difference between first and last delegated competition."
+    @note_ko = "대회를 5회 이상 담당한 파견위원을 대상으로 첫 담당 대회부터 마지막 담당 대회까지의 기간을 기준으로 연평균을 계산합니다."
+    @note = "For delegates with at least five competitions, the annual rate is based on the period from their first delegated competition to their last."
     @table_header = { "Delegated per year" => :right, "Delegated" => :right, "Years" => :right, "Person" => :left, "List on WCA" => :center }
   end
 

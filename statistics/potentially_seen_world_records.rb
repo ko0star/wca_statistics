@@ -2,8 +2,10 @@ require_relative "../core/statistic"
 
 class PotentiallySeenWorldRecords < Statistic
   def initialize
+    @title_ko = "참가한 대회에서 나온 세계 기록 수"
     @title = "Potentially seen world records"
-    @note = "Potentially means that a person was on a competition and could see a world record being set."
+    @note_ko = "선수가 참가한 대회에서 세워진 세계 기록을 셉니다. 실제로 현장에서 목격했는지는 확인할 수 없습니다."
+    @note = "Counts world records set at competitions the person attended. Attendance alone does not confirm that the person saw the record."
     @table_header = { "WRs" => :right, "Person" => :left }
   end
 

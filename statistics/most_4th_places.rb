@@ -2,8 +2,10 @@ require_relative "../core/statistic"
 
 class Most4thPlaces < Statistic
   def initialize
+    @title_ko = "결승에서 4위를 가장 많이 한 선수"
     @title = "Most 4th places"
-    @note = "Only finals are taken into account."
+    @note_ko = "한국 선수가 국내외 대회 결승에서 4위에 오른 횟수를 합산합니다."
+    @note = "Counts fourth-place finishes by Korean competitors in finals worldwide."
     @table_header = { "4th places" => :right, "Person" => :left }
   end
 

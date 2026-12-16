@@ -2,8 +2,10 @@ require_relative "../core/statistic"
 
 class BestPotentialFmcMean < Statistic
   def initialize
+    @title_ko = "최소회전수 종목의 가상 최고 평균"
     @title = "Best potential FMC mean"
-    @note = "The means are computed by taking the best result for each attempt in the given round."
+    @note_ko = "국내 대회의 같은 라운드에서 1·2·3차 시도별로 가장 적은 회전 수를 뽑아 평균을 냅니다. 각 시도의 선수는 달라도 됩니다."
+    @note = "For each FMC round in Korea, the mean combines the best first, second and third attempts, which may come from different competitors."
     @table_header = { "Mean" => :center, "Attempt 1" => :center, "Attempt 2" => :center, "Attempt 3" => :center, "Competition" => :left }
   end
 

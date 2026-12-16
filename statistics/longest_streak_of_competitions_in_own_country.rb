@@ -2,58 +2,37 @@ require_relative "../core/statistic"
 
 class LongestStreakOfCompetitionsInOwnCountry < Statistic
   def initialize
+    @title_ko = "국내 대회 최장 연속 참가"
     @title = "Longest streak of competitions in own country"
-    @note = "The streak ends whenever the person doesn't participate in a competition in own country."
-    @table_header = { "Competitions" => :right, "Person" => :left, "Country" => :left, "Started at" => :left, "Missed" => :left }
+    @note_ko = "같은 시리즈의 대회 중 하나라도 참가하면 해당 시리즈를 한 번으로 셉니다. 시작일이 같은 시리즈와 개별 대회는 시리즈 ID와 대회 ID 순으로 정렬합니다."
+    @note = "Each Korean series counts once. Attending any member counts as attendance. Separate series and standalone competitions are ordered by start date, then series or competition ID."
+    @table_header = { "Competitions or series" => :right, "Person" => :left, "Started at" => :left, "Missed" => :left }
   end
 
   def query
     <<-SQL
-      SELECT
-        CONCAT('[', person.name, '](https://www.worldcubeassociation.org/persons/', person.wca_id, ')') person_link,
-        CONCAT('[', competition.cell_name, '](https://www.worldcubeassociation.org/competitions/', competition.id, ')') competition_link,
-        country.name country
-      FROM (
-        SELECT DISTINCT person_id, competition_id
-        FROM results
-      ) AS people_with_competitions
-      JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1
-       AND person.country_id = 'Korea'
-      JOIN competitions competition ON competition.id = competition_id
-      JOIN countries country ON country.id = competition.country_id
-      WHERE competition.country_id = person.country_id
-      ORDER BY competition.start_date
+      SELECT DISTINCT c.start_date, c.id, c.competition_series_id,
+        CONCAT('[', p.name, '](https://www.worldcubeassociation.org/persons/', p.wca_id, ')') person_link,
+        CONCAT('[', c.cell_name, '](https://www.worldcubeassociation.org/competitions/', c.id, ')') competition_link
+      FROM competitions c
+      JOIN results r ON r.competition_id = c.id
+      LEFT JOIN persons p ON p.wca_id = r.person_id AND p.sub_id = 1 AND p.country_id = 'Korea'
+      WHERE c.country_id = 'Korea'
+      ORDER BY c.start_date, c.competition_series_id, c.id
     SQL
   end
 
   def transform(query_results)
-    query_results
-      .group_by { |result| result["country"] }
-      .flat_map do |country, results|
-        longest_streak_by_person = Hash.new { |hash, key| hash[key] = { count: 0 } }
-        current_streak_by_person = {}
-        results.group_by { |result| result["competition_link"] }.each do |competition_link, results|
-          people = results.map! do |result|
-            result["person_link"].tap do |person|
-              current_streak_by_person[person] ||= { count: 0, first_competition: competition_link, country: country }
-            end
-          end
-          current_streak_by_person.each do |person, current_streak|
-            if people.include?(person)
-              current_streak[:count] += 1
-              longest_streak_by_person[person] = [longest_streak_by_person[person], current_streak].max_by { |streak| streak[:count] }
-            elsif current_streak
-              current_streak[:last_competition] = competition_link
-              current_streak_by_person[person] = nil
-            end
-          end
-        end
-        longest_streak_by_person.to_a
-      end
-      .sort_by! { |person_link, longest_streak| -longest_streak[:count] }
-      .map! do |person_link, longest_streak|
-        [longest_streak[:count], person_link, longest_streak[:country], longest_streak[:first_competition], longest_streak[:last_competition]]
-      end
-      .first(100)
+    groups = query_results.group_by { |row| row["competition_series_id"] || row["id"] }
+    labels = []
+    appearances = Hash.new { |hash, person| hash[person] = [] }
+    groups.each_value.with_index do |rows, index|
+      labels << rows.map { |row| row["competition_link"] }.uniq.join(", ")
+      rows.filter_map { |row| row["person_link"] }.uniq.each { |person| appearances[person] << index }
+    end
+    appearances.map do |person, indices|
+      best = indices.slice_when { |a, b| b > a + 1 }.max_by(&:size)
+      [best.size, person, labels[best.first], labels[best.last + 1]]
+    end.sort_by { |count, person| [-count, person] }.first(100)
   end
 end

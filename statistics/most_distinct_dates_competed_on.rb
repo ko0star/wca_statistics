@@ -3,55 +3,36 @@ require "date"
 
 class MostDistinctDatesCompetedOn < Statistic
   def initialize
-    @title = "Most distinct dates competed on"
+    @title_ko = "참가 대회가 걸친 달력 날짜 수"
+    @title = "Most distinct calendar dates covered by attended competitions"
+    @note_ko = "연도와 관계없이 같은 월·일은 한 번만 셉니다. 참가한 대회의 시작일부터 종료일까지 모두 포함하므로 실제 경기에 나서지 않은 날도 포함됩니다."
+    @note = "Each month and day counts once across years. All days of an attended competition count, even days when the competitor did not compete."
     @table_header = { "Dates" => :right, "Person" => :left, "List" => :left }
   end
 
   def query
     <<-SQL
-      SELECT
-        attended_dates,
-        CONCAT('[', person.name, '](https://www.worldcubeassociation.org/persons/', person.wca_id, ')') person_link,
-        dates_list
-      FROM (
-        SELECT
-          COUNT(DISTINCT competition_date) AS attended_dates,
-          person_id,
-          GROUP_CONCAT(DISTINCT competition_date ORDER BY competition_date ASC SEPARATOR ',') dates_list
-        FROM (
-          SELECT results.person_id, DATE_FORMAT(competition_dates.competition_date, '%m/%d') competition_date
-          FROM results
-          JOIN (
-            SELECT
-              competitions.id AS competition_id,
-              DATE_ADD(competitions.start_date, INTERVAL nums.num DAY) AS competition_date
-            FROM competitions
-            JOIN (
-              SELECT 0 AS num UNION ALL SELECT 1 UNION ALL SELECT 2 UNION ALL SELECT 3 UNION ALL SELECT 4 UNION ALL SELECT 5 UNION ALL SELECT 6 UNION ALL SELECT 7 UNION ALL SELECT 8 UNION ALL SELECT 9
-            ) AS nums
-            WHERE DATE_ADD(competitions.start_date, INTERVAL nums.num DAY) <= competitions.end_date
-          ) AS competition_dates ON competition_dates.competition_id = results.competition_id
-        ) AS competitions_dates
-        GROUP BY person_id
-        HAVING attended_dates >= 100
-      ) AS comp_dates_by_person
-      JOIN persons person ON person.wca_id = person_id AND sub_id = 1
-       AND person.country_id = 'Korea'
-      ORDER BY attended_dates DESC, person.name
+      SELECT DISTINCT c.start_date, c.end_date,
+        CONCAT('[', p.name, '](https://www.worldcubeassociation.org/persons/', p.wca_id, ')') person_link
+      FROM results r
+      JOIN persons p ON p.wca_id = r.person_id AND p.sub_id = 1 AND p.country_id = 'Korea'
+      JOIN competitions c ON c.id = r.competition_id
     SQL
   end
 
   def transform(query_results)
-    query_results.map do |result|
-      dates_list = transform_dates(result["dates_list"])
-      [result["attended_dates"], result["person_link"], dates_list]
-    end
+    query_results.group_by { |row| row["person_link"] }.filter_map do |person, competitions|
+      dates = competitions.flat_map do |competition|
+        (competition["start_date"]..competition["end_date"]).map { |date| [date.month, date.day] }
+      end.uniq.sort
+      next if dates.size < 100
+
+      [dates.size, person, transform_dates(dates)]
+    end.sort_by { |count, person| [-count, person] }
   end
 
-  def transform_dates(dates_list)
-    dates_list
-      .split(',')
-      .map { |date| date.split('/').map(&:to_i) }
+  def transform_dates(dates)
+    dates
       .group_by { |month, _| month }
       .sort_by { |month, _| month }
       .map do |month, dates|

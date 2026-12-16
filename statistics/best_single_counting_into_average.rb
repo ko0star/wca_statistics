@@ -4,33 +4,26 @@ require_relative "../core/solve_time"
 
 class BestSingleCountingIntoAverage < GroupedStatistic
   def initialize
+    @title_ko = "5회 평균에 반영된 최고 단일 기록"
     @title = "Best single counting into an average of 5"
-    @table_header = { "Counting" => :right, "Peson" => :left, "Competition" => :left }
+    @note_ko = "유효한 5회 평균에서 가장 좋은 시도와 가장 나쁜 시도를 하나씩 제외한 뒤, 평균에 반영된 세 기록을 비교합니다."
+    @note = "For each valid average of five, the best and worst attempts are dropped. The remaining three attempts are ranked individually."
+    @table_header = { "Counting" => :right, "Person" => :left, "Competition" => :left }
   end
 
   def query
     <<-SQL
       SELECT
         event_id,
-        attempts.value1, attempts.value2, attempts.value3, attempts.value4, attempts.value5,
+        (SELECT GROUP_CONCAT(ra.value ORDER BY ra.attempt_number)
+         FROM result_attempts ra WHERE ra.result_id = results.id) attempts,
         CONCAT('[', person.name, '](https://www.worldcubeassociation.org/persons/', person.wca_id, ')') person_link,
         CONCAT('[', competition.cell_name, '](https://www.worldcubeassociation.org/competitions/', competition.id, '/results/by_person#', person.wca_id, ')') results_link
-      FROM (
-        SELECT
-          result_id,
-          COALESCE(MAX(CASE WHEN attempt_number = 1 THEN value END), 0) value1,
-          COALESCE(MAX(CASE WHEN attempt_number = 2 THEN value END), 0) value2,
-          COALESCE(MAX(CASE WHEN attempt_number = 3 THEN value END), 0) value3,
-          COALESCE(MAX(CASE WHEN attempt_number = 4 THEN value END), 0) value4,
-          COALESCE(MAX(CASE WHEN attempt_number = 5 THEN value END), 0) value5
-        FROM result_attempts
-        GROUP BY result_id
-      ) attempts
-      JOIN results ON results.id = attempts.result_id
+      FROM results
       JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1
        AND person.country_id = 'Korea'
       JOIN competitions competition ON competition.id = competition_id
-      WHERE format_id = 'a'
+      WHERE format_id = 'a' AND results.average > 0
     SQL
   end
 
@@ -39,7 +32,7 @@ class BestSingleCountingIntoAverage < GroupedStatistic
       results = query_results
         .select { |result| result["event_id"] == event_id }
         .flat_map do |result|
-          counting_solves = (1..5).map { |n| result["value#{n}"] }.sort_by! { |value| [value > 0 ? 0 : 1, value] }[1...-1]
+          counting_solves = result["attempts"].split(",").map(&:to_i).sort_by! { |value| [value > 0 ? 0 : 1, value] }[1...-1]
           counting_solves
             .select { |solve| solve > 0 }
             .map { |solve| [solve, result["person_link"], result["results_link"]] }

@@ -4,8 +4,10 @@ require_relative "../core/solve_time"
 
 class BestResultOffPodium < GroupedStatistic
   def initialize
+    @title_ko = "입상을 놓친 최고 기록"
     @title = "Best result not providing a podium"
-    @note = "Only finals are taken into account."
+    @note_ko = "결승에서 4위 이하를 기록한 한국 선수의 성적을 종목별로 비교합니다."
+    @note = "Compares results by Korean competitors who finished fourth or lower in a final."
     @table_header = { "Person" => :left, "Single" => :right, "Average" => :right, "Competition" => :left, "Place" => :center }
   end
 

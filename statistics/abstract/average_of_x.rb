@@ -6,8 +6,10 @@ class AverageOfX < GroupedStatistic
   def initialize(solve_count:)
     @solve_count = solve_count
 
+    @title_ko = "연속 #{@solve_count}회 평균 기록"
     @title = "Average of #{@solve_count}"
-    @note = "#{@solve_count} consecutive official attempts are considered. Only people from top 500 single are taken into account."
+    @note_ko = "해당 종목 단일 기록이 한국 1,000위 이내인 선수의 연속 #{@solve_count}회 공식 시도로 평균을 계산합니다. DNS는 DNF와 같이 처리합니다. 시작일이 같은 대회는 대회 ID, 라운드, 시도 순으로 정렬합니다."
+    @note = "#{@solve_count} consecutive official attempts are considered. Only competitors ranked in Korea’s top 1,000 for the event’s single are included. DNS counts as DNF. Competitions with the same start date are ordered by ID, then by round and attempt."
     @table_header = { "Ao#{@solve_count}" => :right, "Person" => :left, "Times" => :left }
   end
 
@@ -42,7 +44,7 @@ class AverageOfX < GroupedStatistic
             RANK() OVER (
               PARTITION BY person_best.event_id
               ORDER BY person_best.best
-            ) AS world_rank
+            ) AS korea_rank
           FROM (
             SELECT
               r.event_id,
@@ -58,13 +60,12 @@ class AverageOfX < GroupedStatistic
             GROUP BY r.event_id, r.person_id
           ) AS person_best
         ) ranked_people
-        -- Take people from top 500 single for optimization reasons.
-        WHERE world_rank <= 1000
+        WHERE korea_rank <= 1000
       ) top_people
         ON top_people.event_id = result.event_id
        AND top_people.person_id = result.person_id
       WHERE result.event_id NOT IN ('333mbf', '333mbo')
-      ORDER BY competition.start_date, round_type.rank, ra.attempt_number
+      ORDER BY competition.start_date, competition.id, round_type.rank, result.id, ra.attempt_number
     SQL
   end
 

@@ -2,7 +2,10 @@ require_relative "../core/statistic"
 
 class MostPodiumsAtSingleCompetition < Statistic
   def initialize
+    @title_ko = "한 대회 최다 입상 종목 수"
     @title = "Most podiums at a single competition"
+    @note_ko = "한국 선수가 한 대회에서 세 종목 이상 입상한 경우를 집계합니다."
+    @note = "Lists Korean competitors who placed in the top three in at least three event finals at one competition."
     @table_header = { "Podiums" => :right, "Person" => :left, "Competition" => :left }
   end
 

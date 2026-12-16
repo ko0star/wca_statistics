@@ -2,7 +2,10 @@ require_relative "../core/grouped_statistic"
 
 class ShortestTimeToReachMilestoneInCompsCount < GroupedStatistic
   def initialize
+    @title_ko = "대회 참가 횟수별 최단 달성 기간"
     @title = "Shortest amount of time to reach a milestone in competitions count"
+    @note_ko = "첫 대회 시작일부터 목표 횟수에 도달한 대회의 시작일까지 양쪽 날짜를 포함해 일수를 셉니다."
+    @note = "Counts days from the first competition to the competition that reached each milestone, including both start dates."
     @table_header = { "Days" => :right, "Person" => :left }
   end
 

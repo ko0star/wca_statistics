@@ -2,10 +2,10 @@ require_relative "../core/statistic"
 
 class LongestStreakOfPodiums < Statistic
   def initialize
+    @title_ko = "종목별 최장 연속 입상"
     @title = "Longest streak of podiums"
-    @note = "All competitions that did not hold the given event are ignored. "\
-            "Results without any completed attempt are not eligible for podium. "\
-            "Only finals are taken into account."
+    @note_ko = "해당 종목에 출전한 대회만 시간순으로 비교합니다. 결승에서 한 번 이상 성공하고 3위 안에 들면 입상으로 셉니다."
+    @note = "Counts consecutive podiums among competitions where the person entered the event. A podium requires a top-three finish in the final with at least one successful attempt."
     @table_header = { "Count" => :right, "Person" => :left, "Event" => :left, "Started at" => :left, "Ended at" => :left }
   end
 

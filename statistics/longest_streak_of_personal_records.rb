@@ -2,7 +2,10 @@ require_relative "../core/statistic"
 
 class LongestStreakOfPersonalRecords < Statistic
   def initialize
+    @title_ko = "개인 최고 기록을 세운 최장 연속 대회 수"
     @title = "Longest streak of competitions with a personal record done"
+    @note_ko = "한 종목이라도 단일 또는 평균 개인 최고 기록을 세우거나 동률을 이룬 대회를 연속으로 셉니다. 첫 기록도 포함하며, 종료 대회는 연속 기록이 처음 끊긴 대회입니다."
+    @note = "Counts consecutive competitions with a new or tied personal best in any single or average. First results count. The ending competition is the first one that broke the streak."
     @table_header = { "Competitions" => :right, "Person" => :left, "Started at" => :left, "Ended at" => :left }
   end
 

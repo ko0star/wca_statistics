@@ -4,8 +4,10 @@ require_relative "../core/solve_time"
 
 class BestFirstAverage < GroupedStatistic
   def initialize
+    @title_ko = "종목별 첫 출전 평균 기록 순위"
     @title = "Best first average"
-    @note = "In other words, it's the best average done when participating for the first time in the given event."
+    @note_ko = "해당 종목에 처음 출전한 첫 라운드에서 유효한 평균을 낸 선수만 비교합니다."
+    @note = "Ranks valid averages from each competitor’s first round in the event."
     @table_header = { "First average" => :right, "Person": :left }
   end
 

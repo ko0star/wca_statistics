@@ -2,7 +2,10 @@ require_relative "../core/grouped_statistic"
 
 class AsianChampionshipPodiumsByPerson < GroupedStatistic
   def initialize
+    @title_ko = "아시아 선수권대회 선수별 입상 횟수"
     @title = "Asian Championship podiums by person"
+    @note_ko = "대회 당시 아시아를 대표한 선수끼리 결승 순위를 다시 매긴 뒤, 당시 한국 대표 선수의 메달을 집계합니다."
+    @note = "Finalists are ranked among competitors who represented Asian countries at the time. Medals are counted for those who represented Korea."
     @table_header = { "Person" => :left, "Gold" => :center, "Silver" => :center, "Bronze" => :center, "Total" => :center }
   end
 
@@ -14,7 +17,7 @@ class AsianChampionshipPodiumsByPerson < GroupedStatistic
         result.person_id,
         result.pos,
         CONCAT('[', person.name, '](https://www.worldcubeassociation.org/persons/', person.wca_id, ')') person_link,
-        person.country_id
+        result.country_id
       FROM results result
       JOIN championships ON championships.competition_id = result.competition_id
       JOIN countries country ON country.id = result.country_id

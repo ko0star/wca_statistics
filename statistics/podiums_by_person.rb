@@ -2,7 +2,10 @@ require_relative "../core/grouped_statistic"
 
 class PodiumsByPerson < GroupedStatistic
   def initialize
+    @title_ko = "선수별 입상 횟수"
     @title = "Podiums by person"
+    @note_ko = "한국 선수가 국내외 대회 결승에서 획득한 금·은·동메달과 전체 입상 횟수를 집계합니다."
+    @note = "Counts gold, silver and bronze medals and total podium finishes by Korean competitors in finals worldwide."
     @table_header = { "Person" => :left, "Gold" => :center, "Silver" => :center, "Bronze" => :center, "Total" => :center }
   end
 

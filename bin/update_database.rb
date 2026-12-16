@@ -1,11 +1,65 @@
 #!/usr/bin/env ruby
 
 require 'tmpdir'
-require 'fileutils'
-require 'stringio'
 require 'time'
 require_relative "helpers"
 require_relative "../core/database"
+
+def split_database_dump(filename, tables_to_import)
+  header = +"".b
+  table_indices = {}
+  table_name = nil
+  output = nil
+  definition = nil
+
+  File.open(filename, "rb") do |dump|
+    # MySQL does not recognize the sandbox directive emitted by mariadb-dump.
+    first_line = dump.gets
+    header << first_line if first_line && !first_line.match?(%r{\A/\*M?!999999\\- enable the sandbox mode})
+
+    dump.each_line do |line|
+      if (table_start = line.match(/\A-- Table structure for table `([^`]+)`/))
+        abort "Unfinished CREATE TABLE for #{table_name}" if definition
+
+        output&.close
+        output = nil
+        table_name = table_start[1]
+        if tables_to_import.include?(table_name)
+          output = File.open("#{table_name}.sql", "wb")
+          output.write(header)
+          table_indices[table_name] = []
+        end
+      end
+
+      if table_name.nil?
+        header << line
+        next
+      end
+      next unless output
+
+      # Keep only the table definition in memory. Write INSERT statements directly to disk.
+      definition ||= +"".b if line.start_with?("CREATE TABLE ")
+      if definition
+        definition << line
+        next unless line.start_with?(")") || line.chomp.end_with?(";")
+
+        definition.gsub!(/,\s*KEY (.\w+.) (\([^)]*\))/m) do
+          table_indices.fetch(table_name) << "CREATE INDEX #{$1} ON #{table_name} #{$2};"
+          ""
+        end
+        line = definition
+        definition = nil
+      end
+
+      output.write(line)
+    end
+  end
+
+  abort "Unfinished CREATE TABLE for #{table_name}" if definition
+  table_indices
+ensure
+  output&.close
+end
 
 tables_to_import = ARGV.empty? ? Database::REQUIRED_TABLES : ARGV.uniq
 unknown_tables = tables_to_import - Database::REQUIRED_TABLES
@@ -16,98 +70,48 @@ end
 
 partial_update = !ARGV.empty?
 
-Dir.mktmpdir do |tmp_direcory|
-  FileUtils.cd tmp_direcory do
+Dir.mktmpdir do |temporary_directory|
+  Dir.chdir(temporary_directory) do
     database_export_url = "https://www.worldcubeassociation.org/wst/wca-developer-database-dump.zip"
-    zip_filename = "wca-developer-database-dump.zip"
+    archive_filename = "wca-developer-database-dump.dump"
     filename = "wca-developer-database-dump.sql"
     config = Database::DATABASE_CONFIG
-    mysql_with_credentials = "mysql --user=#{config["username"]} --password=#{config["password"]}"
-    filter_out_mysql_warning = '2>&1 | grep -v "[Warning] Using a password on the command line interface can be insecure."'
+    database_name = config.fetch("database")
+    mysql = ["mysql", "--user=#{config.fetch("username")}", "--password=#{config.fetch("password")}"]
+    abort "Could not connect to MySQL" unless system(*mysql, "-e", "SELECT 1", out: File::NULL)
 
-    Helpers.timed_task("Downloading #{database_export_url}") { `wget --quiet #{database_export_url}` }
-    Helpers.timed_task("Unzipping #{zip_filename}") { `unzip #{zip_filename}` }
-    Helpers.timed_task("Importing #{filename} into #{config["database"]}") do
+    Helpers.timed_task("Downloading #{database_export_url}") do
+      abort "Could not download the WCA database dump" unless system("wget", "--quiet", "-O", archive_filename, database_export_url)
+    end
+    Helpers.timed_task("Unzipping #{archive_filename}") do
+      abort "Could not unzip the WCA database dump" unless system("unzip", "-q", archive_filename, filename)
+      File.delete(archive_filename)
+    end
+    Helpers.timed_task("Importing #{filename} into #{database_name}") do
+      table_indices = split_database_dump(filename, tables_to_import)
+      missing_tables = tables_to_import - table_indices.keys
+      abort "Tables not found in the database dump: #{missing_tables.join(', ')}" unless missing_tables.empty?
+
       unless partial_update
-        `#{mysql_with_credentials} -e "DROP DATABASE IF EXISTS #{config["database"]}" #{filter_out_mysql_warning}`
-        `#{mysql_with_credentials} -e "CREATE DATABASE #{config["database"]}" #{filter_out_mysql_warning}`
-      end
-
-      table_sqls = {}
-
-      # The export file is gigabytes in size, so we don't want to operate
-      # on the whole contents in the memory. Instead, we read it line by
-      # line and effectively build exports for individual tables, only
-      # the ones we care about.
-      File.open(filename, "r") do |file|
-        lines = []
-        header = nil
-        current_table_name = nil
-
-        # The export comes from MariaDB and the first line is
-        #
-        #   /*!999999\- enable the sandbox mode */
-        #
-        # MySQL does not recognise this command, so we always skip this
-        # line. See https://mariadb.org/mariadb-dump-file-compatibility-change
-        file.readline
-
-        until file.eof? do
-          line = file.readline
-
-          table_begin_match = line.match(/-- Table structure for table `(.*?)`/)
-
-          if table_begin_match
-            table_name = table_begin_match[1]
-
-            if header.nil?
-              header = lines.join("\n")
-            elsif current_table_name
-              table_sqls[current_table_name] = header + "\n" + lines.join("\n")
-              current_table_name = nil
-            end
-
-            if tables_to_import.include?(table_name)
-              current_table_name = table_name
-            end
-
-            lines = []
-          end
-
-          lines.push(line)
-        end
-
-        if current_table_name
-          table_sqls[current_table_name] = header + "\n" + lines.join("\n")
-        end
+        database_identifier = "`#{database_name.gsub('`', '``')}`"
+        recreate_sql = "DROP DATABASE IF EXISTS #{database_identifier}; CREATE DATABASE #{database_identifier}"
+        abort "Could not recreate #{database_name}" unless system(*mysql, "-e", recreate_sql)
       end
 
       tables_to_import.each do |table_name|
         puts "  - Importing table #{table_name}"
-        table_sql = table_sqls[table_name]
-        abort "Table #{table_name} was not found in the database dump" unless table_sql
-        # Get rid of indexes within the table definition in favour of index creations after all the INSERT statements.
-        index_creations = ""
-        table_sql.gsub!(/,\s*KEY (.\w+.) (\([^)]*\))/m) do
-          index_creations += "CREATE INDEX #{$1} ON #{table_name} #{$2};\n"
-          ""
-        end
-        table_sql += index_creations
-        # Custom indices.
-        table_sql += Database::INDICES.join("\n") if table_name == "results"
         table_filename = "#{table_name}.sql"
-        File.open(table_filename, 'wb') do |file|
-          body_io = StringIO.new(table_sql)
-          until body_io.eof?
-            file.write(body_io.read(100 * 1024 * 1024)) # Write 100 MB chunks at a time to avoid Errno::EINVAL
-          end
+        indices = table_indices.fetch(table_name)
+        indices += Database::INDICES if table_name == "results"
+        File.open(table_filename, "ab") do |file|
+          file.puts "", indices
         end
 
-        `#{mysql_with_credentials} #{config["database"]} < #{table_filename} #{filter_out_mysql_warning}`
+        abort "Could not import table #{table_name}" unless system(*mysql, "--database=#{database_name}", in: table_filename)
       end
     end
 
-    # A partial import may use a newer dump than the rest of the database, so
+    # A partial import may use a newer dump than the rest of the database, so we
     # record its timestamp separately instead of replacing the global one.
     export_timestamp = File.mtime(filename)
     metadata_fields = if partial_update
@@ -122,6 +126,6 @@ Dir.mktmpdir do |tmp_direcory|
       ]
     end
     store_metadata_sql = "CREATE TABLE IF NOT EXISTS wca_statistics_metadata (field varchar(255), value varchar(255)); #{metadata_statements.join('; ')}"
-    `#{mysql_with_credentials} #{config["database"]} -e "#{store_metadata_sql}" #{filter_out_mysql_warning}`
+    abort "Could not store export metadata" unless system(*mysql, "--database=#{database_name}", "-e", store_metadata_sql)
   end
 end
